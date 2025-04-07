@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.7" folder="stages/empty">
+	<sprite name="nothing" x="155" y="130" sprite="nothing" scale="1.1" />
+
+	<ratings x="1200" y="700"/>
+
+	<boyfriend x="1200" y="230"/>
+</stage>

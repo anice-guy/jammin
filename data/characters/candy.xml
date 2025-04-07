@@ -1,0 +1,17 @@
+<!DOCTYPE codename-engine-character>
+<character x="-480" y="-300" sprite="candy" scale="0.8" flipX="true" camx="-200" isPlayer="true" icon="candy" gameOverChar="candy-dead" holdTime="6.1">
+	<anim name="idle" anim="candy idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="candy up" x="29" y="249" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="candy left" x="97" y="203" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="candy right" x="91" y="132" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="candy down" x="245" y="52" fps="24" loop="false"/>
+	<anim name="clap" anim="candy clap" x="85" y="-32" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="candy altleft" x="164" y="190" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="candy altup" x="80" y="250" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="candy altright" x="157" y="270" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="candy altdown" x="49" y="19" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="candy missr" x="-200" y="-180" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singUPmiss" anim="candy missu" x="-130" y="-190" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singLEFTmiss" anim="candy missl" x="-120" y="-195" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singDOWNmiss" anim="candy missd" x="-125" y="-185" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+</character>

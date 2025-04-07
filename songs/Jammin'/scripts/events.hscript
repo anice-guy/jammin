@@ -1,0 +1,49 @@
+function onStartCountdown()
+	if difficultyName == "vendie" then
+		doTweenAlpha('hud', 'camHUD', 0, 1, 'linear')
+	end
+end
+
+function onUpdate()
+	if curStep == 32 or curStep == 168 or curStep == 508 then 
+    		doTweenAlpha('hud', 'camHUD', 1, 1, 'linear')
+	end
+
+	if curStep == 156 or curStep == 476 or curStep == 640 then
+		doTweenAlpha('hud', 'camHUD', 0, 1, 'linear')
+	end
+
+	if curStep == 180 or curStep == 196 or curStep == 212 or curStep == 228 or curStep == 244 or curStep == 260 or curStep == 276 or curStep == 292 then 
+		setProperty('camHUD.angle', 0.2*12)
+		doTweenAngle('hudTween', 'camHUD', 0, 0.5, 'backOut')
+
+		setProperty('camGame.angle', 0.2*12)
+		doTweenAngle('gameTween', 'camGame', 0, 0.5, 'backOut')
+	end
+
+	if curStep == 188 or curStep == 204 or curStep == 220 or curStep == 236 or curStep == 252 or curStep == 268 or curStep == 284 or curStep == 300 then 
+		setProperty('camHUD.angle', 0.2*-12)
+		doTweenAngle('hudTween', 'camHUD', 0, 0.5, 'backOut')
+
+		setProperty('camGame.angle', 0.2*-12)
+		doTweenAngle('gameTween', 'camGame', 0, 0.5, 'backOut')
+	end
+
+	if curStep == 320 or curStep == 352 or curStep == 384 or curStep == 416 then
+		doTweenAngle('turn1', 'camGame', -1.5, crochet/300, 'sineInOut')
+		doTweenAngle('camturn1', 'camHUD', 2.5, crochet/300, 'sineInOut')
+	end
+
+	if curStep == 336 or curStep == 368 or curStep == 400 or curStep == 432 then 
+		doTweenAngle('turn', 'camGame', 1.5, crochet/300, 'sineInOut')
+		doTweenAngle('camturn', 'camHUD', -2.5, crochet/300, 'sineInOut')
+	end
+
+	if curStep == 448 then 
+		doTweenAngle('turn1', 'camGame', -0.0, crochet/1200, 'sineInOut')
+		doTweenAngle('camturn1', 'camHUD', 0.0, crochet/1200, 'sineInOut')
+	end
+end
+
+local defaultHudX = 0
+local camHudAngle = 0

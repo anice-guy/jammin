@@ -1,0 +1,16 @@
+<!DOCTYPE codename-engine-character>
+<character x="-750" y="-250" sprite="bfur" scale="0.7" flipX="true" camx="-200" isPlayer="true" icon="bf" gameOverChar="bf death" holdTime="6.1">
+	<anim name="idle" anim="bfur idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="bfur up" x="189" y="118" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="bfur left" x="60" y="77" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="bfur right" x="33" y="108" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="bfur down" x="270" y="157" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="bfur missr" x="-140" y="-165" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singUPmiss" anim="bfur missu" x="-140" y="-140" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singLEFTmiss" anim="bfur missl" x="-140" y="-145" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singDOWNmiss" anim="bfur missd" x="-120" y="-145" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singLEFT-alt" anim="bfur altl" x="174" y="82" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="bfur altr" x="1" y="129" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="bfur altd" x="270" y="126" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="bfur altu" x="190" y="102" fps="24" loop="false"/>
+</character>

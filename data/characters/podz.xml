@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="podz" scale="0.4" icon="jammi" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="danceLeft" anim="podz idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="podz idle" x="0" y="0" fps="24" loop="false"/>
+</character>

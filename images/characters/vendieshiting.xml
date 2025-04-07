@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="vendieshiting.png">
+<SubTexture name="vendieshiting idle0000" x="2552" y="0" width="762" height="887" frameX="-40" frameY="-98" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting idle0001" x="2552" y="887" width="755" height="871" frameX="-51" frameY="-90" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting down0000" x="885" y="1863" width="877" height="620" frameX="-12" frameY="-354" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting down0001" x="0" y="1863" width="885" height="621" frameX="-10" frameY="-362" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting up0000" x="906" y="0" width="892" height="929" frameX="-97" frameY="-46" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting up0001" x="0" y="0" width="906" height="939" frameX="-83" frameY="-38" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting left0000" x="0" y="939" width="740" height="924" frameX="-166" frameY="-67" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting left0001" x="1798" y="0" width="754" height="926" frameX="-151" frameY="-63" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting right0000" x="740" y="939" width="797" height="899" frameX="-95" frameY="-73" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="vendieshiting right0001" x="1537" y="939" width="829" height="899" frameX="-95" frameY="-73" frameWidth="1000" frameHeight="1000" />
+</TextureAtlas>

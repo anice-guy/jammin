@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="eepy vendie" icon="vendienormal" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="idle" anim="eepy vendie idle" x="330" y="530" fps="14" loop="true"/>
+	<anim name="huh" anim="eepy vendie huh" x="257" y="475" fps="16" loop="false"/>
+</character>

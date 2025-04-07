@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="-100" sprite="ollie" camx="-150" camy="-100" icon="vendienormal" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="idle" anim="ollie idle" x="0" y="0" fps="18" loop="true"/>
+	<anim name="singUP" anim="ollie up" x="13" y="-2" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="ollie left" x="218" y="-11" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="ollie right" x="51" y="189" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="ollie down" x="185" y="364" fps="24" loop="false"/>
+</character>

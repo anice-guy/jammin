@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="-800" y="-350" sprite="goober" flipX="true" camx="-300" camy="-100" isPlayer="true" icon="gooba" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="idle" anim="goober idle" x="0" y="0" fps="18" loop="false"/>
+	<anim name="singUP" anim="goober up" x="349" y="176" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="goober left" x="110" y="-16" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="goober right" x="228" y="108" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="goober down" x="339" y="58" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="goober md" x="-225" y="-258" fps="24" loop="false" indices="0,0,0,0,0,0"/>
+	<anim name="singUPmiss" anim="goober mu" x="-245" y="-218" fps="24" loop="false" indices="0,0,0,0,0,0"/>
+	<anim name="singRIGHTmiss" anim="goober mr" x="-170" y="-220" fps="24" loop="false" indices="0,0,0,0,0,0"/>
+	<anim name="singLEFTmiss" anim="goober ml" x="-255" y="-249" fps="24" loop="false" indices="0,0,0,0,0,0"/>
+</character>

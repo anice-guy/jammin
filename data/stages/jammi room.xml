@@ -1,0 +1,11 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.7" folder="stages/jammi room">
+	<sprite name="walls" x="0" y="0" sprite="walls" scroll="1" scale="1" zoomfactor="1"/>
+	<sprite name="things" x="0" y="0" sprite="things" scroll="1" scale="1" zoomfactor="1"/>
+
+	<ratings x="0" y="0"/>
+
+	<girlfriend x="1500" y="900"/>
+	<dad x="800" y="550"/>
+	<boyfriend x="2400" y="830"/>
+</stage>

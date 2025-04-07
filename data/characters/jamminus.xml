@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character x="-750" y="-250" sprite="jamminus" scale="3" flipX="true" camx="100" isPlayer="true" icon="jamminus" color="#FFFFFF" gameOverChar="nu" holdTime="6.1">
+	<anim name="idle" anim="jamminus idle" x="0" y="0" fps="24" loop="true" indices="0..9,9,9,9"/>
+	<anim name="singUP" anim="jamminus up" x="12" y="30" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="jamminus left" x="22" y="2" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="jamminus right" x="10" y="8" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="jamminus down" x="5" y="37" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="jamminus mr" x="-25" y="-15" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singUPmiss" anim="jamminus mu" x="-11" y="-10" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singLEFTmiss" anim="jamminus ml" x="4" y="-9" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+	<anim name="singDOWNmiss" anim="jamminus md" x="-15" y="-16" fps="24" loop="false" indices="0,0,0,0,0,0,0,0,0"/>
+</character>

@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="jammi" flipX="true" icon="jammi" color="#A6A8B2" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="idle" anim="jammi idle" x="0" y="0" fps="24" loop="false"/>
+	<anim name="singUP" anim="jammi up" x="-40" y="14" fps="24" loop="false"/>
+	<anim name="singLEFT" anim="jammi right" x="77" y="-5" fps="24" loop="false"/>
+	<anim name="singRIGHT" anim="jammi left" x="-63" y="25" fps="24" loop="false"/>
+	<anim name="singDOWN" anim="jammi down" x="9" y="-34" fps="24" loop="false"/>
+	<anim name="hey" anim="jammi hey" x="175" y="-7" fps="24" loop="false"/>
+	<anim name="kiss" anim="jammi kiss" x="535" y="272" fps="24" loop="false"/>
+	<anim name="singLEFT-alt" anim="jammi altright" x="136" y="55" fps="24" loop="false"/>
+	<anim name="singUP-alt" anim="jammi altup" x="17" y="-6" fps="24" loop="false"/>
+	<anim name="singRIGHT-alt" anim="jammi altleft" x="286" y="349" fps="24" loop="false"/>
+	<anim name="singDOWN-alt" anim="jammi altdown" x="197" y="81" fps="24" loop="false"/>
+	<anim name="singRIGHTmiss" anim="jammi missl" x="-113" y="-116" fps="24" loop="false"/>
+	<anim name="singUPmiss" anim="jammi missu" x="-136" y="-120" fps="24" loop="false"/>
+	<anim name="singLEFTmiss" anim="jammi missr" x="-120" y="-70" fps="24" loop="false"/>
+	<anim name="singDOWNmiss" anim="jammi missd" x="-125" y="-93" fps="24" loop="false"/>
+</character>

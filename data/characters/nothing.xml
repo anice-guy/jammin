@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character x="10000" y="-250" sprite="nu" scale="0.1" flipX="true" camx="10000" camy="500" isPlayer="true" icon="jamminus" color="#000000" holdTime="6.1">
+	<anim name="firstDeath" anim="nu first" x="-40" y="-70" fps="24" loop="false"/>
+	<anim name="deathLoop" anim="nu first" x="40" y="0" fps="24" loop="false" indices="24"/>
+	<anim name="deathConfirm" anim="nu end" x="0" y="0" fps="24" loop="false"/>
+</character>
