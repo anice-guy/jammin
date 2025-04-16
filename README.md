@@ -1,2 +1,3 @@
 we jammin yo
-yeah ultra-Jammin'!
+jammin on a friday night, thats how i like it.
+DEV REPOSITORY DO NOT LEAK.
