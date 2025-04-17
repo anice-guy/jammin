@@ -5,7 +5,7 @@ jammin on a friday night, thats how i like it.<br>
 for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg
 
 TODO:
-* actually make the todo list lmao @Jammiuwu
+* actually make the todo list lmao
 
 # JAMMIN ON A FRIDAY NIGHT
 fnf oneshot mod made using [Codename Engine](https://codename-engine.com/)
