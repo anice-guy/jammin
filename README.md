@@ -10,9 +10,9 @@ for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg
 * maybe some Q&A's in the github..
 
 # JAMMIN ON A FRIDAY NIGHT
-fnf oneshot mod made using [Codename Engine](https://codename-engine.com/)
+big fnf mod made by friends and amazing people made using [Codename Engine](https://codename-engine.com/)
 
-bf (bfur) was hanging out with his gf (gfur) till suddenlly Daddy D Eareast and Mommy M Earest planned to get rid of bf for once sake at night. so they snuck the fuck in the bf apartment, kidnapped him and use a portals to a known place called JamTown which DD and MM wouldn't mention to the public, so they tuck him out, closed it quick, leaving him stuck in the closet with jammi and vendie in JamTown, and the story begins.
+bf (bfur) was hanging out with his gf (gfur) until they get a phone call on their JamPhone (yes iphones dont exist here) and Jammi calls them over for a BIG party (ofc way better then any other) so they come over to the party, and the story begins... (yes JamTown is what the city is called totally)
 
 ### Tracks include:
 * Jammin
@@ -20,6 +20,7 @@ bf (bfur) was hanging out with his gf (gfur) till suddenlly Daddy D Eareast and 
 * Sneptown (Noobtown but Jammi and Vendie sings)
 * Emptinus
 * and more
+* dont worry this mod will be big dont worry.
 
 # Credits
 Credits are in game (false!)
