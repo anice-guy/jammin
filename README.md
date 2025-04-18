@@ -5,9 +5,8 @@ jammin on a friday night, thats how i like it.<br>
 for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg
 
 ### TODO:
-* actually make the todo list lmao (literally 
+* actually make the todo list lmao (literally)
 * uhhh credits maybe???
-* maybe some Q&A's in the github..
 
 # JAMMIN ON A FRIDAY NIGHT
 big fnf mod made by friends and amazing people made using [Codename Engine](https://codename-engine.com/)
