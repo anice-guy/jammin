@@ -12,7 +12,7 @@ for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg
 # JAMMIN ON A FRIDAY NIGHT
 big fnf mod made by friends and amazing people made using [Codename Engine](https://codename-engine.com/)
 
-bf (bfur) was hanging out with his gf (gfur) until they get a phone call on their JamPhone (yes iphones dont exist here) and Jammi calls them over for a BIG party (ofc way better then any other) so they come over to the party, and the story begins... (yes JamTown is what the city is called totally)
+bf (bfur) was hanging out with his gf (gfur) until they get a phone call on their JamPhone (yes iphones dont exist here) and Jammi calls them over for a BIG party (ofc way better then any other) so they come over to the party, and the story begins... (yes jammi has made them for bf and gf that has cool ass capabilites ngl)
 
 ### Tracks include:
 * Jammin
@@ -20,7 +20,6 @@ bf (bfur) was hanging out with his gf (gfur) until they get a phone call on thei
 * Sneptown (Noobtown but Jammi and Vendie sings)
 * Emptinus
 * and more
-* dont worry this mod will be big dont worry.
 
 # Credits
 Credits are in game (false!)
