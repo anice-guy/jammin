@@ -2,7 +2,7 @@
 jammin on a friday night, thats how i like it.<br>
 **DEV REPOSITORY DO NOT LEAK**<br>
 
-for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg
+for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg<br>
 https://rogerdudler.github.io/git-guide/ if any of yall dont know how to use git (why are you even working on a mod then)
 ### TODO:
 * actually make the todo list lmao (literally)
