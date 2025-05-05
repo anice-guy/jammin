@@ -5,7 +5,7 @@ jammin on a friday night, thats how i like it.<br>
 for any questions about this repo talk to me on discord (a.nice_guy) k thx -angg<br>
 https://rogerdudler.github.io/git-guide/ if any of yall dont know how to use git (why are you even working on a mod then)
 ### TODO:
-* actually make the todo list lmao (literally)
+* actually make the todo list lmao (partially done, check the doc: .[JOAFN' graphic but not really](https://docs.google.com/document/d/1_HDzWBXAftVf89L5wwEStX3dGG8LjDDGvDZTvmcv1j0/edit?tab=t.0).
 * uhhh credits maybe???
 
 # JAMMIN ON A FRIDAY NIGHT
