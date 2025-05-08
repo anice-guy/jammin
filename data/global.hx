@@ -7,7 +7,7 @@ import Sys;
 var setWinIcon = NdllUtil.getFunction("ChangeWindowIcon", "mreow_set_window_icon", 1);
 
 function preStateSwitch() {
-    window.setIcon(Image.fromBytes(Assets.getBytes(Paths.image('engine/mod-icon'))));
+    window.setIcon(Image.fromBytes(Assets.getBytes(Paths.image('mod-icon'))));
     WindowUtils.winTitle = window.title = "Jammin' On A Friday Night";
     Main.framerateSprite.codenameBuildField.text = "^o^";
 }
