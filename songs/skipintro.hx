@@ -4,8 +4,8 @@ import StringTools;
 
 //config
 var config = {
-    checkForBf: true, // def: false
-    beatsBefore: 4, // def: 2
+    checkForBf: false, // def: false
+    beatsBefore: 2, // def: 2
     keybind: 'back', // doesnt do anything rn
 };
 // no more config, stuff below dont touchhhhhhh
