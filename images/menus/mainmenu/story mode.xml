@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="story mode.png">
+<SubTexture name="story mode basic0000" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0001" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0002" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0003" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0004" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0005" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode idle0000" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0006" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0007" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0008" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0009" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0010" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0011" x="0" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0012" x="544" y="0" width="544" height="198" frameX="-47" frameY="-27" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode basic0013" x="0" y="0" width="544" height="200" frameX="-47" frameY="-25" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0000" x="544" y="400" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0001" x="0" y="597" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0002" x="544" y="597" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0003" x="0" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0004" x="544" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0005" x="544" y="597" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0006" x="0" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0007" x="544" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0008" x="544" y="597" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0009" x="0" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0010" x="544" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0011" x="544" y="597" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0012" x="0" y="794" width="544" height="197" frameX="-47" frameY="-28" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0013" x="544" y="198" width="544" height="198" frameX="-47" frameY="-27" frameWidth="650" frameHeight="250" />
+<SubTexture name="story mode white0014" x="0" y="200" width="544" height="200" frameX="-47" frameY="-25" frameWidth="650" frameHeight="250" />
+</TextureAtlas>
