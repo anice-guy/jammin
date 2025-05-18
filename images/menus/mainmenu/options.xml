@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="options.png">
+<SubTexture name="options white0000" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0001" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0002" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0003" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0004" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0005" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0006" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0007" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0008" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0009" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0010" x="682" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0011" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0012" x="341" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0013" x="682" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0014" x="1023" y="0" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0015" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0016" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0017" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0018" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0019" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0020" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0021" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0022" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0023" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0024" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0025" x="0" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0026" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0027" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0028" x="682" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0029" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0030" x="0" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0031" x="682" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0032" x="341" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0033" x="341" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0034" x="682" y="344" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0035" x="1023" y="343" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0036" x="682" y="0" width="341" height="344" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0037" x="0" y="687" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options white0038" x="341" y="687" width="341" height="343" frameX="-4" frameY="-2" frameWidth="350" frameHeight="350" />
+<SubTexture name="options basic0000" x="682" y="687" width="294" height="307" frameX="-27" frameY="-34" frameWidth="350" frameHeight="350" />
+</TextureAtlas>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="freeplay.png">
+<SubTexture name="freeplay white0000" x="0" y="0" width="547" height="194" frameX="-44" frameY="-41" frameWidth="650" frameHeight="250" />
+<SubTexture name="freeplay white0001" x="0" y="194" width="547" height="194" frameX="-44" frameY="-41" frameWidth="650" frameHeight="250" />
+<SubTexture name="freeplay white0002" x="547" y="0" width="547" height="194" frameX="-44" frameY="-41" frameWidth="650" frameHeight="250" />
+<SubTexture name="freeplay basic0000" x="547" y="194" width="547" height="194" frameX="-44" frameY="-41" frameWidth="650" frameHeight="250" />
+<SubTexture name="freeplay basic0001" x="0" y="388" width="547" height="194" frameX="-44" frameY="-41" frameWidth="650" frameHeight="250" />
+<SubTexture name="freeplay basic0002" x="547" y="388" width="547" height="194" frameX="-44" frameY="-41" frameWidth="650" frameHeight="250" />
+</TextureAtlas>
