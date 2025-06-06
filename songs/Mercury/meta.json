@@ -1,0 +1,17 @@
+{
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"Bf"
+	],
+	"icon": "einb",
+	"parsedColor": -59292,
+	"coopAllowed": false,
+	"name": "Mercury",
+	"color": "#FF1864",
+	"customValues": {},
+	"stepsPerBeat": 4,
+	"displayName": "Mercury",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 133
+}
