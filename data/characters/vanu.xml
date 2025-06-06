@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character x="1900" y="700" sprite="vanu" scale="0.9" flipX="true" camx="-800" camy="-1000" icon="candychill" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="idle" anim="vanu idle" x="330" y="530" fps="24" loop="false"/>
+	<anim name="hm" anim="vanu hm" x="322" y="594" fps="18" loop="false"/>
+	<anim name="yo its fenni" anim="vanu yo its fenni" x="323" y="528" fps="18" loop="false"/>
+</character>

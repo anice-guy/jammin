@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="1200" y="100" sprite="boom" scale="0.5" icon="boom" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="danceLeft" anim="boom boing" x="0" y="0" fps="24" loop="false"/>
+	<anim name="danceRight" anim="boom boing" x="0" y="0" fps="24" loop="false"/>
+</character>
