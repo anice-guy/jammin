@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="candychill.png">
+<SubTexture name="candychill left0000" x="2082" y="729" width="519" height="728" frameX="-379" frameY="-239" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0001" x="519" y="734" width="519" height="731" frameX="-377" frameY="-236" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0002" x="0" y="0" width="523" height="734" frameX="-372" frameY="-233" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0003" x="523" y="0" width="521" height="733" frameX="-373" frameY="-234" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0004" x="1044" y="0" width="520" height="732" frameX="-375" frameY="-235" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0005" x="0" y="734" width="519" height="732" frameX="-376" frameY="-235" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0006" x="1038" y="734" width="519" height="731" frameX="-377" frameY="-236" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0007" x="1564" y="0" width="518" height="730" frameX="-378" frameY="-237" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0008" x="2082" y="0" width="519" height="729" frameX="-378" frameY="-238" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill left0009" x="2082" y="729" width="519" height="728" frameX="-379" frameY="-239" frameWidth="1179" frameHeight="1146" />
+<SubTexture name="candychill right0000" x="1564" y="730" width="518" height="728" frameX="-420" frameY="-249" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0001" x="1029" y="2916" width="518" height="718" frameX="-422" frameY="-259" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0002" x="1547" y="2916" width="517" height="718" frameX="-424" frameY="-259" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0003" x="2064" y="2916" width="519" height="718" frameX="-424" frameY="-259" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0004" x="2583" y="2916" width="519" height="718" frameX="-423" frameY="-259" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0005" x="3102" y="2916" width="518" height="717" frameX="-423" frameY="-260" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0006" x="511" y="2916" width="518" height="719" frameX="-422" frameY="-258" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0007" x="2601" y="1447" width="518" height="722" frameX="-422" frameY="-255" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0008" x="1553" y="1466" width="518" height="725" frameX="-421" frameY="-252" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill right0009" x="1564" y="730" width="518" height="728" frameX="-420" frameY="-249" frameWidth="1244" frameHeight="1208" />
+<SubTexture name="candychill yippie0000" x="0" y="1466" width="518" height="728" frameX="-421" frameY="-327" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0001" x="518" y="1466" width="518" height="726" frameX="-422" frameY="-329" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0002" x="2601" y="0" width="518" height="724" frameX="-423" frameY="-331" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0003" x="0" y="2194" width="517" height="722" frameX="-425" frameY="-333" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0004" x="1029" y="2194" width="517" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0005" x="1546" y="2194" width="518" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0006" x="2064" y="2194" width="517" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0007" x="2581" y="2194" width="515" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0008" x="3119" y="0" width="514" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0009" x="3119" y="720" width="513" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0010" x="3119" y="1440" width="512" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0011" x="3119" y="2160" width="511" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0012" x="3633" y="0" width="510" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0013" x="3633" y="720" width="510" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0014" x="0" y="2916" width="511" height="720" frameX="-426" frameY="-335" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0015" x="517" y="2194" width="512" height="722" frameX="-425" frameY="-333" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0016" x="2601" y="724" width="514" height="723" frameX="-424" frameY="-332" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0017" x="2071" y="1466" width="515" height="725" frameX="-423" frameY="-330" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0018" x="1036" y="1466" width="517" height="726" frameX="-422" frameY="-329" frameWidth="1339" frameHeight="1269" />
+<SubTexture name="candychill yippie0019" x="0" y="1466" width="518" height="728" frameX="-421" frameY="-327" frameWidth="1339" frameHeight="1269" />
+</TextureAtlas>

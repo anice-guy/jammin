@@ -1,0 +1,13 @@
+<!DOCTYPE codename-engine-stage>
+<stage zoom="0.8" folder="stages/kuche">
+	<sprite name="kuche" x="0" y="0" sprite="kuche" scroll="1" scale="1.1" zoomfactor="1"/>
+	<sprite name="table" x="0" y="0" sprite="table" scroll="1" scale="1.1" zoomfactor="1"/>
+	<sprite name="yummersgf" x="1350" y="250" sprite="yummersgf" scroll="1" scale="1.15" zoomfactor="1"/>
+
+	<ratings x="0" y="0"/>
+
+	<girlfriend x="700" y="140"/>
+	<dad x="-500" y="40"/>
+	<boyfriend x="1500" y="200"/>
+
+</stage>
