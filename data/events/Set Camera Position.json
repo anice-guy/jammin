@@ -1,0 +1,14 @@
+{
+    "params": [
+		{
+			"name": "X Position",
+			"type": "String",
+			"defaultValue": ""
+		},
+        {
+			"name": "Y Position",
+			"type": "String",
+			"defaultValue": ""
+		}
+	]
+}

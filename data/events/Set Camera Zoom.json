@@ -1,0 +1,14 @@
+{
+    "params": [
+		{
+			"name": "Zoom",
+			"type": "Float(0, 5, 0.1, 2)",
+			"defaultValue": "1"
+		},
+		{
+			"name": "Instant?",
+			"type": "Bool",
+			"defaultValue": "false"
+		}
+	]
+}

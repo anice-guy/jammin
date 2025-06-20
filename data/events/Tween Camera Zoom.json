@@ -1,0 +1,19 @@
+{
+    "params": [
+		{
+			"name": "Zoom",
+			"type": "Float(0, 5, 0.1, 2)",
+			"defaultValue": "1"
+		},
+        {
+			"name": "Duration",
+			"type": "Float(0, 100, 0.1, 2)",
+			"defaultValue": "1"
+		},
+		{
+			"name": "Tween Type",
+			"type": "String",
+			"defaultValue": "linear"
+		}
+	]
+}
