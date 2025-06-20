@@ -7,8 +7,8 @@ function onEvent(e) {
     }
 }
 
-// ily psych
-// https://github.com/ShadowMario/FNF-PsychEngine/blob/main/source/psychlua/LuaUtils.hx#L436C2-L476C3
+// if someone knows a better way or if codename already has this typa function please tell me
+// taken from https://github.com/ShadowMario/FNF-PsychEngine/blob/main/source/psychlua/LuaUtils.hx#L436C2-L476C3
 function getTypeFromString(ease:String) {
     switch(StringTools.trim(ease.toLowerCase(ease))) {
         case 'backin': return FlxEase.backIn;
