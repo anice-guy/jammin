@@ -1,4 +1,5 @@
 //script taken from the cne discord server -angg
+// !!!!!!!!!! REMOVE THIS FILE ON RELEASE !!!!!!!!!!
 var botplay:Bool = false;
 var botplayHits:Int = 0;
 
