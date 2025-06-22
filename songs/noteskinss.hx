@@ -1,0 +1,2 @@
+function onStrumCreation(e) if (e.player == 0 && dad.curCharacter == 'jammiopp') e.sprite = 'game/notes/jamnote';
+function onNoteCreation(e) if (e.strumLineID == 0 && dad.curCharacter == 'jammiopp') e.noteSprite = 'game/notes/jamnote';
