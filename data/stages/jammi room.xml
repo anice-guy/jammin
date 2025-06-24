@@ -1,13 +1,34 @@
 <!DOCTYPE codename-engine-stage>
-<stage zoom="0.65" folder="stages/jammi room">
-	<sprite name="walls" x="0" y="0" sprite="walls" scroll="1" scale="1" zoomfactor="1"/>
-	<sprite name="things" x="0" y="0" sprite="things" scroll="1" scale="1" zoomfactor="1"/>
-	<girlfriend x="1500" y="900"/>
-	<sprite name="yummersgf" x="2300" y="850" sprite="yummersgf" scroll="1" scale="1.15" zoomfactor="1"/>
+<stage zoom="0.65" folder="stages/jammi room" startCamPosY="600" startCamPosX="1000">
+	<spr name="walls" x="0" y="0" sprite="walls"/>
+	<spr name="things" x="0" y="0" sprite="things"/>
 
-	<ratings x="0" y="0"/>
-
+	<spr name="vanu" x="1900" y="700" sprite="vanu" scale="0.9" type="beat"/>
+		<anim name="idle" anim="vanu idle" x="330" y="530"/>
+		<anim name="hm" anim="vanu hm" x="322" y="594" fps="18"/>
+		<anim name="yo its fenni" anim="vanu yo its fenni" x="323" y="528" fps="18"/>
+	<spr/>
 
 	<dad x="800" y="550"/>
 	<boyfriend x="2400" y="830"/>
+
+	<spr name="vendie" x="170" y="220" sprite="eepy vendie" scale="1.2"/>
+		<anim name="idle" anim="eepy vendie idle" x="330" y="530" fps="14" loop="true"/>
+		<anim name="huh" anim="eepy vendie huh" x="272" y="485" fps="16"/>
+	<spr/>
+
+	<spr name="podz" x="50" y="-10" sprite="podz" scale="0.5" type="beat"/>
+		<anim name="danceLeft" anim="podz idle"/>
+		<anim name="danceRight" anim="podz idle"/>
+	<spr/>
+
+	<spr name="candychill" x="680" y="50" sprite="candychill" type="beat"/>
+		<anim name="danceLeft" anim="candychill left" x="280" y="530"/>
+		<anim name="danceRight" anim="candychill right" x="322" y="540"/>
+		<anim name="yippie" anim="candychill yippie" x="323" y="619" fps="18"/>
+	<spr/>
+
+	<spr name="yummersgf" x="2300" y="850" sprite="yummersgf" scale="1.15" type="beat"/>
+		<anim name="idle" anim="yummersgf nom"/>
+	<spr/>
 </stage>
