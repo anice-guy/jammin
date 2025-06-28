@@ -10,4 +10,7 @@
 
 	<dad x="800" y="550"/>
 	<boyfriend x="2400" y="830"/>
+
+	<sprite name="vanu" x="900" y="1070" sprite="vanu" scroll="1" scale="1.0" zoomfactor="1"/>
+
 </stage>

@@ -1,0 +1,18 @@
+{
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"bf",
+		"vendie"
+	],
+	"icon": "jammi",
+	"parsedColor": -5855054,
+	"coopAllowed": false,
+	"name": "jammin'",
+	"color": "#A6A8B2",
+	"customValues": {},
+	"stepsPerBeat": 4,
+	"displayName": "Jammin'",
+	"needsVoices": true,
+	"beatsPerMeasure": 4,
+	"bpm": 100
+}
