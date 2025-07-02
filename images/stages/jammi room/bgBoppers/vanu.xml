@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="vanu.png">
+<SubTexture name="vanu hm0000" x="1322" y="3143" width="660" height="782" frameX="-282" frameY="-250" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0001" x="3300" y="785" width="660" height="784" frameX="-282" frameY="-248" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0002" x="3300" y="1569" width="660" height="784" frameX="-282" frameY="-248" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0003" x="1322" y="1572" width="660" height="785" frameX="-282" frameY="-247" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0004" x="0" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0005" x="660" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0006" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0007" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0008" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0009" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0010" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0011" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0012" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0013" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0014" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0015" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0016" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0017" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0018" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0019" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0020" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0021" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0022" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0023" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0024" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0025" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0026" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0027" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0028" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0029" x="1320" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0030" x="0" y="786" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0031" x="0" y="786" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0032" x="0" y="786" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0033" x="660" y="786" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0034" x="1320" y="786" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0035" x="1980" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0036" x="1980" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0037" x="1980" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0038" x="1980" y="0" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0039" x="1980" y="786" width="660" height="786" frameX="-282" frameY="-246" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0040" x="2640" y="0" width="660" height="785" frameX="-282" frameY="-247" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0041" x="2640" y="785" width="660" height="785" frameX="-282" frameY="-247" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0042" x="3300" y="2353" width="660" height="784" frameX="-282" frameY="-248" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0043" x="2640" y="1570" width="660" height="783" frameX="-282" frameY="-249" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu hm0044" x="1322" y="3143" width="660" height="782" frameX="-282" frameY="-250" frameWidth="1262" frameHeight="1231" />
+<SubTexture name="vanu idle0000" x="1982" y="3143" width="661" height="782" frameX="-155" frameY="-186" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0001" x="3961" y="1562" width="661" height="780" frameX="-155" frameY="-188" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0002" x="4622" y="1557" width="661" height="777" frameX="-155" frameY="-191" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0003" x="4622" y="779" width="661" height="778" frameX="-155" frameY="-190" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0004" x="4622" y="0" width="661" height="779" frameX="-155" frameY="-189" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0005" x="3961" y="2342" width="661" height="780" frameX="-155" frameY="-188" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0006" x="3961" y="3122" width="661" height="780" frameX="-155" frameY="-188" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0007" x="3961" y="0" width="661" height="781" frameX="-155" frameY="-187" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0008" x="3961" y="781" width="661" height="781" frameX="-155" frameY="-187" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0009" x="1982" y="3143" width="661" height="782" frameX="-155" frameY="-186" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0010" x="1982" y="3143" width="661" height="782" frameX="-155" frameY="-186" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0011" x="1982" y="3143" width="661" height="782" frameX="-155" frameY="-186" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu idle0012" x="1982" y="3143" width="661" height="782" frameX="-155" frameY="-186" frameWidth="1143" frameHeight="1143" />
+<SubTexture name="vanu yo its fenni0000" x="2643" y="3143" width="661" height="782" frameX="-360" frameY="-184" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0001" x="0" y="3143" width="661" height="784" frameX="-360" frameY="-182" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0002" x="0" y="1572" width="661" height="786" frameX="-360" frameY="-180" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0003" x="0" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0004" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0005" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0006" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0007" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0008" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0009" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0010" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0011" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0012" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0013" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0014" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0015" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0016" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0017" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0018" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0019" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0020" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0021" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0022" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0023" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0024" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0025" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0026" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0027" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0028" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0029" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0030" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0031" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0032" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0033" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0034" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0035" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0036" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0037" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0038" x="661" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0039" x="1322" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0040" x="1983" y="2358" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0041" x="661" y="1572" width="661" height="786" frameX="-360" frameY="-180" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0042" x="3300" y="0" width="661" height="785" frameX="-360" frameY="-181" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0043" x="661" y="3143" width="661" height="783" frameX="-360" frameY="-183" frameWidth="1341" frameHeight="1112" />
+<SubTexture name="vanu yo its fenni0044" x="2643" y="3143" width="661" height="782" frameX="-360" frameY="-184" frameWidth="1341" frameHeight="1112" />
+</TextureAtlas>
