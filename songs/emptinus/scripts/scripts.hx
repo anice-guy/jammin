@@ -1,7 +1,1 @@
-var hudStuffs = [scoreTxt, accuracyTxt, missesTxt, iconP2];
-
-function postCreate() {
-	for (item in hudStuffs) {
-		item.visible = false;
-	}
-}
+function postCreate() for (item in [scoreTxt, accuracyTxt, missesTxt, iconP2])  item.visible = false;
