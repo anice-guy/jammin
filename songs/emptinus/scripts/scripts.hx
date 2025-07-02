@@ -1,12 +1,7 @@
-import funkin.backend.utils.ShaderResizeFix;
-import Sys;
-import flixel.FlxSprite;
-import Std;
+var hudStuffs = [scoreTxt, accuracyTxt, missesTxt, iconP2];
 
-var totalTime:Float;
-var songLength;
-
-function postCreate()
-{
-	scoreTxt.visible = iconP2.visible = accuracyTxt.visible = missesTxt.visible = false;
+function postCreate() {
+	for (item in hudStuffs) {
+		item.visible = false;
+	}
 }
