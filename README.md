@@ -1,5 +1,5 @@
 # we jammin yo
-big fnf mod made by friends and amazing people made using [Codename Engine](https://codename-engine.com/)
+big fnf mod made by friends and amazing people (angg) made using [Codename Engine](https://codename-engine.com/)
 
 for any questions about this repo, contact me on discord (a.nice_guy) -angg<br>
 if any of yall dont know how to use git go [here](https://rogerdudler.github.io/git-guide/) for a small guide
