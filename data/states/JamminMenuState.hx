@@ -97,7 +97,6 @@ function create() {
 	versionText.scrollFactor.set();
 	add(versionText);
 
-	trace(menuOptions.length);
 	changeItem();
 }
 
@@ -198,12 +197,11 @@ function update(elapsed:Float) {
 	}
 }
 
-function beatHit(curBeat:Int) {
-	if (curBeat % 2 == 0)
-		FlxG.camera.zoom += 0.01;
+function measureHit(measure:Int)
+	FlxG.camera.zoom += 0.01;
 
+function beatHit(curBeat:Int)
 	menuSprites.members[0].animation.play(beat_itemAnim, true);
-}
 
 function selectItem() {
 	var item:FlxSprite;
@@ -224,7 +222,6 @@ function selectItem() {
 	}
 
 	if (option == 'awards') {
-		trace('nuh uh');
 		CoolUtil.playMenuSFX(2); // cancel sfx
 		FlxG.camera.shake(0.005, 0.1);
 		return;
@@ -267,7 +264,6 @@ function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'c
 	switch(curColumn) {
 		case 'center':
 			selectedItem = menuSprites.members[curSelected];
-			trace(selectedItem);
 			if (menuOptions[curSelected] == 'story mode') beat_itemAnim = 'selected'; else beat_itemAnim = 'idle';
 		case 'left':
 			selectedItem = leftItem;
