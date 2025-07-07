@@ -101,7 +101,6 @@ function create() {
 }
 
 var selectedSomethin:Bool = false;
-
 function update(elapsed:Float) {
 	if (FlxG.sound.music.volume < 0.8)
 		FlxG.sound.music.volume += 0.5 * elapsed;
@@ -119,8 +118,10 @@ function update(elapsed:Float) {
 			openSubState(new EditorPicker());
 		}
 
+		var allowMouse:Bool = true;
 		var selectedItem:FlxSprite;
-		if ((FlxG.mouse.deltaScreenX != 0 && FlxG.mouse.deltaScreenY != 0) || FlxG.mouse.justPressed) {
+		if (allowMouse && ((FlxG.mouse.deltaScreenX != 0 && FlxG.mouse.deltaScreenY != 0) || FlxG.mouse.justPressed)) {
+			allowMouse = false;
 			switch(curColumn) {
 				case 'center':
 					selectedItem = menuSprites.members[curSelected];
@@ -131,10 +132,12 @@ function update(elapsed:Float) {
 			}
 
 			if(leftItem != null && FlxG.mouse.overlaps(leftItem)) {
+				allowMouse = true;
 				if(selectedItem != leftItem) {
 					changeItem(0, true, 'left');
 				}
 			} else if(rightItem != null && FlxG.mouse.overlaps(rightItem)) {
+				allowMouse = true;
 				if(selectedItem != rightItem) {
 					changeItem(0, true, 'right');
 				}
@@ -148,6 +151,7 @@ function update(elapsed:Float) {
 						if (dist < 0 || distance < dist) {
 							dist = distance;
 							distItem = i;
+							allowMouse = true;
 						}
 					}
 				}
@@ -183,7 +187,7 @@ function update(elapsed:Float) {
 			if (curColumn == 'center')
 				changeItem(controls.UP_P ? -1 : 1);
 
-		if (controls.ACCEPT || FlxG.mouse.justPressed)
+		if (controls.ACCEPT || (FlxG.mouse.justPressed && allowMouse))
 			selectItem();
 
 		if (controls.BACK)
