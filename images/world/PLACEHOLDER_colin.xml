@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="PLACEHOLDER_colin.png">
+<SubTexture name="move-down0000" x="181" y="0" width="61" height="128" frameX="-13" frameY="-5" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-down0001" x="0" y="0" width="60" height="130" frameX="-13" frameY="-4" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-down0002" x="242" y="0" width="61" height="128" frameX="-13" frameY="-5" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-horiz0000" x="122" y="130" width="63" height="127" frameX="-12" frameY="-5" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-horiz0001" x="60" y="0" width="61" height="130" frameX="-13" frameY="-4" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-horiz0002" x="185" y="130" width="62" height="127" frameX="-13" frameY="-5" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-up0000" x="0" y="130" width="61" height="128" frameX="-13" frameY="-5" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-up0001" x="121" y="0" width="60" height="130" frameX="-13" frameY="-4" frameWidth="84" frameHeight="139" />
+<SubTexture name="move-up0002" x="61" y="130" width="61" height="128" frameX="-13" frameY="-5" frameWidth="84" frameHeight="139" />
+</TextureAtlas>

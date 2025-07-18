@@ -118,6 +118,9 @@ function update(elapsed:Float) {
 			openSubState(new EditorPicker());
 		}
 
+		if (FlxG.keys.justPressed.T)
+			FlxG.switchState(new ModState('OpenWorldTest'));
+
 		var allowMouse:Bool = true;
 		var selectedItem:FlxSprite;
 		if (allowMouse && ((FlxG.mouse.deltaScreenX != 0 && FlxG.mouse.deltaScreenY != 0) || FlxG.mouse.justPressed)) {
