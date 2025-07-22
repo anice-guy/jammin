@@ -26,12 +26,10 @@ var rightOption:String = 'options';
 var leftItem:FlxSprite;
 var rightItem:FlxSprite;
 
-var beat_itemAnim:String;
-
 var camFollow:FlxObject;
 
 function create() {
-	DiscordUtil.call("onMenuLoaded", ["Main Menu"]); // for discord rpc
+	DiscordUtil.call("onMenuLoaded", ["Main Menu"]);
 	CoolUtil.playMenuSong();
 
 	camFollow = new FlxObject(0, 0, 1, 1);
@@ -136,14 +134,10 @@ function update(elapsed:Float) {
 
 			if(leftItem != null && FlxG.mouse.overlaps(leftItem)) {
 				allowMouse = true;
-				if(selectedItem != leftItem) {
-					changeItem(0, true, 'left');
-				}
+				if(selectedItem != leftItem) changeItem(0, true, 'left');
 			} else if(rightItem != null && FlxG.mouse.overlaps(rightItem)) {
 				allowMouse = true;
-				if(selectedItem != rightItem) {
-					changeItem(0, true, 'right');
-				}
+				if(selectedItem != rightItem) changeItem(0, true, 'right');
 			} else {
 				var dist:Float = -1;
 				var distItem:Int = -1;
@@ -167,22 +161,18 @@ function update(elapsed:Float) {
 		}
 		switch(curColumn) {
 			case 'center':
-				if(controls.LEFT_P && leftOption != null) {
+				if(controls.LEFT_P && leftOption != null)
 					changeItem(0, true, 'left');
-				}
-				else if(controls.RIGHT_P && rightOption != null) {
+				else if(controls.RIGHT_P && rightOption != null)
 					changeItem(0, true, 'right');
-				}
 
 			case 'left':
-				if(controls.RIGHT_P) {
+				if(controls.RIGHT_P)
 					changeItem();
-				}
 
 			case 'right':
-				if(controls.LEFT_P) {
+				if(controls.LEFT_P)
 					changeItem();
-				}
 
 		}
 
@@ -248,6 +238,7 @@ function selectItem() {
 	});
 }
 
+var beat_itemAnim:String;
 function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'center') {
 	// fuck you hscript
 	change ??= 0;
