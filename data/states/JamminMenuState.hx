@@ -117,7 +117,7 @@ function update(elapsed:Float) {
 		}
 
 		if (FlxG.keys.justPressed.T)
-			FlxG.switchState(new ModState('OpenWorldTest'));
+			FlxG.switchState(new ModState('OPW'));
 
 		var allowMouse:Bool = true;
 		var selectedItem:FlxSprite;
