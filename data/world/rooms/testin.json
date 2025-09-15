@@ -1,0 +1,13 @@
+{
+    "name": "Testing Room",
+    "startPos": [100, 600],
+    "hitboxes": [
+        [600, 300, 166, 168, false],
+        [120, 100, 100, 200],
+        [900, 432, 500, 100]
+    ],
+    "sprites": [
+        {"spr": "testRoom/catto", "x": 600, "y": 300},
+        {"spr": "testRoom/vro", "x": 400, "y": 10, "scale": {"x": 2, "y": 1}}
+    ]
+}
