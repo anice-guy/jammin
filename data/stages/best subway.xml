@@ -1,0 +1,15 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/best subway/" name="best subway" zoom="1">
+	<sprite x="-1918.16888425672" scroll="0.8" sprite="sky" y="-676.996641132114" scale="1.3" name="sky"/>
+	<sprite x="-1946" scroll="0.9" sprite="stars" y="-596.000000000001" type="none" scale="1.3" name="stars"/>
+	<sprite x="-1960.15869021948" scroll="0.95" sprite="idkeffect" y="-163.087786078864" type="none" scale="1.3" name="idkeffect"/>
+	<sprite x="-1966.25804771814" sprite="houses" y="-270.809491396234" type="none" scale="1.3" name="houses"/>
+	<sprite scrolly="0.8" x="-1271" sprite="le moon" y="-870" type="none" name="le moon"/>
+	<sprite x="-1985.28346490956" sprite="bg1" y="694.329550427021" type="none" scale="1.3" name="bg1"/>
+	<sprite x="-1983.50058858689" sprite="bg2" y="552.666071476964" type="none" scale="1.3" name="bg2"/>
+	<girlfriend x="-456.05034569416" y="695.044057219795"/>
+	<sprite x="430.767149869562" sprite="yummersgf" y="890.244759267787" scale="1.15" name="yummersgf"/>
+	<dad x="-1546.38030195055" y="591.833090805204"/>
+	<boyfriend scalex="0.999999823720098" x="406.768705464911" y="834.62623190571"/>
+	<sprite x="-1021.35414971498" sprite="lights" y="513.865238761869" type="none" scale="1.3" name="lights"/>
+</stage>
