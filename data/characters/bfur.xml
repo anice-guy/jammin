@@ -13,4 +13,5 @@
 	<anim name="singDOWN-alt" anim="bfur altd" x="218" y="101" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 	<anim name="singUP-alt" anim="bfur altu" x="153" y="81" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 	<anim name="singRIGHT-alt" anim="bfur altl" y="104" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="idle-alt" anim="bfur up"/>
 </character>

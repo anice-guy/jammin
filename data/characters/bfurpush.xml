@@ -1,0 +1,18 @@
+<!DOCTYPE codename-engine-character>
+<character x="-200" y="-50" flipX="true" camx="-600" camy="-50" isPlayer="true" icon="bf" color="#30B0D1">
+	<anim name="idle" anim="bfurpush idle" x="352" y="-15"/>
+	<anim name="singDOWN" anim="bfurpush down" x="552" y="93" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT" anim="bfurpush right" x="373" y="72" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singLEFT" anim="bfurpush left" x="391" y="48" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singUP" anim="bfurpush up" x="473" y="150" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singDOWN-alt" anim="bfurpush altd" x="514" y="48" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singUP-alt" anim="bfurpush altu" x="511" y="54" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singLEFT-alt" anim="bfurpush altl" x="515" y="40" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT-alt" anim="bfurpush altr" x="357" y="31" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="idle-alt" anim="bfurpush alti" x="447" y="80"/>
+	<anim name="LetsStart" anim="bfurpush letsstart" x="416" y="81" fps="15" indices="1..5,5,5,5,5,5,5,5,5,5,5..9"/>
+	<anim name="singDOWNmiss" anim="bfurpush missd" x="252" y="-129" loop="true"/>
+	<anim name="singUPmiss" anim="bfurpush missu" x="217" y="-133" loop="true"/>
+	<anim name="singLEFTmiss" anim="bfurpush missl" x="242" y="-133" loop="true"/>
+	<anim name="singRIGHTmiss" anim="bfurpush missr" x="227" y="-142" loop="true"/>
+</character>
