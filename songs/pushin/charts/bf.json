@@ -34,6 +34,32 @@
 		},
 		{
 			"params": [
+				1,
+				true
+			],
+			"time": 0,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				false,
+				true,
+				1
+			],
+			"time": 1046.51162790698,
+			"name": "Alt Animation Toggle"
+		},
+		{
+			"params": [
+				false,
+				true,
+				0
+			],
+			"time": 1046.51162790698,
+			"name": "Alt Animation Toggle"
+		},
+		{
+			"params": [
 				false,
 				-16777216,
 				100,
@@ -47,7 +73,7 @@
 				-200,
 				1000,
 				true,
-				127,
+				100,
 				"smoothStep",
 				"In",
 				false
@@ -65,7 +91,45 @@
 				false
 			],
 			"name": "Scroll Speed Change",
-			"time": 19534.8837209302
+			"time": 16744.1860465116
+		},
+		{
+			"params": [
+				0,
+				"Woa",
+				true,
+				"NONE"
+			],
+			"name": "Play Animation",
+			"time": 20232.5581395349
+		},
+		{
+			"params": [
+				false,
+				false,
+				0
+			],
+			"name": "Alt Animation Toggle",
+			"time": 20232.5581395349
+		},
+		{
+			"params": [
+				1,
+				"LetsStart",
+				true,
+				"NONE"
+			],
+			"time": 20930.2325581395,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				false,
+				false,
+				1
+			],
+			"time": 20930.2325581395,
+			"name": "Alt Animation Toggle"
 		},
 		{
 			"params": [
@@ -107,7 +171,7 @@
 			"params": [
 				1
 			],
-			"time": 23546.511627907,
+			"time": 23720.9302325581,
 			"name": "Camera Movement"
 		},
 		{
@@ -3056,7 +3120,7 @@
 			"params": [
 				true,
 				-16777216,
-				12,
+				13,
 				"camGame"
 			],
 			"time": 110581.395348837,
@@ -10167,16 +10231,17 @@
 				}
 			],
 			"characters": [
-				"bfur"
+				"bfurpush"
 			],
 			"type": 1,
 			"visible": true,
+			"strumSpacing": 1,
 			"strumPos": [
 				0,
 				50
 			],
-			"vocalsSuffix": "",
-			"strumLinePos": 0.75
+			"strumLinePos": 0.75,
+			"vocalsSuffix": ""
 		}
 	],
 	"noteTypes": [
