@@ -1,16 +1,10 @@
 <!DOCTYPE codename-engine-stage>
-<stage zoom="0.65" folder="stages/jammi room">
-	<sprite name="walls" x="0" y="0" sprite="walls" scroll="1" scale="1" zoomfactor="1"/>
-	<sprite name="things" x="0" y="0" sprite="things" scroll="1" scale="1" zoomfactor="1"/>
+<stage folder="stages/jammi room/" name="jammi room" zoom="0.65">
+	<sprite sprite="walls" name="walls"/>
+	<sprite sprite="things" name="things"/>
 	<girlfriend x="1500" y="900"/>
-	<sprite name="yummersgf" x="2300" y="850" sprite="yummersgf" scroll="1" scale="1.15" zoomfactor="1"/>
-
-	<ratings x="0" y="0"/>
-
-
-	<dad x="800" y="550"/>
-	<boyfriend x="2400" y="830"/>
-
-	<sprite name="vanu" x="900" y="1070" sprite="vanu" scroll="1" scale="1.0" zoomfactor="1"/>
-
+	<sprite x="2300" sprite="yummersgf" y="850" scale="1.15" name="yummersgf"/>
+	<dad x="1400" y="900"/>
+	<boyfriend x="2060" y="930"/>
+	<sprite x="900" sprite="vanu" y="1070" name="vanu"/>
 </stage>

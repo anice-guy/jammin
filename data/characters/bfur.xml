@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character x="-600" y="-30" flipX="true" camx="-300" camy="-30" isPlayer="true" icon="bf" color="#30B0D1" gameOverChar="bf death" holdTime="6.1">
+<character x="-260" y="-130" flipX="true" camx="-300" camy="-30" isPlayer="true" icon="bf" color="#30B0D1" gameOverChar="bf death" holdTime="6.1">
 	<anim name="idle" anim="bfur idle"/>
 	<anim name="singLEFT" anim="bfur left" x="49" y="63" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 	<anim name="singDOWN" anim="bfur down" x="217" y="124" indices="4,2..0,0,0,0,0,0,0,7..9"/>
@@ -13,5 +13,4 @@
 	<anim name="singDOWN-alt" anim="bfur altd" x="218" y="101" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 	<anim name="singUP-alt" anim="bfur altu" x="153" y="81" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 	<anim name="singRIGHT-alt" anim="bfur altl" y="104" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="idle-alt" anim="bfur up"/>
 </character>
