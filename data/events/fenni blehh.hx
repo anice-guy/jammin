@@ -1,14 +1,14 @@
-var fenni:FunkinSprite;
-importScript('data/camother');
+var fenni:FlxSprite;
 
-function create() {
-    fenni = new FunkinSprite(0, -100, Paths.image('hud/fennibleh'));
+function postCreate() {
+    fenni = new FlxSprite(0, -100);
+    fenni.frames = Paths.getFrames('hud/fennibleh');
+    fenni.animation.addByPrefix('blehh', 'fennibleh bleh', 24, false, true);
     fenni.camera = camOther;
-    fenni.screenCenter(0x01);
+    fenni.screenCenter(FlxAxes.X);
     fenni.x += 290;
-    fenni.addAnim('blehh', 'fennibleh bleh', 24, false, true);
     add(fenni);
 }
 
 function onEvent(e)
-    if (e.event.name == 'fenni blehh') fenni.playAnim('blehh');
+    if (e.event.name == 'fenni blehh') fenni.animation.playAnim('blehh');
