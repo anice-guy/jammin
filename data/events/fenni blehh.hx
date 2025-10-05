@@ -9,8 +9,4 @@ function postCreate() {
     add(fenni);
 }
 
-function onEvent(e) {
-    if (e.event.name == 'fenni blehh') {
-        fenni.playAnim('popup');
-    }
-}
+function onEvent(e) if (e.event.name == 'fenni blehh') fenni.playAnim('popup');
