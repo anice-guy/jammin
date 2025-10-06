@@ -9,6 +9,5 @@ function create() {
         vend.addAnim('idle', 'eepy vendie idle', 24, false, false, null, 300, 530, 1);
         vend.addAnim('huh whuh', 'eepy vendie huh', 16, false, true, null, 272, 485, 0);
         insert(members.indexOf(back)+1, vend);
-        dad.alpha = 0.4;
     //}
 }
