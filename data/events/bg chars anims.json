@@ -1,0 +1,9 @@
+{
+    "params": [
+		{
+			"name": "wat u wanna triger",
+			"type": "String",
+			"defaultValue": "vendie wake"
+		}
+	]
+}
