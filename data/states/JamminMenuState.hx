@@ -6,25 +6,22 @@ import funkin.backend.system.Controls.Control;
 import funkin.menus.credits.CreditsMain;
 import funkin.editors.EditorPicker;
 import funkin.menus.ModSwitchMenu;
-import funkin.backend.FunkinText;
 import funkin.options.OptionsMenu;
 import flixel.effects.FlxFlicker;
-import flixel.FlxState;
 import flixel.FlxObject;
 import funkin.backend.assets.ModsFolder;
-import lime.app.Application;
 import sys.FileSystem;
 import haxe.io.Path;
 
 var curColumn:String = 'center';
 var curSelected:Int = 0;
 
-var menuSprites:FlxTypedGroup<FlxSprite>;
+var menuSprites:FlxTypedGroup<FunkinSprite>;
 var menuOptions:Array<String> = ['story mode', 'freeplay', 'credits'];
 var leftOption:String = 'awards';
 var rightOption:String = 'options';
-var leftItem:FlxSprite;
-var rightItem:FlxSprite;
+var leftItem:FunkinSprite;
+var rightItem:FunkinSprite;
 
 var camFollow:FlxObject;
 
@@ -34,56 +31,54 @@ function create() {
 
 	camFollow = new FlxObject(0, 0, 1, 1);
 	add(camFollow);
-
-	var art:Array = FileSystem.readDirectory(ModsFolder.modsPath + ModsFolder.currentModFolder + '/images/menus/mainmenu/randomArt');
-	var bg:FlxSprite = new FlxSprite().loadGraphic(Paths.image('menus/mainMenuBG'));
-	var randomArt:FlxSprite = new FlxSprite(1070, -30).loadGraphic(Paths.image('menus/mainmenu/randomArt/' + Path.withoutExtension(art[FlxG.random.int(0, art.length - 1)])));
-	randomArt.scale.set(0.35, 0.35);
-	randomArt.updateHitbox();
 	
-	add(randomArt);
-	add(bg);
-
+	var bg = new FunkinSprite(0, 0, Paths.image('menus/mainMenuBG'));
 	bg.scale.set(1.05, 1.05);
 	bg.updateHitbox();
-	bg.screenCenter(0x01);
+	bg.screenCenter(FlxAxes.X);
 	bg.x += FlxG.width * 0.025;
 	bg.antialiasing = true;
-
+	add(bg);
+	
+	var artFolder:Array = FileSystem.readDirectory(ModsFolder.modsPath + ModsFolder.currentModFolder + '/images/menus/mainmenu/randomArt');
+	var randomArt = new FunkinSprite(0, bg.y, Paths.image('menus/mainmenu/randomArt/' + Path.withoutExtension(artFolder[FlxG.random.int(0, artFolder.length - 1)])));
+	randomArt.scale.set(0.32, 0.32);
+	randomArt.updateHitbox();
+	randomArt.antialiasing = true;
+	randomArt.x = bg.x + bg.width - randomArt.width;
+	insert(members.indexOf(bg), randomArt);
+	
 	menuSprites = new FlxTypedGroup();
 	add(menuSprites);
 
 	for (i=>option in menuOptions) {
-		var menuItem:FlxSprite = new FlxSprite(0, (bg.y + 20) + (i * 220));
-		menuItem.frames = Paths.getFrames('menus/mainmenu/' + option);
+		var menuItem = new FunkinSprite(0, (bg.y + 20) + (i * 220), Paths.image('menus/mainmenu/' + option));
 		//vendie fucked up :v
 		if (option == 'story mode') {
-			menuItem.animation.addByIndices('idle', option + " basic", [13,12,11,10,9,8,7,6,5,4,3,2,1], '', 24, false);
-			menuItem.animation.addByIndices('selected', option + " white", [14,13,12,11,10,9,8,7,6,5,4,3,2,1], '', 24, false); 
+			menuItem.addAnim('idle', option + " basic", 24, false, true, [13,12,11,10,9,8,7,6,5,4,3,2,1]);
+			menuItem.addAnim('selected', option + " white", 24, false, true, [14,13,12,11,10,9,8,7,6,5,4,3,2,1]); 
 		} else {
-			menuItem.animation.addByPrefix('idle', option + " basic", 24);
-			menuItem.animation.addByPrefix('selected', option + " white", 24);
+			menuItem.addAnim('idle', option + " basic", 24, true);
+			menuItem.addAnim('selected', option + " white", 24, true);
 		}
-		menuItem.animation.play('idle');
-		menuItem.screenCenter(0x01);
+		menuItem.playAnim('idle');
+		menuItem.screenCenter(FlxAxes.X);
 		menuItem.x += FlxG.width * 0.025;
 		menuSprites.add(menuItem);
 		menuItem.antialiasing = true;
 	}
 
-	leftItem = new FlxSprite(-10, 400);
-	leftItem.frames = Paths.getFrames('menus/mainmenu/' + leftOption);
-	leftItem.animation.addByPrefix('idle', leftOption + " basic", 24);
-	leftItem.animation.addByPrefix('selected', leftOption + " white", 24);
-	leftItem.animation.play('selected');
+	leftItem = new FunkinSprite(-10, 400, Paths.image('menus/mainmenu/' + leftOption));
+	leftItem.addAnim('idle', leftOption + " basic", 24, true);
+	leftItem.addAnim('selected', leftOption + " white", 24, true);
+	leftItem.playAnim('selected');
 	menuSprites.add(leftItem);
 	leftItem.antialiasing = true;
 
-	rightItem = new FlxSprite(980, 400);
-	rightItem.frames = Paths.getFrames('menus/mainmenu/' + rightOption);
-	rightItem.animation.addByPrefix('idle', rightOption + " basic", 24);
-	rightItem.animation.addByPrefix('selected', rightOption + " white", 24);
-	rightItem.animation.play('selected');
+	rightItem = new FunkinSprite(980, 400, Paths.image('menus/mainmenu/' + rightOption));
+	rightItem.addAnim('idle', rightOption + " basic", 24, true);
+	rightItem.addAnim('selected', rightOption + " white", 24, true);
+	rightItem.playAnim('selected');
 	menuSprites.add(rightItem);
 	rightItem.antialiasing = true;
 
@@ -120,8 +115,8 @@ function update(elapsed:Float) {
 			FlxG.switchState(new ModState('OPW'));
 
 		var allowMouse:Bool = true;
-		var selectedItem:FlxSprite;
-		if (allowMouse && ((FlxG.mouse.deltaScreenX != 0 && FlxG.mouse.deltaScreenY != 0) || FlxG.mouse.justPressed)) {
+		var selectedItem:FunkinSprite;
+		if (allowMouse && ((FlxG.mouse.deltaScreenX != 0 || FlxG.mouse.deltaScreenY != 0) || FlxG.mouse.justPressed)) {
 			allowMouse = false;
 			switch(curColumn) {
 				case 'center':
@@ -142,7 +137,7 @@ function update(elapsed:Float) {
 				var dist:Float = -1;
 				var distItem:Int = -1;
 				for (i in 0...menuOptions.length) {
-					var memb:FlxSprite = menuSprites.members[i];
+					var memb:FunkinSprite = menuSprites.members[i];
 					if(FlxG.mouse.overlaps(memb)) {
 						var distance:Float = Math.sqrt(Math.pow(memb.getGraphicMidpoint().x - FlxG.mouse.screenX, 2) + Math.pow(memb.getGraphicMidpoint().y - FlxG.mouse.screenY, 2));
 						if (dist < 0 || distance < dist) {
@@ -198,10 +193,10 @@ function measureHit(measure:Int)
 	FlxG.camera.zoom += 0.01;
 
 function beatHit(curBeat:Int)
-	menuSprites.members[0].animation.play(beat_itemAnim, true);
+	menuSprites.members[0].playAnim(beat_itemAnim, true);
 
 function selectItem() {
-	var item:FlxSprite;
+	var item:FunkinSprite;
 	var option:String;
 
 	switch(curColumn) {
@@ -251,14 +246,14 @@ function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'c
 	if (playSound)
 		CoolUtil.playMenuSFX(0, 0.7); // scroll sfx
 
-	menuSprites.forEach(function(spr:FlxSprite) {
-		spr.animation.play('idle', false);
+	menuSprites.forEach(function(spr:FunkinSprite) {
+		spr.playAnim('idle', false, null, false, menuSprites.members['story mode'] == spr ? 7 : 0);
 
 		spr.updateHitbox();
 		spr.centerOffsets();
 	});
 
-	var selectedItem:FlxSprite;
+	var selectedItem:FunkinSprite;
 	switch(curColumn) {
 		case 'center':
 			selectedItem = menuSprites.members[curSelected];
@@ -271,7 +266,7 @@ function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'c
 			beat_itemAnim = 'idle';
 	}
 
-	selectedItem.animation.play('selected', false);
+	selectedItem.playAnim('selected', false, null, false, menuOptions[curSelected] == 'story mode' ? 7 : 0);
 	selectedItem.updateHitbox();
-	selectedItem.centerOffsets();
+	//selectedItem.centerOffsets();
 }
