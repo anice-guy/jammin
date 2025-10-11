@@ -193,7 +193,7 @@ function measureHit(measure:Int)
 	FlxG.camera.zoom += 0.01;
 
 function beatHit(curBeat:Int)
-	menuSprites.members[0].playAnim(beat_itemAnim, true);
+	menuSprites.members[0].playAnim(storyModeBop ? 'selected' : 'idle', true);
 
 function selectItem() {
 	var item:FunkinSprite;
@@ -233,7 +233,7 @@ function selectItem() {
 	});
 }
 
-var beat_itemAnim:String;
+var storyModeBop:Bool;
 function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'center') {
 	// fuck you hscript
 	change ??= 0;
@@ -250,23 +250,19 @@ function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'c
 		spr.playAnim('idle', false, null, false, menuSprites.members['story mode'] == spr ? 7 : 0);
 
 		spr.updateHitbox();
-		spr.centerOffsets();
 	});
 
 	var selectedItem:FunkinSprite;
 	switch(curColumn) {
 		case 'center':
 			selectedItem = menuSprites.members[curSelected];
-			if (menuOptions[curSelected] == 'story mode') beat_itemAnim = 'selected'; else beat_itemAnim = 'idle';
 		case 'left':
 			selectedItem = leftItem;
-			beat_itemAnim = 'idle';
 		case 'right':
 			selectedItem = rightItem;
-			beat_itemAnim = 'idle';
 	}
+	storyModeBop = curColumn == 'left' || 'right' ? false : (menuOptions[curSelected] == 'story mode' ? true : false);
 
 	selectedItem.playAnim('selected', false, null, false, menuOptions[curSelected] == 'story mode' ? 7 : 0);
 	selectedItem.updateHitbox();
-	//selectedItem.centerOffsets();
 }
