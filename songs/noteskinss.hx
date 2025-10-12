@@ -1,15 +1,15 @@
 var charToApply = ['jammi', 'jammi-alt', 'jampush'];
 
 function onStrumCreation(e) {
-    var charName:String = e.note.strumLine.characters[0].curCharacter; // this shit might not be necessary but i dont care at this point
+    var charName = e.strum.strumLine.characters[0].curCharacter;
     for (fuck in charToApply)
-        if (fuck == dad.curCharacter) 
+        if (charName == fuck) 
             e.sprite = 'game/notes/jamnote';
 }
 
 function onNoteCreation(e) {
-    var charName:String = e.note.strumLine.characters[0].curCharacter;
+    var charName = e.note.strumLine.characters[0].curCharacter;
     for (fuck in charToApply)
-        if (fuck == dad.curCharacter) 
-            e.sprite = 'game/notes/jamnote';
+        if (charName == fuck) 
+            e.noteSprite = 'game/notes/jamnote';
 }
