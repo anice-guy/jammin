@@ -1,8 +1,0 @@
-<!DOCTYPE codename-engine-character>
-<character x="200" sprite="ein" scale="0.8" camx="50" camy="-200" icon="jammi" gameOverChar="jammi-dead" holdTime="6.1">
-	<anim name="idle" anim="ein idle" x="0" y="0" fps="24" loop="false"/>
-	<anim name="singUP" anim="ein up" x="344" y="595" fps="24" loop="false" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singLEFT" anim="ein right" x="401" y="410" fps="24" loop="false" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singRIGHT" anim="ein left" x="330" y="489" fps="24" loop="false" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singDOWN" anim="ein down" x="216" y="242" fps="24" loop="false" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-</character>
