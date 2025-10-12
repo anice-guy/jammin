@@ -1,0 +1,19 @@
+{
+    "params": [
+        {
+            "name": "Camera",
+            "type": " DropDown('camGame', 'camHUD', 'camOther')",
+            "defaultValue": "camHUD"
+        },
+        {
+            "name": "Target Alpha",
+            "type": "Float(0, 1, 0.001, 2)",
+            "defaultValue": 1
+        },
+        {
+            "name": "Duration In Steps",
+            "type": "Int(0, 999, 1)",
+            "defaultValue": 1
+        }
+    ]
+}
