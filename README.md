@@ -10,4 +10,4 @@ if any of yall dont know how to use git go [here](https://rogerdudler.github.io/
 * credits in-game -- (WIP - [Rina](https://github.com/Ra1nnYT) has assumed the role)
 
 
-![why](images/SillyP/huh.png)
+![why](huh.png)
