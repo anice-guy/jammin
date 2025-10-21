@@ -1,14 +1,14 @@
 <!DOCTYPE codename-engine-character>
-<character x="350" y="330" scale="1.2" camx="-250" camy="-400" icon="jammi" color="#A6A8B2">
-	<anim name="idle" anim="jampush idle" x="118.33" y="170.17"/>
-	<anim name="singDOWN" anim="jampush down" x="173.84" y="404.67" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singRIGHT" anim="jampush right" x="120" y="299" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singLEFT" anim="jampush left" x="204.33" y="138.83" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singUP" anim="jampush up" x="181.33" y="231.17" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singDOWN-alt" anim="jampush altd" x="347.5" y="326.66" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singUP-alt" anim="jampush altu" x="314.16" y="505.84" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singRIGHT-alt" anim="jampush altr" x="179.17" y="299.16" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="singLEFT-alt" anim="jampush altl" x="390" y="542.5" indices="4,2..0,0,0,0,7..9"/>
-	<anim name="idle-alt" anim="jampush alti" x="132" y="481" fps="20" loop="true" indices="0,0,0,0,0,0,0,0,0,0..6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0"/>
-	<anim name="Woa" anim="jampush woa" x="132" y="481"/>
+<character x="-330" y="-200" scale="1.2" camx="-110" camy="-200" icon="jammi" color="#A6A8B2">
+	<anim name="idle" anim="jampush idle"/>
+	<anim name="singLEFT" anim="jampush left" x="88" y="-31" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="singDOWN" anim="jampush down" x="57" y="234" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="singUP" anim="jampush up" x="70" y="60" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="singRIGHT" anim="jampush right" x="5" y="129" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="idle-alt" anim="jampush alti" x="14" y="310" fps="20" loop="true" indices="0,0,0,0,0,0,0,0,0,0..6,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0"/>
+	<anim name="Woa" anim="jampush woa" x="13" y="310"/>
+	<anim name="singLEFT-alt" anim="jampush altl" x="272" y="373" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="singDOWN-alt" anim="jampush altd" x="232" y="157" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="singUP-alt" anim="jampush altu" x="199" y="335" indices="4,2..0,0,0,0,7..9"/>
+	<anim name="singRIGHT-alt" anim="jampush altr" x="62" y="129" indices="4,2..0,0,0,0,7..9"/>
 </character>
