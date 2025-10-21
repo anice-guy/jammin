@@ -4,8 +4,9 @@
 	"difficulties": [
 		"bf"
 	],
-	"color": "#4A54CD",
+	"color": -11905843,
 	"coopAllowed": false,
+	"name": "pushin",
 	"stepsPerBeat": 4,
 	"displayName": "Pushin'",
 	"beatsPerMeasure": 4,
