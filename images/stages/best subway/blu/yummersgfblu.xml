@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?><TextureAtlas imagePath="yummersgfblu.png">
+<SubTexture name="yummersgfblu nom0000" x="0" y="0" width="417" height="610" frameX="-264" frameY="-93" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0001" x="417" y="0" width="416" height="609" frameX="-264" frameY="-94" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0002" x="1249" y="0" width="415" height="608" frameX="-264" frameY="-95" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0003" x="1664" y="0" width="415" height="608" frameX="-264" frameY="-96" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0004" x="415" y="610" width="414" height="607" frameX="-264" frameY="-97" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0005" x="1243" y="610" width="413" height="606" frameX="-264" frameY="-98" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0006" x="2069" y="610" width="413" height="605" frameX="-264" frameY="-99" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0007" x="413" y="1218" width="412" height="604" frameX="-264" frameY="-100" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0008" x="1237" y="1218" width="411" height="603" frameX="-264" frameY="-101" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0009" x="1648" y="1218" width="411" height="603" frameX="-264" frameY="-102" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0010" x="2059" y="1218" width="411" height="603" frameX="-264" frameY="-101" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0011" x="825" y="1218" width="412" height="604" frameX="-264" frameY="-100" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0012" x="0" y="1218" width="413" height="605" frameX="-264" frameY="-99" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0013" x="1656" y="610" width="413" height="606" frameX="-264" frameY="-98" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0014" x="829" y="610" width="414" height="607" frameX="-264" frameY="-97" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0015" x="2079" y="0" width="415" height="608" frameX="-264" frameY="-96" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0016" x="0" y="610" width="415" height="608" frameX="-264" frameY="-95" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0017" x="833" y="0" width="416" height="609" frameX="-264" frameY="-94" frameWidth="770" frameHeight="782"/>
+<SubTexture name="yummersgfblu nom0018" x="0" y="0" width="417" height="610" frameX="-264" frameY="-93" frameWidth="770" frameHeight="782"/>
+</TextureAtlas>
