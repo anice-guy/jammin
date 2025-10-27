@@ -116,7 +116,7 @@ function update(elapsed:Float) {
 
 		var allowMouse:Bool = true;
 		var selectedItem:FunkinSprite;
-		if (allowMouse && ((FlxG.mouse.deltaScreenX != 0 || FlxG.mouse.deltaScreenY != 0) || FlxG.mouse.justPressed)) {
+		if (allowMouse && (FlxG.mouse.justMoved || FlxG.mouse.justPressed)) {
 			allowMouse = false;
 			switch(curColumn) {
 				case 'center':
