@@ -1,10 +1,10 @@
 <!DOCTYPE codename-engine-stage>
-<stage folder="stages/best subway/" name="best subway" zoom="1">
+<stage folder="stages/best subway/" name="best subway" zoom="0.4">
 	<sprite x="-1920" scroll="0.8" sprite="sky" y="-677" scale="1.3" name="sky"/>
 	<sprite x="-1905" scroll="0.9" sprite="stars" y="-647" type="none" scale="1.3" name="stars"/>
 	<sprite x="-1981" sprite="houses" y="-560" type="none" scale="1.3" name="houses"/>
 	<sprite x="534" sprite="susi-light" y="392" scale="0.4" angle="-0.98" name="susi-light"/>
-	<sprite scrolly="0.8" x="-1271" sprite="le moon" y="-870" type="none" name="le moon"/>
+	<sprite scrolly="0.8" x="-1270" sprite="le moon" y="-870" type="none" name="le moon"/>
 	<sprite x="-1985" sprite="bg1" y="694" type="none" scale="1.3" name="bg1"/>
 	<sprite x="-1983" sprite="bg2" y="553" type="none" scale="1.3" name="bg2"/>
 	<girlfriend x="-456" scroll="1" y="695"/>
@@ -12,4 +12,5 @@
 	<dad x="-1000" y="910"/>
 	<boyfriend x="100" y="910"/>
 	<sprite x="-1020" sprite="lights" y="515" type="none" scale="1.3" name="lights"/>
+	<sprite x="19600" sprite="train" y="1100" type="none" scale="6" name="train"/>
 </stage>
