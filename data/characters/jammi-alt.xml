@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character x="-600" y="-350" scale="0.9" flipX="true" camy="-50" icon="jammi" color="#A6A8B2" gameOverChar="jammi-dead" holdTime="6.1">
+<character sprite="jammi opt" x="-600" y="-350" scale="0.9" flipX="true" camy="-50" icon="jammi" color="#A6A8B2" gameOverChar="jammi-dead" holdTime="6.1">
 	<anim name="idle" anim="jammi opt idle"/>
 	<anim name="singRIGHT" anim="jammi opt left" x="-61" y="25" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 	<anim name="singUP" anim="jammi opt up" x="-41" y="13" indices="4,2..0,0,0,0,0,0,0,7..9"/>
