@@ -1,13 +1,21 @@
 {
-    "name": "Testing Room",
-    "startPos": [100, 600],
-    "hitboxes": [
-        [600, 300, 166, 168, false],
-        [120, 100, 100, 200],
-        [900, 432, 500, 100]
-    ],
-    "sprites": [
-        {"spr": "testRoom/catto", "x": 600, "y": 300},
-        {"spr": "testRoom/vro", "x": 400, "y": 10, "scale": {"x": 2, "y": 1}}
+    "name": "testing room",
+    "spawnPos": {"x": 200, "y": 400},
+    "objects": [
+        {
+            "type": "graphic",
+            "texture": "catto",
+            "position": {"x": 0, "y": 0},
+            "scale": {"scaleX": 2, "scaleY": 1},
+            "angle": 45
+        },
+        {
+            "type": "solid",
+            "position": {"x": 0, "y": 500},
+            "dimensions": {"width": 300, "height": 500},
+            "color": {"r": 255, "g": 255, "b": 0},
+            "isHitbox": true,
+            "visible": true
+        }
     ]
 }

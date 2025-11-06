@@ -1,4 +1,7 @@
 import flixel.FlxObject;
+
+import jammin.openworld.MapSprite;
+
 private var _sides = {left: 0x0001, right: 0x0010};
 
 var player:FlxSprite; 
@@ -7,15 +10,16 @@ var walkSpeed = 100;
 
 
 var hitboxGrp;
-var sprGrp;
+var mapObjs;
 
 function create() {
     hitboxGrp = new FlxGroup();
-    sprGrp = new FlxGroup();
-    add(sprGrp);
+    mapObjs = new FlxGroup();
+    add(mapObjs);
     add(hitboxGrp);
 
-    player = new FlxObject(0,0,20,20);
+    player = new FlxSprite().makeSolid(30, 30, FlxColor.RED);
+    //player = new FlxObject(0,0,20,20);
 
     _plrSpr = new FlxSprite();
     _plrSpr.frames = Paths.getFrames('world/characters/PLACEHOLDER_colin');
@@ -38,30 +42,18 @@ function create() {
 }
 
 function loadMap(mapName:String) {
-    for(i in hitboxGrp) i.destroy();
-    for(i in sprGrp) i.destroy();
+    for(i in mapObjs) i.destroy();
 
     var raw:String = Assets.getText(Paths.json('world/rooms/' + mapName));
     var mapData = Json.parse(raw);
 
-    for (hb in mapData.hitboxes) {
-        var hitbox = new FlxSprite(hb[0], hb[1]);
-        hitbox.makeGraphic(hb[2], hb[3], FlxColor.CYAN);
-        hitbox.updateHitbox();
-        hitbox.immovable = true;
-        if (hb[4] != null) hitbox.visible = hb[4];
-        hitboxGrp.add(hitbox);
+    for (obj in mapData.objects) {
+        var spr:MapSprite = new MapSprite(obj, mapName);
+        mapObjs.add(spr);
+        if (spr.isHitbox) hitboxGrp.add(spr);
     }
 
-    for (esprit in mapData.sprites) {
-        var spr = new FlxSprite(esprit.x, esprit.y, Paths.image('world/'+esprit.spr));
-        if (Reflect.hasField(esprit, 'scale')) {
-            spr.scale.set(esprit.scale.x, esprit.scale.y);
-            spr.updateHitbox();
-        }
-        sprGrp.add(spr);
-    }
-    player.setPosition(mapData.startPos[0], mapData.startPos[1]);
+    player.setPosition(mapData.spawnPos.x, mapData.spawnPos.y);
 }
 
 
@@ -119,7 +111,7 @@ function update(elapsed:Float) {
             _plrSpr.animation.play(action + '-down');
     }
 
-    _plrSpr.setPosition(player.x - 32, player.y - 110);
+    _plrSpr.setPosition(player.x + ((player.width/2) - (_plrSpr.width/2)), player.y - (_plrSpr.height - (player.height/2)) + 20);
 }
 
 //prevents jittery movement while moving against a wall
