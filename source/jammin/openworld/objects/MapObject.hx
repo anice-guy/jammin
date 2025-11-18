@@ -1,6 +1,6 @@
-import jammin.openworld.NPC;
+import jammin.openworld.objects.Actor;
 
-class MapSprite extends FunkinSprite {
+class MapObject extends FunkinSprite {
     public var type:String;
     public var isHitbox:Bool = false;
     private var tint = 0xFFFFFFFF;
