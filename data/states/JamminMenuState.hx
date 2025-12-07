@@ -39,14 +39,28 @@ function create() {
 	bg.x += FlxG.width * 0.025;
 	bg.antialiasing = true;
 	add(bg);
+
+	var folder:String = '/menus/mainmenu/randomArt/';
+	var artImages:Array = [];
 	
-	var artFolder:Array = FileSystem.readDirectory(ModsFolder.modsPath + ModsFolder.currentModFolder + '/images/menus/mainmenu/randomArt');
-	var randomArt = new FunkinSprite(0, bg.y, Paths.image('menus/mainmenu/randomArt/' + Path.withoutExtension(artFolder[FlxG.random.int(0, artFolder.length - 1)])));
-	randomArt.scale.set(0.32, 0.32);
-	randomArt.updateHitbox();
-	randomArt.antialiasing = true;
-	randomArt.x = bg.x + bg.width - randomArt.width;
-	insert(members.indexOf(bg), randomArt);
+	// this is kinda overcomplicated but idc
+	// filter out any other files that doesnt end on png, jpg or bmp
+	for (file in FileSystem.readDirectory(Paths.getAssetsRoot() + '/images' + folder)) {
+		var ext = Path.extension(file);
+		var name = Path.withoutExtension(file);
+		if (ext == 'jpg' || ext == 'png' || ext == 'bmp') artImages.push([name, ext]);
+		trace(name);
+	}
+	
+	// actually make the art sprite lolz
+	var random:Int = FlxG.random.int(0, artImages.length - 1);
+	var artImage = new FunkinSprite(0, 0, Paths.image(folder + artImages[random][0], null, false, artImages[random][1]));
+	artImage.setGraphicSize(275);
+	artImage.updateHitbox();
+	artImage.antialiasing = true;
+	artImage.x = bg.x + bg.width - artImage.width;
+	artImage.y = ((bg.y + 405) / 2) - (artImage.height / 2);
+	insert(members.indexOf(bg), artImage);
 	
 	menuSprites = new FlxTypedGroup();
 	add(menuSprites);
@@ -85,7 +99,7 @@ function create() {
 	FlxG.camera.follow(camFollow, null, 0.06);
 	FlxG.mouse.visible = true;
 
-	var versionText:FunkinText = new FunkinText(5, FlxG.height - 2, 0, '[' + controls.getKeyName(Control.SWITCHMOD) + '] Open Mods menu\n');
+	var versionText:FunkinText = new FunkinText(5, FlxG.height - 2, 0, '[' + controls.getKeyName(Control.SWITCHMOD) + '] Open Mods menu');
 	versionText.y -= versionText.height;
 	versionText.scrollFactor.set();
 	add(versionText);
