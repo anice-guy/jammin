@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-stage>
-<stage folder="stages/jammi room/" name="jammi room" zoom="0.65">
+<stage startCamPosX="1400" startCamPosY="800" folder="stages/jammi room/" name="jammi room" zoom="0.65">
 	<sprite x="750" sprite="room" y="390" type="none" scale="1.8" name="back"/>
 	<girlfriend x="1500" y="900"/>
 	<sprite x="2300" sprite="yummersgf" y="850" scale="1.15" name="yummersgf"/>
