@@ -127,6 +127,9 @@ function update(elapsed:Float) {
 		// hi i give up for now
 		//if (FlxG.keys.justPressed.T)
 			//FlxG.switchState(new ModState('OPW'));
+		
+		if (FlxG.keys.justPressed.N)
+			FlxG.switchState(new ModState('dsshit'));
 
 		var allowMouse:Bool = true;
 		var selectedItem:FunkinSprite;
