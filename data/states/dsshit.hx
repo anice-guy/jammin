@@ -187,7 +187,7 @@ function create() {
     blackLine.cameras = [mainCam];
     add(blackLine);
 
-    nameText = new PaletteText(0, -18, 0, "tu puta madre", 16);
+    nameText = new PaletteText(0, -18, 0, Sys.getEnv("USER"), 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
     nameText.antialiasing = false;
     removeSpacers(nameText);
