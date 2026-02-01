@@ -49,7 +49,6 @@ function create() {
 		var ext = Path.extension(file);
 		var name = Path.withoutExtension(file);
 		if (ext == 'jpg' || ext == 'png' || ext == 'bmp') artImages.push([name, ext]);
-		trace(name);
 	}
 	
 	// actually make the art sprite lolz
@@ -125,8 +124,9 @@ function update(elapsed:Float) {
 			openSubState(new EditorPicker());
 		}
 
-		if (FlxG.keys.justPressed.T)
-			FlxG.switchState(new ModState('OPW'));
+		// hi i give up for now
+		//if (FlxG.keys.justPressed.T)
+			//FlxG.switchState(new ModState('OPW'));
 
 		var allowMouse:Bool = true;
 		var selectedItem:FunkinSprite;
