@@ -3,21 +3,15 @@ import nds.ButtonGroup;
 import nds.Button;
 import nds.PaletteSprite;
 import nds.PaletteText;
-import flixel.FlxBasic;
-import flixel.addons.display.FlxSpriteAniRot;
 import flixel.group.FlxGroup;
-import flixel.math.FlxMath;
-import flixel.math.FlxPoint;
 import flixel.text.FlxText;
 import flixel.util.FlxTimer;
-import openfl.Lib;
+import funkin.backend.system.framerate.Framerate;
 import openfl.display.BitmapData;
 
 import Date;
 import DateTools;
 import Sys;
-
-using flixel.util.FlxSpriteUtil;
 
 enum DSState {
 	Welcome;
@@ -74,8 +68,6 @@ public var overlay:FlxSprite;
 public var message:FlxSprite;
 public var shutdown:FlxText;
 
-import funkin.backend.scripting.HScript;
-
 function create() {
     FlxG.sound.music.stop();
     FlxG.sound.soundTrayEnabled = false;
@@ -99,19 +91,12 @@ function create() {
     FlxG.scaleMode.height = 384;
     //FlxG.resizeWindow(256, 384);
     mainCam = new FlxCamera(0, 0, 256, 384);
-    //mainCam.pixelPerfectRender = true;
+    mainCam.pixelPerfectRender = true;
     FlxG.cameras.add(mainCam);
-    /*var win = Lib.application.window; // just to make this following line shorter
-    win.move(win.x + Std.int((win.width - 512) / 2), win.y + Std.int((win.height - 768) / 2));
-    Lib.current.x = 0;
-    Lib.current.y = 0;
-    Lib.current.scaleX = 2.5;
-    Lib.current.scaleY = 2.5;
-    */
     //Main.fpsVar.visible = false;
+    Framerate.debugMode = 0;
     //FlxG.mouse.load(TitleState.mouse.pixels, 0.8);
     
-
     topScreen = new FlxSprite(0, 0).makeGraphic(256, 192, 0xFFFFFFFF, true);
     topScreen.cameras = [mainCam];
     add(topScreen);
