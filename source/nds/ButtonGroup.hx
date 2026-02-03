@@ -1,22 +1,12 @@
-import flixel.FlxBasic;
-//import flixel.group.FlxTypedGroup;
-import flixel.math.FlxMath;
-import flixel.math.FlxRect;
-import flixel.system.FlxAssets;
-import flixel.text.FlxText;
-import flixel.tweens.FlxEase;
-import flixel.tweens.FlxTween;
-import flixel.util.FlxColor;
-import flixel.util.FlxTimer;
+import funkin.backend.MusicBeatGroup;
 import haxe.io.Bytes;
-import haxe.ds.IntMap;
-import openfl.display.BitmapData;
 import nds.PaletteSprite;
+import nds.Button;
 
 // wow ngl, this code kinda sucks ass, ill prob have to redo a lot
 // though itll be in new classes so i dont have to change a bunch of existing code
 
-class ButtonGroup extends FlxBasic {
+class ButtonGroup extends MusicBeatGroup {
 	// format for path:
 	// byte 1: x and y position to go to when going left and up
 	// byte 2: x and y position to go to when going right and down
@@ -27,16 +17,7 @@ class ButtonGroup extends FlxBasic {
 	public var tweens:Array<FlxTween>;
 	public var movable:Bool;
 	public var cursors:Bool;
-
-    public var members:Array = [];
-
-    public function add(o:Dynamic) {
-        members.push(o);
-    }
-
-    public function remove(o:Dynamic) {
-        members.remove(o);
-    }
+	public var curSelected;
 
 	public override function new(MaxSize:Int = 0, StartPos, Cursor:PaletteSprite, Pathing:String, Buttons:Array<Button>, GridSize) {
 		super(MaxSize);
@@ -148,13 +129,19 @@ class ButtonGroup extends FlxBasic {
 		cursorGroup.bottomleft = temp4;
 	}
 
+	public function select() {
+		if (curSelected.pressable) {
+			//curSelected.state = ButtonState.Held;
+			curSelected.onClick(curSelected);
+		}
+	}
+
 	public function move(direction:Int):Void {
 		if (!movable) {
 			return;
 		}
 		var current:Pathing = grid[Std.int(position.x) << 8 | Std.int(position.y)].pathing;
-		var moveTo = null;
-		switch direction {
+		var moveTo = switch direction {
 			case 0:
 				moveTo = current.left;
 			case 1:
@@ -164,9 +151,9 @@ class ButtonGroup extends FlxBasic {
 			case 3:
 				moveTo = current.down;
 		}
-		if (moveTo == null) {
-			return;
-		}
+
+		if (moveTo == null) return;
+
 		for (tween in tweens) {
 			tween.cancel();
 			tween.destroy();
@@ -191,10 +178,6 @@ class ButtonGroup extends FlxBasic {
 				{x: temp.x - offset.x + temp.cursorOffsets[6] + 2, y: temp.height + temp.y - offset.y + temp.cursorOffsets[7] - 4}, 0.33,
 				{ease: FlxEase.cubeOut}));
 		}
-	}
-
-	override public function update(elapsed:Float) {
-        for (o in members) if (o is FlxBasic) o.update(elapsed);
-		super.update(elapsed);
+		curSelected = temp;
 	}
 }

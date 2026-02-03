@@ -129,7 +129,7 @@ function update(elapsed:Float) {
 			//FlxG.switchState(new ModState('OPW'));
 		
 		if (FlxG.keys.justPressed.N)
-			FlxG.switchState(new ModState('dsshit'));
+			FlxG.switchState(new ModState('DSBiosState'));
 
 		var allowMouse:Bool = true;
 		var selectedItem:FunkinSprite;

@@ -1,24 +1,10 @@
-import flixel.FlxBasic;
 import flixel.group.FlxTypedGroup;
-import flixel.math.FlxMath;
-import flixel.math.FlxPoint;
-import flixel.math.FlxRect;
-import flixel.system.FlxAssets;
-import flixel.text.FlxText;
-import flixel.tweens.FlxEase;
-import flixel.tweens.FlxTween;
-import flixel.util.FlxColor;
-import flixel.util.FlxTimer;
-import haxe.io.Bytes;
-import openfl.display.BitmapData;
 
 enum ButtonState {
 	Normal;
 	Held;
 	Instant;
 }
-
-
 
 class Button extends FlxSprite {
 	public var normal:FlxSprite;
@@ -69,7 +55,7 @@ class Button extends FlxSprite {
 						state = ButtonState.Held;
 					}
 				case ButtonState.Held:
-					var overlaps:Bool = overlapsPoint(FlxG.mouse.getPositionInCameraView(cameras[0]), false, cameras[0]);
+					var overlaps:Bool = overlapsPoint(FlxG.mouse.getPositionInCameraView(camera), false, camera);
 					if (overlaps) {
 						pixels = pressed.pixels;
 					}
@@ -90,7 +76,7 @@ class Button extends FlxSprite {
 
 	public function checkForPress():Bool {
 		if (FlxG.mouse.justPressed) {
-			if (overlapsPoint(FlxG.mouse.getPositionInCameraView(cameras[0]), false, cameras[0])) {
+			if (overlapsPoint(FlxG.mouse.getPositionInCameraView(camera), false, camera)) {
 				return true;
 			}
 		}

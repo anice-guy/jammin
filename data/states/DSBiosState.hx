@@ -1,13 +1,9 @@
-
 import nds.ButtonGroup;
 import nds.Button;
 import nds.PaletteSprite;
 import nds.PaletteText;
 import flixel.group.FlxGroup;
-import flixel.text.FlxText;
-import flixel.util.FlxTimer;
 import funkin.backend.system.framerate.Framerate;
-import openfl.display.BitmapData;
 
 import Date;
 import DateTools;
@@ -89,11 +85,10 @@ function create() {
 
     FlxG.scaleMode.width = 256;
     FlxG.scaleMode.height = 384;
-    //FlxG.resizeWindow(256, 384);
+    FlxG.resizeWindow(256, 384); // fine jammi
     mainCam = new FlxCamera(0, 0, 256, 384);
     mainCam.pixelPerfectRender = true;
     FlxG.cameras.add(mainCam);
-    //Main.fpsVar.visible = false;
     Framerate.debugMode = 0;
     //FlxG.mouse.load(TitleState.mouse.pixels, 0.8);
     
@@ -241,7 +236,6 @@ function create() {
         //FlxG.switchState(new ModState('YSState'));
         trace('fucking');
     }
-    add(game);
 
     pictochat = new Button(33, 265, Paths.image('menus/bios/pictochat'), Paths.image('menus/bios/pictochatPressed'), Paths.image('menus/bios/pictochatAway'), false, false);
     pictochat.antialiasing = false;
@@ -250,7 +244,6 @@ function create() {
     {
         trace("button pressed: pictochat");
     }
-    add(pictochat);
 
     exit = new Button(129, 265, Paths.image('menus/bios/exitBios'), Paths.image('menus/bios/exitBiosPressed'), Paths.image('menus/bios/exitBiosAway'), false, false);
     exit.antialiasing = false;
@@ -274,7 +267,6 @@ function create() {
             });
         });
     }
-    add(exit);
 
     brightness = new Button(10, 367, Paths.image('menus/bios/brightness'), null, null, true, false);
     brightness.antialiasing = false;
@@ -282,6 +274,7 @@ function create() {
     brightness.cursorOffsets = [-7, -6, 9, -6, 9, 5, -7, 5];
     brightness.onClick = function(b:Button)
     {
+        trace('ouhh,,,', overlay.alpha);
         switch overlay.alpha
         {
             case 0.9:
@@ -294,7 +287,6 @@ function create() {
                 overlay.alpha = 0.9;
         }
     }
-    add(brightness);
 
     settings = new Button(117, 362, Paths.image('menus/bios/settings'), Paths.image('menus/bios/settingsPressed'), Paths.image('menus/bios/settingsAway'), false, false);
     settings.antialiasing = false;
@@ -304,7 +296,6 @@ function create() {
     {
         trace("button pressed: settings");
     }
-    add(settings);
 
     alarm = new Button(235, 367, Paths.image('menus/bios/alarm'), null, null, true, false);
     alarm.antialiasing = false;
@@ -314,13 +305,11 @@ function create() {
     {
         trace("button pressed: alarm");
     }
-    add(alarm);
 
     var cursor = new PaletteSprite(0, 0);
     cursor.loadGraphic(Paths.image('menus/bios/dsCursor'));
     cursor.antialiasing = false;
     cursor.cameras = [mainCam];
-    //add(cursor);
 
     mainMenuGroup = new ButtonGroup(0, {x: 0, y: 0}, cursor, "FF8100FFFFFF0FF900F09601FFFFFF18F702FF6F0321AF046FFF05FF7F0339BF047FFF05",
         [game, pictochat, exit, brightness, settings, alarm], {x: 3, y: 4});
@@ -370,6 +359,11 @@ function create() {
     touch.alpha = 0;
     touch.antialiasing = false;
     touch.cameras = [mainCam];
+
+    // remove these lines latur
+    touch.text += "\nPress the C key to change color palette.";
+    touch.y -= (touch.height/2)-5;
+
     add(touch);
 
     //intro = new DSVideo(Paths.video('dsintro'), mainCam, this);
@@ -391,8 +385,8 @@ function fadeInAndOut(text:FlxText) {
     FlxTween.tween(text, {alpha: 1}, 0.5).then(FlxTween.tween(text, {alpha: 0}, 0.5));
 }
 
-function update(elapsed:Float)
-{
+function update(dt) {
+    var fuckyou = dt; // ???????????why does it work with this
     FlxG.stage.quality = 2; //StageQuality.LOW
     if (dsState == DSState.Welcome)
     {
@@ -453,13 +447,10 @@ function update(elapsed:Float)
     }
     else if (dsState == DSState.BIOS)
     {
+        activeGroup.forEach(function(o){if (o is FlxBasic) {o.update(fuckyou);}});
         if (FlxG.keys.justPressed.C)
         {
-            currFav++;
-            if (currFav == 16) {
-                currFav = 0;
-            }
-            trace(currFav);
+            currFav = (++currFav) % 16;
 
             for (o in state) {
                 if (o.hasPalette) {
@@ -469,22 +460,24 @@ function update(elapsed:Float)
 
             activeGroup.cursorGroup.topleft.setPalette(palette, currFav);
         }
-        else if (FlxG.keys.justPressed.LEFT)
+        else if (controls.LEFT_P)
         {
             activeGroup.move(0);
         }
-        else if (FlxG.keys.justPressed.UP)
+        else if (controls.UP_P)
         {
             activeGroup.move(1);
         }
-        else if (FlxG.keys.justPressed.RIGHT)
+        else if (controls.RIGHT_P)
         {
             activeGroup.move(2);
         }
-        else if (FlxG.keys.justPressed.DOWN)
+        else if (controls.DOWN_P)
         {
             activeGroup.move(3);
         }
+        else if (controls.ACCEPT)
+            activeGroup.select();
 
         var now = Date.now();
         var secs = now.getSeconds();
@@ -546,7 +539,7 @@ function update(elapsed:Float)
 // dear haxeflixel:
 // STOP FUCKING SMOOTHING MY LINES IM GOING TO FUCKING KILL YOU
 // sincerely: atpx8
-public function cleanLine(startX, startY, endX, endY, color, image:BitmapData):Float
+public function cleanLine(startX, startY, endX, endY, color, image):Float
 {
     var slope = (endY - startY) / (endX - startX);
     if (slope == Math.POSITIVE_INFINITY)
