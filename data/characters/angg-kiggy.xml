@@ -1,0 +1,12 @@
+<!DOCTYPE codename-engine-character>
+<character scale="1.1" camx="300" camy="20" icon="angg" color="#E5912D">
+	<anim name="idle" anim="angg-kiggy idle"/>
+	<anim name="singDOWN" anim="angg-kiggy down" x="171.31" y="24.33" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT" anim="angg-kiggy right" x="210" y="-30" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singLEFT" anim="angg-kiggy left" x="259" y="1" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singUP" anim="angg-kiggy up" x="256" y="-23" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singLEFT-alt" anim="angg-kiggy altl" x="212" y="94" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singDOWN-alt" anim="angg-kiggy altd" x="216" y="114" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singUP-alt" anim="angg-kiggy altu" x="159.33" y="158.89" indices="4,2..0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT-alt" anim="angg-kiggy altr" x="201" y="174" indices="4,2..0,0,0,0,0,7..9"/>
+</character>
