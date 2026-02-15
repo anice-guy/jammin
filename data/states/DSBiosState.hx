@@ -3,12 +3,13 @@ import nds.Button;
 import nds.PaletteSprite;
 import nds.PaletteText;
 import flixel.group.FlxGroup;
-import flixel.math.FlxMath;
+import hxvlc.flixel.FlxVideoSprite;
 import funkin.backend.system.framerate.Framerate;
 
 import Date;
 import DateTools;
 import Sys;
+import sys.thread.Mutex;
 
 enum DSState {
 	Welcome;
@@ -45,6 +46,8 @@ public var i_moveIn:Array<String>;
 public var dayIndicator:PaletteSprite;
 public var separators:FlxSprite;
 public var intro:DSVideo;
+public final mutex = new Mutex();
+public var finishedVideo:Bool = false;
 public var introStatic:FlxSprite;
 public var broWait:FlxSprite;
 public var touch:FlxText;
@@ -65,7 +68,7 @@ public var overlay:FlxSprite;
 public var message:FlxSprite;
 public var shutdown:FlxText;
 
-public var prevResolution = {width: 1280, height: 720};
+public static var prevWindowProps = {x: 0, y:0, width: 1280, height: 720};
 
 function create() {
     Main.forceGPUOnlyBitmapsOff = true; // I LOVE LIME !!!!!!!!
@@ -87,87 +90,34 @@ function create() {
     // this is the color palette so it shouldnt be added, just loaded so we can use the pixel data
     palette = new FlxSprite(0, 0).loadGraphic(Paths.image('menus/bios/palette'));
 
-    prevResolution.width = FlxG.stage.window.width;
-    prevResolution.height = FlxG.stage.window.height;
+    prevWindowProps.width = FlxG.stage.window.width;
+    prevWindowProps.height = FlxG.stage.window.height;
+    prevWindowProps.x = FlxG.stage.window.x;
+    prevWindowProps.y = FlxG.stage.window.y;
 
     FlxG.scaleMode.width = 256;
     FlxG.scaleMode.height = 384;
     FlxG.resizeWindow(256, 384); // fine jammi
+    FlxG.stage.window.move(
+        prevWindowProps.x + ((prevWindowProps.width / 2) - (256 / 2)),
+        prevWindowProps.y + ((prevWindowProps.height / 2) - (384 / 2))
+    );
+    Framerate.debugMode = 0;
+
     mainCam = new FlxCamera(0, 0, 256, 384);
     mainCam.pixelPerfectRender = true;
+    mainCam.bgColor = FlxColor.WHITE;
     FlxG.cameras.add(mainCam);
-    Framerate.debugMode = 0;
-    //FlxG.mouse.load(TitleState.mouse.pixels, 0.8);
-    
-    topScreen = new FlxSprite(0, 0).makeGraphic(256, 192, 0xFFFFFFFF, true);
-    topScreen.cameras = [mainCam];
-    add(topScreen);
 
-    bottomScreen = new FlxSprite(0, 192).makeGraphic(256, 192, 0xFFFFFFFF, true);
-    bottomScreen.cameras = [mainCam];
-    add(bottomScreen);
-
-    topCanvas = new FlxSprite(0, 0).makeGraphic(256, 192, 0x00000000, true);
+    topCanvas = new FlxSprite(0, 0, Paths.image('menus/bios/topBg'));
     topCanvas.antialiasing = false;
     topCanvas.cameras = [mainCam];
     add(topCanvas);
 
-    bottomCanvas = new FlxSprite(0, 192).makeGraphic(256, 192, 0x00000000, true);
+    bottomCanvas = new FlxSprite(0, 192, Paths.image('menus/bios/bottomBg'));
     bottomCanvas.antialiasing = false;
     bottomCanvas.cameras = [mainCam];
     add(bottomCanvas);
-
-    for (i in 0...192)
-    {
-        var lineCol:FlxColor = 0x00000000;
-        if ((i + 1) % 16 == 0)
-        {
-            lineCol = 0xFFC0C0C0;
-        }
-        else if ((i + 1) % 2 == 1)
-        {
-            lineCol = 0xFFFFFFFF;
-        }
-        else
-        {
-            lineCol = 0xFFE0E0E0;
-        }
-        var lineCol2:FlxColor = lineCol;
-        if ((i + 25) % 48 != 0 && (lineCol2 == 0xFFC0C0C0 || lineCol2 == 0xFF000000))
-        {
-            lineCol2 = 0xFFE0E0E0;
-        }
-        if ((i + 25) % 48 == 0)
-        {
-            lineCol2 = 0xFFC0C0C0;
-        }
-        for (j in 0...256)
-        {
-            topCanvas.pixels.setPixel32(j, i, lineCol);
-            bottomCanvas.pixels.setPixel32(j, i, lineCol2);
-            // holy shit this fucking boolean expression
-            if ((((i + 26) % 48 == 0 || (i + 24) % 48 == 0) && ((j + 18) % 48 == 0 || (j + 16) % 48 == 0)))
-            {
-                bottomCanvas.pixels.setPixel32(j, i, 0xFFC0C0C0);
-            }
-            if ((((j + 18) % 48 == 0 || (j + 16) % 48 == 0) && (3 <= (i + 26) % 48 && (i + 26) % 48 <= 7)))
-            {
-                bottomCanvas.pixels.setPixel32(j, i, 0xFFFFFFFF);
-            }
-        }
-    }
-    for (i in 1...17)
-    {
-        var x = i * 16 - 1;
-        for (j in 0...192)
-        {
-            topCanvas.pixels.setPixel32(x, j, 0xFFC0C0C0);
-            if ((i + 1) % 3 == 0)
-            {
-                bottomCanvas.pixels.setPixel32(x, j, 0xFFC0C0C0);
-            }
-        }
-    }
 
     clock = new FlxSprite(14, 46).loadGraphic(Paths.image('menus/bios/dsclock'));
     clock.antialiasing = false;
@@ -189,7 +139,8 @@ function create() {
     blackLine.cameras = [mainCam];
     add(blackLine);
 
-    nameText = new PaletteText(0, -18, 0, Sys.getEnv("USER"), 16);
+    var name = Sys.getEnv("USERNAME") == null ? Sys.getEnv("USER") : Sys.getEnv("USERNAME"); // this sucks i know
+    nameText = new PaletteText(0, -18, 0, name, 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
     nameText.antialiasing = false;
     removeSpacers(nameText);
@@ -241,22 +192,20 @@ function create() {
     game.cameras = [mainCam];
     game.onClick = function(b:Button) {
         //FlxG.switchState(new ModState('YSState'));
-        trace('fucking');
+        trace('TODO: port YSState');
     }
 
     pictochat = new Button(33, 265, Paths.image('menus/bios/pictochat'), Paths.image('menus/bios/pictochatPressed'), Paths.image('menus/bios/pictochatAway'), false, false);
     pictochat.antialiasing = false;
     pictochat.cameras = [mainCam];
-    pictochat.onClick = function(b:Button)
-    {
+    pictochat.onClick = function(b:Button) {
         trace("button pressed: pictochat");
     }
 
     exit = new Button(129, 265, Paths.image('menus/bios/exitBios'), Paths.image('menus/bios/exitBiosPressed'), Paths.image('menus/bios/exitBiosAway'), false, false);
     exit.antialiasing = false;
     exit.cameras = [mainCam];
-    exit.onClick = function(b:Button)
-    {
+    exit.onClick = function(b:Button) {
         activeGroup.movable = false;
         game.pressable = false;
         pictochat.pressable = false;
@@ -270,8 +219,10 @@ function create() {
             mainCam.fade(FlxColor.BLACK, 0.5, false, ()->{
                 FlxG.scaleMode.width = null;
                 FlxG.scaleMode.height = null;
-                FlxG.stage.window.width = prevResolution.width;
-                FlxG.stage.window.height = prevResolution.height;
+                FlxG.stage.window.width = prevWindowProps.width;
+                FlxG.stage.window.height = prevWindowProps.height;
+                FlxG.stage.window.x = prevWindowProps.x;
+                FlxG.stage.window.y = prevWindowProps.y;
                 FlxG.switchState(new MainMenuState());
             });
         });
@@ -282,30 +233,16 @@ function create() {
     brightness.cameras = [mainCam];
     brightness.cursorOffsets = [-7, -6, 9, -6, 9, 5, -7, 5];
     brightness.extraData = 0; //use as index
-    brightness.onClick = function(b:Button)
-    {
+    brightness.onClick = function(b:Button) {
         var values = [0, 0.4, 0.7, 0.9];
         overlay.alpha = values[b.extraData = FlxMath.wrap(b.extraData + 1, 0, 3)];
-        
-        /*switch overlay.alpha
-        {
-            case 0:
-                overlay.alpha = 0.9;
-            case 0.4:
-                overlay.alpha = 0;
-            case 0.7:
-                overlay.alpha = 0.4;
-            case 0.9:
-                overlay.alpha = 0.7;
-        }*/
     }
 
     settings = new Button(117, 362, Paths.image('menus/bios/settings'), Paths.image('menus/bios/settingsPressed'), Paths.image('menus/bios/settingsAway'), false, false);
     settings.antialiasing = false;
     settings.cameras = [mainCam];
     settings.cursorOffsets = [-2, -1, 3, -1, 3, 0, -2, 0];
-    settings.onClick = function(b:Button)
-    {
+    settings.onClick = function(b:Button) {
         trace("button pressed: settings");
     }
 
@@ -313,8 +250,7 @@ function create() {
     alarm.antialiasing = false;
     alarm.cameras = [mainCam];
     alarm.cursorOffsets = [-7, -6, 9, -6, 9, 5, -7, 5];
-    alarm.onClick = function(b:Button)
-    {
+    alarm.onClick = function(b:Button) {
         trace("button pressed: alarm");
     }
 
@@ -378,8 +314,27 @@ function create() {
 
     add(touch);
 
-    //intro = new DSVideo(Paths.video('dsintro'), mainCam, this);
-    //add(intro);
+    add(intro = new FlxVideoSprite());
+    intro.bitmap.onEndReached.add(function() {
+        intro.destroy();
+        finishedVideo = true;
+    });
+    intro.antialiasing = false;
+
+    Main.execAsync(function() {
+        if (intro.load(Paths.video('dsIntro'))) 
+            new FlxTimer().start(0.001, function(_) {
+                mutex.acquire();
+                intro.play();
+                mutex.release();
+            });
+        else {
+            mutex.acquire();
+            trace('couldnt load vid for sum reason lmao sorry');
+            finishedVideo = true;
+            mutex.release();
+        }
+	});
 
     fadeOut = [introStatic, touch];
     fadeIn1 = [topCanvas, bottomCanvas, clock, clockHands, calendar, dayIndicator];
@@ -402,7 +357,7 @@ function update(dt) {
     FlxG.stage.quality = 2; //StageQuality.LOW
     if (dsState == DSState.Welcome)
     {
-        if (touchTimer == null/* && intro.finished*/)
+        if (touchTimer == null && finishedVideo)
         {
             introStatic.alpha = 1;
             touchTimer = new FlxTimer();
@@ -531,7 +486,7 @@ function update(dt) {
         dateText.text += Std.string(day);
         removeSpacers(dateText);
 
-        clockHands.pixels.fillRect(clockHands.pixels.rect, 0x00);
+        clockHands.pixels.fillRect(clockHands.pixels.rect, FlxColor.TRANSPARENT);
 
         clockHandFix(32, (2 * Math.PI / 60) * mins - Math.PI / 2, 0xFF787878);
         clockHandFix(24, (2 * Math.PI / 12) * hours - Math.PI / 2, 0xFF787878);
