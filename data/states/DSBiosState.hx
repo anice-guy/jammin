@@ -178,7 +178,7 @@ function create() {
     add(dayIndicator);
 
     calendarTextGroup = new FlxTypedGroup();
-    setUpDays(calendarTextGroup, 126, 31);
+    setUpDays(calendarTextGroup, 127, 32);
     calendarTextGroup.cameras = [mainCam];
     add(calendarTextGroup);
 
@@ -622,7 +622,7 @@ public function spaceNum(i:Int, digs:Int):String
     var ret = "";
     for (id in 0...digs)
     {
-        ret = "'" + Std.string(Std.int(i / (Math.pow(10, id))) % 10) + ret;
+        ret = " " + Std.string(Std.int(i / (Math.pow(10, id))) % 10) + ret;
     }
     return ret.substr(1);
 }
@@ -646,13 +646,13 @@ public function setUpDays(group:FlxGroup, offx, offy):Void
     temp.setFormat(Paths.font("BIOSNormal.ttf"), 16, 0xFF000000, 'center');
     if (month < 10)
     {
-        temp.text += "0'" + Std.string(month);
+        temp.text += "0 " + Std.string(month);
     }
     else
     {
         temp.text += spaceNum(month, 2);
     }
-    temp.text += "\"/\"" + spaceNum(year, 4);
+    temp.text += "  /  " + spaceNum(year, 4);
     temp.antialiasing = false;
     removeSpacers(temp, 15);
     group.add(temp);
@@ -687,8 +687,8 @@ public function setUpDays(group:FlxGroup, offx, offy):Void
         }
         if (i - dayOffset + 1 == day)
         {
-            dayIndicator.x = (16 * (i % 7)) + 3 + offx;
-            dayIndicator.y = (16 * Std.int(i / 7)) + 34 + offy;
+            dayIndicator.x = (16 * (i % 7)) + 2 + offx;
+            dayIndicator.y = (16 * Std.int(i / 7)) + 33 + offy;
         }
         temp.setFormat(Paths.font("BIOSSmall.ttf"), 16, col, 'center');
         temp.antialiasing = false;
@@ -720,7 +720,6 @@ public inline function moveShitIn(index:Int, sprite:FlxSprite)
 }
 
 public function shittyForEach(objs, idk, func, index, wipe) {
-    trace(idk);
     for (i=>o in objs) {
         if (o == null) {
             trace(o + " IS NULL!");
@@ -729,7 +728,6 @@ public function shittyForEach(objs, idk, func, index, wipe) {
         if (wipe)
         {
             o.loadGraphic(Paths.image(idk[i]), false, 0, 0, true);
-            trace(i);
         }
         func(index, o);
     }
