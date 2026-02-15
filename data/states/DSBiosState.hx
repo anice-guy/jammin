@@ -459,7 +459,6 @@ function update(dt) {
     }
     else if (dsState == DSState.BIOS)
     {
-        activeGroup.forEach(function(o){if (o is FlxBasic) {o.update(fuckyou);}});
         if (FlxG.keys.justPressed.C)
         {
             currFav = (++currFav) % 16;

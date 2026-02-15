@@ -16,21 +16,20 @@ class Button extends FlxSprite {
 	public var cursorOffsets:Array<Int>;
 	public var extraData:Dynamic;
 
-	override public function new(X:Null<Float> = 0, Y:Null<Float> = 0, normal:String, ?pressed:String, ?mouseAway:String,
-			instant:Bool = false, pressable:Bool = true) {
+	override public function new(X:Null<Float> = 0, Y:Null<Float> = 0, normal:String, ?pressed:String, ?mouseAway:String, instant:Bool = false, pressable:Bool = true) {
 		this.pressable = pressable;
 		super(X, Y);
 		cursorOffsets = [0, 0, 0, 0, 0, 0, 0, 0];
-		state = ButtonState.Instant;
-		if (!instant) {
-			state = ButtonState.Normal;
-		}
+		state = instant ? ButtonState.Instant : ButtonState.Normal;
+		
 		if (mouseAway != null) {
 			this.mouseAway = new FlxSprite().loadGraphic(mouseAway);
 		}
+
 		if (pressed != null) {
 			this.pressed = new FlxSprite().loadGraphic(pressed);
 		}
+
 		this.normal = new FlxSprite().loadGraphic(normal);
 		pixels = this.normal.pixels;
 	}
@@ -39,50 +38,35 @@ class Button extends FlxSprite {
 		if (pressable) {
 			switch (state) {
 				case ButtonState.Instant:
-					if (checkForPress()) {
+					if (overlapsPoint(FlxG.mouse.getPositionInCameraView(camera), false, camera) && FlxG.mouse.justPressed) {
 						onClick(this);
-					}
-					if (pressed != null) {
-						if (FlxG.mouse.pressed && overlapsPoint(FlxG.mouse.getPositionInCameraView(cameras[0]), false, cameras[0])) {
-							pixels = pressed.pixels;
-						}
-						else {
-							pixels = normal.pixels;
-						}
-					}
+						if (pressed != null) pixels = pressed.pixels;
+					} else if (pressed != null) pixels = normal.pixels;
 				case ButtonState.Normal:
-					if (checkForPress()) {
+					if (isMouseHovering() && FlxG.mouse.pressed) {
 						pixels = pressed.pixels;
 						state = ButtonState.Held;
 					}
 				case ButtonState.Held:
-					var overlaps:Bool = overlapsPoint(FlxG.mouse.getPositionInCameraView(camera), false, camera);
-					if (overlaps) {
+					if (isMouseHovering()) {
 						pixels = pressed.pixels;
-					}
-					else {
+					} else {
 						pixels = mouseAway.pixels;
 					}
+
 					if (FlxG.mouse.justReleased) {
 						pixels = normal.pixels;
 						state = ButtonState.Normal;
-						if (overlaps) {
-							onClick(this);
-						}
+						if (isMouseHovering()) onClick(this);
 					}
 			}
 		}
 		super.update(elapsed);
 	}
 
-	public function checkForPress():Bool {
-		if (FlxG.mouse.justPressed) {
-			if (overlapsPoint(FlxG.mouse.getPositionInCameraView(camera), false, camera)) {
-				return true;
-			}
-		}
-		return false;
-	}
+	public function isMouseHovering()
+		return overlapsPoint(FlxG.mouse.getPositionInCameraView(camera), false, camera);
+	
 }
 
 /*//* DONE!: make a better cursor class and a button class that works with it
