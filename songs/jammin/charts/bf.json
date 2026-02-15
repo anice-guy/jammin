@@ -1189,15 +1189,13 @@
 			"time": 98400
 		}
 	],
-	"codenameChart": true,
 	"stage": "jammi room",
+	"codenameChart": true,
 	"chartVersion": "1.6.0",
 	"scrollSpeed": 2.5,
 	"strumLines": [
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "dad",
 			"notes": [
 				{
 					"id": 0,
@@ -2724,20 +2722,24 @@
 					"type": 1
 				}
 			],
+			"position": "dad",
+			"strumScale": 1,
+			"visible": true,
+			"type": 0,
 			"characters": [
 				"jammi-alt"
 			],
-			"type": 0,
-			"visible": true,
 			"strumPos": [
 				0,
 				50
 			],
-			"vocalsSuffix": "",
-			"strumLinePos": 0.25
+			"strumLinePos": 0.25,
+			"vocalsSuffix": ""
 		},
 		{
 			"keyCount": 4,
+			"strumScale": 1,
+			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 0,
@@ -2875,7 +2877,7 @@
 					"id": 2,
 					"sLen": 300,
 					"time": 13050,
-					"type": 1
+					"type": 2
 				},
 				{
 					"id": 0,
@@ -4093,7 +4095,7 @@
 					"id": 2,
 					"sLen": 300,
 					"time": 85050,
-					"type": 1
+					"type": 2
 				},
 				{
 					"id": 0,
@@ -4276,36 +4278,17 @@
 					"type": 1
 				}
 			],
-			"position": "boyfriend",
-			"strumScale": 1,
-			"visible": true,
-			"type": 1,
 			"characters": [
 				"bfur"
 			],
-			"strumPos": [
-				0,
-				50
-			],
-			"strumLinePos": 0.75,
-			"vocalsSuffix": ""
-		},
-		{
-			"keyCount": 4,
-			"strumScale": 1,
-			"position": "girlfriend",
-			"notes": [],
-			"characters": [
-				"eepy-vendie"
-			],
-			"type": 0,
-			"visible": false,
+			"type": 1,
+			"visible": true,
 			"strumPos": [
 				0,
 				50
 			],
 			"vocalsSuffix": "",
-			"strumLinePos": 0.25
+			"strumLinePos": 0.75
 		},
 		{
 			"keyCount": 4,
@@ -4313,9 +4296,9 @@
 			"position": "girlfriend",
 			"strumScale": 1,
 			"visible": false,
-			"type": 2,
+			"type": 0,
 			"characters": [
-				"candychill"
+				"eepy-vendie"
 			],
 			"strumPos": [
 				0,
@@ -4323,6 +4306,23 @@
 			],
 			"strumLinePos": 0.25,
 			"vocalsSuffix": ""
+		},
+		{
+			"keyCount": 4,
+			"strumScale": 1,
+			"position": "girlfriend",
+			"notes": [],
+			"characters": [
+				"candychill"
+			],
+			"type": 2,
+			"visible": false,
+			"strumPos": [
+				0,
+				50
+			],
+			"vocalsSuffix": "",
+			"strumLinePos": 0.25
 		}
 	],
 	"noteTypes": [
