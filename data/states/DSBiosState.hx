@@ -3,6 +3,7 @@ import nds.Button;
 import nds.PaletteSprite;
 import nds.PaletteText;
 import flixel.group.FlxGroup;
+import flixel.math.FlxMath;
 import funkin.backend.system.framerate.Framerate;
 
 import Date;
@@ -64,7 +65,10 @@ public var overlay:FlxSprite;
 public var message:FlxSprite;
 public var shutdown:FlxText;
 
+public var prevResolution = {width: 1280, height: 720};
+
 function create() {
+    Main.forceGPUOnlyBitmapsOff = true; // I LOVE LIME !!!!!!!!
     FlxG.sound.music.stop();
     FlxG.sound.soundTrayEnabled = false;
 
@@ -82,6 +86,9 @@ function create() {
 
     // this is the color palette so it shouldnt be added, just loaded so we can use the pixel data
     palette = new FlxSprite(0, 0).loadGraphic(Paths.image('menus/bios/palette'));
+
+    prevResolution.width = FlxG.stage.window.width;
+    prevResolution.height = FlxG.stage.window.height;
 
     FlxG.scaleMode.width = 256;
     FlxG.scaleMode.height = 384;
@@ -263,6 +270,8 @@ function create() {
             mainCam.fade(FlxColor.BLACK, 0.5, false, ()->{
                 FlxG.scaleMode.width = null;
                 FlxG.scaleMode.height = null;
+                FlxG.stage.window.width = prevResolution.width;
+                FlxG.stage.window.height = prevResolution.height;
                 FlxG.switchState(new MainMenuState());
             });
         });
@@ -272,20 +281,23 @@ function create() {
     brightness.antialiasing = false;
     brightness.cameras = [mainCam];
     brightness.cursorOffsets = [-7, -6, 9, -6, 9, 5, -7, 5];
+    brightness.extraData = 0; //use as index
     brightness.onClick = function(b:Button)
     {
-        trace('ouhh,,,', overlay.alpha);
-        switch overlay.alpha
+        var values = [0, 0.4, 0.7, 0.9];
+        overlay.alpha = values[b.extraData = FlxMath.wrap(b.extraData + 1, 0, 3)];
+        
+        /*switch overlay.alpha
         {
-            case 0.9:
-                overlay.alpha = 0.7;
-            case 0.7:
-                overlay.alpha = 0.4;
-            case 0.4:
-                overlay.alpha = 0;
             case 0:
                 overlay.alpha = 0.9;
-        }
+            case 0.4:
+                overlay.alpha = 0;
+            case 0.7:
+                overlay.alpha = 0.4;
+            case 0.9:
+                overlay.alpha = 0.7;
+        }*/
     }
 
     settings = new Button(117, 362, Paths.image('menus/bios/settings'), Paths.image('menus/bios/settingsPressed'), Paths.image('menus/bios/settingsAway'), false, false);

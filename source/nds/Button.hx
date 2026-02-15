@@ -14,6 +14,7 @@ class Button extends FlxSprite {
 	public var pressable:Bool;
 	public var state:ButtonState;
 	public var cursorOffsets:Array<Int>;
+	public var extraData:Dynamic;
 
 	override public function new(X:Null<Float> = 0, Y:Null<Float> = 0, normal:String, ?pressed:String, ?mouseAway:String,
 			instant:Bool = false, pressable:Bool = true) {
