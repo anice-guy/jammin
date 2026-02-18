@@ -2,9 +2,9 @@
 <stage startCamPosX="1400" startCamPosY="800" folder="stages/jammi room/" zoom="0.65" name="jammi room">
 	<sprite x="750" sprite="room" y="390" type="none" scale="1.8" name="back"/>
 	<girlfriend x="1550" scroll="1" y="950"/>
-	<sprite x="1481" sprite="kitsu" y="765" type="beat" scale="0.5" name="kitsu"/>
+	<sprite x="1523" sprite="kitsu" y="804" type="beat" scale="0.4" name="kitsu"/>
 	<sprite x="2300" sprite="yummersgf" y="850" scale="1.15" name="yummersgf"/>
 	<dad x="1400" y="900"/>
 	<boyfriend x="2060" y="930"/>
-	<sprite x="707" sprite="vanu" y="1030" type="beat" name="vanu"/>
+	<sprite x="607" sprite="gnags" y="1063" type="beat" name="gnags"/>
 </stage>
