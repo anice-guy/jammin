@@ -5,6 +5,8 @@ import nds.PaletteText;
 import flixel.group.FlxGroup;
 import hxvlc.flixel.FlxVideoSprite;
 import funkin.backend.system.framerate.Framerate;
+import openfl.system.Capabilities;
+import openfl.geom.Rectangle;
 
 import Date;
 import DateTools;
@@ -75,19 +77,10 @@ function create() {
     FlxG.sound.music.stop();
     FlxG.sound.soundTrayEnabled = false;
 
-    /*if (FlxG.save.data.dbuser == null)
-    {
-        FlxG.save.data.dbuser = Sys.getEnv("username").substr(0, 10);
-    }*/
-
     dsState = DSState.Welcome;
 
-    i_fadeOut = ["introStatic", "touch"];
-    i_fadeIn1 = ["topCanvas", "bottomCanvas", "clock", "clockHands", "calendar", "dayIndicator"];
-    i_fadeIn2 = ["game", "pictochat", "exit", "gamePak", "brightness", "settings", "alarm"];
-    i_moveIn = ["topBar", "nameText", "timeText", "dateText", "separators", "blackLine"];
-
     // this is the color palette so it shouldnt be added, just loaded so we can use the pixel data
+    // TODO: replace this with a BitmapData
     palette = new FlxSprite(0, 0).loadGraphic(Paths.image('menus/bios/palette'));
 
     prevWindowProps.width = FlxG.stage.window.width;
@@ -97,14 +90,26 @@ function create() {
 
     FlxG.scaleMode.width = 256;
     FlxG.scaleMode.height = 384;
-    FlxG.resizeWindow(256, 384); // fine jammi
+
+    // integer scaling wow
+    var scaledWidth = Capabilities.screenResolutionX / FlxG.scaleMode.width;
+    var scaledHeight = (Capabilities.screenResolutionY - 50) / FlxG.scaleMode.height; // -50 to account for the taskbar in tiny resolutions (like my fuckass laptop)
+    var factor = Math.floor(Math.min(scaledWidth, scaledHeight));
+    if (factor < 1) factor = 1;
+
+    //FlxG.resizeWindow(FlxG.scaleMode.width * factor, FlxG.scaleMode.height * factor);
+    // `resizeWindow` doesnt update the game position for some reason, so i gotta do it the ugly way
+    FlxG.stage.window.width = FlxG.scaleMode.width * factor;
+    FlxG.stage.window.height = FlxG.scaleMode.height * factor;
+
     FlxG.stage.window.move(
-        prevWindowProps.x + ((prevWindowProps.width / 2) - (256 / 2)),
-        prevWindowProps.y + ((prevWindowProps.height / 2) - (384 / 2))
+        prevWindowProps.x + ((prevWindowProps.width / 2) - (FlxG.stage.window.width / 2)),
+        prevWindowProps.y + ((prevWindowProps.height / 2) - (FlxG.stage.window.height / 2))
     );
+
     Framerate.debugMode = 0;
 
-    mainCam = new FlxCamera(0, 0, 256, 384);
+    mainCam = new FlxCamera();
     mainCam.pixelPerfectRender = true;
     mainCam.bgColor = FlxColor.WHITE;
     FlxG.cameras.add(mainCam);
@@ -139,25 +144,22 @@ function create() {
     blackLine.cameras = [mainCam];
     add(blackLine);
 
-    var name = Sys.getEnv("USERNAME") == null ? Sys.getEnv("USER") : Sys.getEnv("USERNAME"); // this sucks i know
+    var name = #if windows Sys.getEnv('USERNAME') #else Sys.getEnv('USER') #end; // i found out i can use compile flags in this
     nameText = new PaletteText(0, -18, 0, name, 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
     nameText.antialiasing = false;
-    removeSpacers(nameText);
     nameText.cameras = [mainCam];
     add(nameText);
 
     timeText = new PaletteText(143, -18, 32, "00:00", 16);
     timeText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     timeText.antialiasing = false;
-    removeSpacers(timeText);
     timeText.cameras = [mainCam];
     add(timeText);
 
     dateText = new PaletteText(174, -18, 32, "00/00", 16);
     dateText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     dateText.antialiasing = false;
-    removeSpacers(dateText);
     dateText.cameras = [mainCam];
     add(dateText);
 
@@ -191,8 +193,7 @@ function create() {
     game.antialiasing = false;
     game.cameras = [mainCam];
     game.onClick = function(b:Button) {
-        //FlxG.switchState(new ModState('YSState'));
-        trace('TODO: port YSState');
+        FlxG.switchState(new ModState('YSMenuState'));
     }
 
     pictochat = new Button(33, 265, Paths.image('menus/bios/pictochat'), Paths.image('menus/bios/pictochatPressed'), Paths.image('menus/bios/pictochatAway'), false, false);
@@ -307,11 +308,6 @@ function create() {
     touch.alpha = 0;
     touch.antialiasing = false;
     touch.cameras = [mainCam];
-
-    // remove these lines latur
-    touch.text += "\nPress the C key to change color palette.";
-    touch.y -= (touch.height/2)-5;
-
     add(touch);
 
     add(intro = new FlxVideoSprite());
@@ -320,6 +316,7 @@ function create() {
         finishedVideo = true;
     });
     intro.antialiasing = false;
+
 
     Main.execAsync(function() {
         if (intro.load(Paths.video('dsIntro'))) 
@@ -336,14 +333,7 @@ function create() {
         }
 	});
 
-    fadeOut = [introStatic, touch];
-    fadeIn1 = [topCanvas, bottomCanvas, clock, clockHands, calendar, dayIndicator];
-    fadeIn2 = [game, pictochat, exit, gamePak, brightness, settings, alarm];
-    moveIn = [topBar, nameText, timeText, dateText, separators, blackLine];
-
-    lazyAss = new FlxTimer();
-    lazyAss.start(60, function(timer:FlxTimer)
-    {
+    lazyAss = new FlxTimer().start(60, function(timer:FlxTimer) {
         doItYourself = true;
     });
 }
@@ -353,249 +343,203 @@ function fadeInAndOut(text:FlxText) {
 }
 
 function update(dt) {
-    var fuckyou = dt; // ???????????why does it work with this
     FlxG.stage.quality = 2; //StageQuality.LOW
-    if (dsState == DSState.Welcome)
-    {
-        if (touchTimer == null && finishedVideo)
-        {
-            introStatic.alpha = 1;
-            touchTimer = new FlxTimer();
-            fadeInAndOut(touch);
-            touchTimer.start(1, function(timer:FlxTimer)
-            {
-                fadeInAndOut(touch);
-            }, 0);
-        }
-        if ((FlxG.mouse.justPressed && touchTimer != null) || doItYourself)
-        {
-            var position = FlxG.mouse.getPositionInCameraView(mainCam);
-            lazyAss.cancel();
-            if (position.y >= 192 && position.y <= 383 && position.x >= 0 && position.x <= 255)
-            {
-                dsState = DSState.BIOS;
-                shittyForEach(fadeOut, i_fadeOut, fadeShitOut, 0, false);
-                touchTimer.cancel();
-                new FlxTimer().start(0.25, function(timer:FlxTimer)
-                {
-                    hideAll(0, activeGroup.cursorGroup.topleft);
-                    hideAll(0, activeGroup.cursorGroup.topright);
-                    hideAll(0, activeGroup.cursorGroup.bottomright);
-                    hideAll(0, activeGroup.cursorGroup.bottomleft);
-                    shittyForEach(fadeIn2, i_fadeIn2, hideAll, 0, false);
-                    shittyForEach(fadeIn1, i_fadeIn2, fadeShitIn, 0, false);
-                    calendarTextGroup.forEachAlive(function(text)
-                    {
-                        fadeShitIn(0, text);
-                    });
-                    broWait.alpha = 0;
-                });
-                new FlxTimer().start(0.5, function(timer:FlxTimer)
-                {
-                    fadeShitIn(0, activeGroup.cursorGroup.topleft);
-                    fadeShitIn(0, activeGroup.cursorGroup.topright);
-                    fadeShitIn(0, activeGroup.cursorGroup.bottomright);
-                    fadeShitIn(0, activeGroup.cursorGroup.bottomleft);
-                    shittyForEach(fadeIn2, i_fadeIn2, fadeShitIn, 0, false);
-                    shittyForEach(moveIn, i_moveIn, moveShitIn, 0, false);
-                });
-                new FlxTimer().start(0.75, function(timer:FlxTimer)
-                {
-                    activeGroup.movable = true;
-                    game.pressable = true;
-                    pictochat.pressable = true;
-                    exit.pressable = true;
-                    brightness.pressable = true;
-                    settings.pressable = true;
-                    alarm.pressable = true;
-                });
-            }
-        }
-    }
-    else if (dsState == DSState.BIOS)
-    {
-        if (FlxG.keys.justPressed.C)
-        {
-            currFav = (++currFav) % 16;
 
-            for (o in state) {
-                if (o.hasPalette) {
-                    o.setPalette(palette, currFav);
+    switch(dsState) {
+        case DSState.Welcome:
+            if (touchTimer == null && finishedVideo) {
+                introStatic.alpha = 1;
+                touchTimer = new FlxTimer().start(1, function(_) {
+                    FlxTween.tween(touch, {alpha: 1}, 0.5).then(FlxTween.tween(touch, {alpha: 0}, 0.5));
+                }, 0);
+            }
+            if ((FlxG.mouse.justPressed && touchTimer != null) || doItYourself) {
+                var position = FlxG.mouse.getPositionInCameraView(mainCam);
+                lazyAss.cancel();
+                if (position.y >= 192 && position.y <= 383 && position.x >= 0 && position.x <= 255) {
+                    dsState = DSState.BIOS;
+                    for(obj in [introStatic, touch]) {
+                        FlxTween.cancelTweensOf(obj);
+                        FlxTween.tween(obj, {alpha: 0}, 0.25);
+                    }
+
+                    touchTimer.cancel();
+
+                    new FlxTimer().start(0.25, function(timer:FlxTimer) {
+                        var curGroup = activeGroup.cursorGroup;
+                        for (obj in [game, pictochat, exit, gamePak, brightness, settings, alarm, curGroup.topleft, curGroup.topright, curGroup.bottomright, curGroup.bottomleft])
+                            obj.alpha = 0.001;
+
+                        for (obj in [topCanvas, bottomCanvas, clock, clockHands, calendar, dayIndicator]) {
+                            obj.alpha = 0.001;
+                            FlxTween.tween(obj, {alpha: 1}, 0.25);
+                        }
+
+                        calendarTextGroup.forEachAlive(function(text) {
+                            text.alpha = 0.001;
+                            FlxTween.tween(text, {alpha: 1}, 0.25);
+                        });
+
+                        broWait.alpha = 0;
+                    });
+
+                    new FlxTimer().start(0.5, function(timer:FlxTimer) {
+                        var curGroup = activeGroup.cursorGroup;
+                        for (obj in [game, pictochat, exit, gamePak, brightness, settings, alarm, curGroup.topleft, curGroup.topright, curGroup.bottomright, curGroup.bottomleft]) {
+                            obj.alpha = 0.001;
+                            FlxTween.tween(obj, {alpha: 1}, 0.25);
+                        }
+                        
+                        for (obj in [topBar, nameText, timeText, dateText, separators, blackLine])
+                            FlxTween.tween(obj, {y: obj.y + 16}, 0.25);
+                    });
+
+                    new FlxTimer().start(0.75, function(timer:FlxTimer) {
+                        for (button in [game, pictochat, exit, brightness, settings, alarm])
+                            button.pressable = true;
+
+                        activeGroup.movable = true;
+                    });
                 }
             }
 
-            activeGroup.cursorGroup.topleft.setPalette(palette, currFav);
-        }
-        else if (controls.LEFT_P)
-        {
-            activeGroup.move(0);
-        }
-        else if (controls.UP_P)
-        {
-            activeGroup.move(1);
-        }
-        else if (controls.RIGHT_P)
-        {
-            activeGroup.move(2);
-        }
-        else if (controls.DOWN_P)
-        {
-            activeGroup.move(3);
-        }
-        else if (controls.ACCEPT)
-            activeGroup.select();
+        case DSState.BIOS:
+            if (FlxG.keys.justPressed.C) {
+                currFav = (++currFav) % 16;
+                trace('changing palette index to', currFav);
 
-        var now = Date.now();
-        var secs = now.getSeconds();
-        var mins = now.getMinutes();
-        var hours = now.getHours() + (mins / 60);
-        var day = now.getDate();
-        var month = now.getMonth() + 1;
+                for (o in state) {
+                    if (o.hasPalette) {
+                        o.setPalette(palette, currFav);
+                    }
+                }
 
-        if (oldDay != -1 && oldDay != day)
-        {
-            setUpDays(calendarTextGroup, 126, 31);
-        }
-
-        oldDay = day;
-
-        var ms = Sys.time() % 1;
-        var delim = "";
-        if (ms <= 0.5)
-        {
-            delim = ":";
-        }
-        else
-        {
-            delim = " ";
-        }
-
-        timeText.text = "";
-        addLeading(timeText, Std.int(hours));
-        timeText.text += Std.string(Std.int(hours));
-        timeText.text += delim;
-        addLeading(timeText, mins);
-        timeText.text += Std.string(mins);
-        removeSpacers(timeText);
-
-        dateText.text = "";
-        addLeading(dateText, month);
-        dateText.text += Std.string(month);
-        dateText.text += "/";
-        addLeading(dateText, day);
-        dateText.text += Std.string(day);
-        removeSpacers(dateText);
-
-        clockHands.pixels.fillRect(clockHands.pixels.rect, FlxColor.TRANSPARENT);
-
-        clockHandFix(32, (2 * Math.PI / 60) * mins - Math.PI / 2, 0xFF787878);
-        clockHandFix(24, (2 * Math.PI / 12) * hours - Math.PI / 2, 0xFF787878);
-        clockHandFix(36, (2 * Math.PI / 60) * secs - Math.PI / 2, palette.pixels.getPixel32(7, currFav));
-
-        for (x in 47...52)
-        {
-            for (y in 47...52)
-            {
-                clockHands.pixels.setPixel32(x, y, 0xFF484848);
+                activeGroup.cursorGroup.topleft.setPalette(palette, currFav);
             }
-        }
+            
+            if (controls.LEFT_P) {
+                activeGroup.move(0);
+            } else if (controls.UP_P) {
+                activeGroup.move(1);
+            } else if (controls.RIGHT_P) {
+                activeGroup.move(2);
+            } else if (controls.DOWN_P) {
+                activeGroup.move(3);
+            }
+            
+            if (controls.ACCEPT) activeGroup.select();
+
+            var curDate = Date.now();
+            var secs = curDate.getSeconds();
+            var mins = curDate.getMinutes();
+            var hours = curDate.getHours() + (mins / 60);
+            var day = curDate.getDate();
+            var month = curDate.getMonth() + 1;
+
+            if (oldDay != -1 && oldDay != day) {
+                setUpDays(calendarTextGroup, 126, 31);
+            }
+
+            oldDay = day;
+
+            var ms = Sys.time() % 1;
+            var delim = " ";
+            if (ms <= 0.5) {
+                delim = ":";
+            } else {
+                delim = " ";
+            }
+
+            timeText.text = "";
+            addLeading(timeText, Std.int(hours));
+            timeText.text += Std.string(Std.int(hours));
+            timeText.text += delim;
+            addLeading(timeText, mins);
+            timeText.text += Std.string(mins);
+
+            dateText.text = "";
+            addLeading(dateText, month);
+            dateText.text += Std.string(month);
+            dateText.text += "/";
+            addLeading(dateText, day);
+            dateText.text += Std.string(day);
+
+            clockHands.pixels.fillRect(clockHands.pixels.rect, FlxColor.TRANSPARENT);
+
+            clockHandFix(32, (2 * Math.PI / 60) * mins - Math.PI / 2, 0xFF787878);
+            clockHandFix(24, (2 * Math.PI / 12) * hours - Math.PI / 2, 0xFF787878);
+            clockHandFix(36, (2 * Math.PI / 60) * secs - Math.PI / 2, palette.pixels.getPixel32(7, currFav));
+
+            clockHands.pixels.fillRect(new Rectangle(47, 47, 5, 5), 0xFF484848);
+
     }
 }
 
-// dear haxeflixel:
-// STOP FUCKING SMOOTHING MY LINES IM GOING TO FUCKING KILL YOU
-// sincerely: atpx8
-public function cleanLine(startX, startY, endX, endY, color, image):Float
-{
+function destroy() {
+    FlxG.sound.soundTrayEnabled = true; //lol
+}
+
+function cleanLine(startX, startY, endX, endY, color, image) {
     var slope = (endY - startY) / (endX - startX);
-    if (slope == Math.POSITIVE_INFINITY)
-    {
-        for (i in 0...(endY - startY))
-        {
+    if (slope == Math.POSITIVE_INFINITY) {
+        for (i in 0...(endY - startY)) {
             image.setPixel32(startX, i + startY, color);
         }
-    }
-    else if (slope >= -1 && slope <= 1)
-    {
-        for (i in Std.int(Math.min(0, (endX - startX)))...Std.int(Math.max(0, (endX - startX))))
-        {
+    } else if (slope >= -1 && slope <= 1) {
+        for (i in Std.int(Math.min(0, (endX - startX)))...Std.int(Math.max(0, (endX - startX)))) {
             image.setPixel32(i + startX, Math.round(slope * i) + startY, color);
         }
-    }
-    else
-    {
-        for (i in Std.int(Math.min(0, (endY - startY)))...Std.int(Math.max(0, (endY - startY))))
-        {
+    } else {
+        for (i in Std.int(Math.min(0, (endY - startY)))...Std.int(Math.max(0, (endY - startY)))) {
             image.setPixel32(Math.round(Math.pow(slope, -1) * i) + startX, i + startY, color);
         }
     }
+
     return slope;
 }
 
-// very much hard coded for the clock hands, thankfully i can pretty much just use images for everything else
-public function clockHandFix(length, angle, color):Void
-{
+function clockHandFix(length, angle, color) {
     var slope = cleanLine(49, 49, Math.round(49 + length * Math.cos(angle)), Math.round(49 + length * Math.sin(angle)), color, clockHands.pixels);
     var offset = {x: 0, y: 0};
-    if (slope == Math.POSITIVE_INFINITY)
-    {
-        if (Math.sin(angle) < 1)
-        {
+    if (slope == Math.POSITIVE_INFINITY) {
+        if (Math.sin(angle) < 1) {
             offset.x = -1;
-        }
-        else
-        {
+        } else {
             offset.x = 1;
         }
-    }
-    else if (slope >= -1 && slope <= 1)
-    {
-        if (Math.cos(angle) < 1)
-        {
+    } else if (slope >= -1 && slope <= 1) {
+        if (Math.cos(angle) < 1) {
             offset.y = -1;
-        }
-        else
-        {
+        } else {
             offset.y = 1;
         }
-    }
-    else
-    {
-        if (Math.sin(angle) < 1)
-        {
+    } else {
+        if (Math.sin(angle) < 1) {
             offset.x = -1;
-        }
-        else
-        {
+        } else {
             offset.x = 1;
         }
     }
-    // 192 chars, this is some of the worst code ive ever written
+    
     cleanLine(49 + Std.int(offset.x), 49 + Std.int(offset.y), Math.round(49 + offset.x + length * Math.cos(angle)),
         Math.round(49 + offset.y + length * Math.sin(angle)), color, clockHands.pixels);
-    return;
 }
 
-public inline function removeSpacers(text:FlxText, depth:Int = 13):Void
-{
-    for (i in 0...Std.int(text.width))
-    {
+function removeSpacers(text:FlxText, depth:Int = 13) {
+    for (i in 0...Std.int(text.width)) {
         text.pixels.setPixel32(i, depth, 0x00000000);
     }
 }
 
-public inline function addLeading(text:FlxText, num:Int):Void
-{
-    if (num < 10)
-    {
+function addLeading(text:FlxText, num:Int) {
+    if (num < 10) {
         text.text += "0";
     }
 }
 
 // elem 0: charging (0 if no, 1 if yes)
 // elem 1: percentage (-1 if no battery, 0-100 if battery);
-public function getBattery():Array<Int>
-{
+function getBattery() {
     var charging = new sys.io.Process("wmic path Win32_Battery Get BatteryStatus", null);
     var ret = [0, -1];
     if (charging.stderr.readAll().toString().split("\n")[0] != "")
@@ -627,8 +571,7 @@ public function spaceNum(i:Int, digs:Int):String
     return ret.substr(1);
 }
 
-public function setUpDays(group:FlxGroup, offx, offy):Void
-{
+function setUpDays(group:FlxGroup, offx, offy) {
     group.forEachExists(function(a)
     {
         group.remove(a);
@@ -654,7 +597,7 @@ public function setUpDays(group:FlxGroup, offx, offy):Void
     }
     temp.text += "  /  " + spaceNum(year, 4);
     temp.antialiasing = false;
-    removeSpacers(temp, 15);
+    //removeSpacers(temp, 15);
     group.add(temp);
 
     var dayOffset = dayOfWeek + 1 - day + 7 * Math.ceil(day / 7) - 7;
@@ -673,8 +616,6 @@ public function setUpDays(group:FlxGroup, offx, offy):Void
 
     for (i in dayOffset...dayOffset + DateTools.getMonthDays(now))
     {
-        // offy + 32
-        // offx + 1
         temp = new FlxText(offx + 1 + (16 * (i % 7)), offy + 31 + 16 * Std.int(i / 7), 16, Std.string(i - dayOffset + 1), 16);
         var col = 0xFF303030;
         if (i % 7 == 0)
@@ -692,43 +633,35 @@ public function setUpDays(group:FlxGroup, offx, offy):Void
         }
         temp.setFormat(Paths.font("BIOSSmall.ttf"), 16, col, 'center');
         temp.antialiasing = false;
-        removeSpacers(temp);
         group.add(temp);
     }
 }
 
-public inline function fadeShitIn(index:Int, sprite:Dynamic)
+public inline function fadeShitIn(sprite:Dynamic)
 {
     sprite.alpha = 0;
     FlxTween.tween(sprite, {alpha: 1}, 0.25);
 }
 
-public inline function hideAll(index:Int, sprite:Dynamic)
+public inline function hideAll(sprite:Dynamic)
 {
     sprite.alpha = 0;
 }
 
-public inline function fadeShitOut(index:Int, sprite:FlxSprite)
+public inline function fadeShitOut(sprite:FlxSprite)
 {
     FlxTween.cancelTweensOf(sprite);
     FlxTween.tween(sprite, {alpha: 0}, 0.25);
 }
 
-public inline function moveShitIn(index:Int, sprite:FlxSprite)
+public inline function moveShitIn(sprite:FlxSprite)
 {
     FlxTween.tween(sprite, {y: sprite.y + 16}, 0.25);
 }
 
-public function shittyForEach(objs, idk, func, index, wipe) {
+public function shittyForEach(objs, func) {
     for (i=>o in objs) {
-        if (o == null) {
-            trace(o + " IS NULL!");
-            break;
-        }
-        if (wipe)
-        {
-            o.loadGraphic(Paths.image(idk[i]), false, 0, 0, true);
-        }
-        func(index, o);
+        if (o =! null ) func(o);
+        else trace('FUUUCKKK'); break;
     }
 }
