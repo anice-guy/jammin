@@ -41,7 +41,6 @@ class Button extends FlxSprite {
 	function click() {
 		if (pressedSound != '' || pressedSound != null)
 			FlxG.sound.play(pressedSound);
-		trace(pressedSound);
 		onClick(this);
 	}
 
