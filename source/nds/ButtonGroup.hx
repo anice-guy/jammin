@@ -132,7 +132,7 @@ class ButtonGroup extends MusicBeatGroup {
 	public function select() {
 		if (curSelected.pressable) {
 			//curSelected.state = ButtonState.Held;
-			curSelected.onClick(curSelected);
+			curSelected.click();
 		}
 	}
 
@@ -179,5 +179,6 @@ class ButtonGroup extends MusicBeatGroup {
 				{ease: FlxEase.cubeOut}));
 		}
 		curSelected = temp;
+		FlxG.sound.play(Paths.sound('bios/hover'));
 	}
 }

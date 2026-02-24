@@ -221,7 +221,7 @@ function exit() {
 	FlxG.stage.window.height = prevWindowProps.height;
 	FlxG.stage.window.x = prevWindowProps.x;
 	FlxG.stage.window.y = prevWindowProps.y;
-	FlxG.switchState(new MainMenuState());
+	switchTo(new MainMenuState());
 }
 
 function update(elapsed:Float) {

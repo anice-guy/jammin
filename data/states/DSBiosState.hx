@@ -20,11 +20,14 @@ enum DSState {
 	FlashCart;
 }
 
-public var topScreen:FlxSprite;
 public var topCanvas:FlxSprite;
+public var bottomCanvas:FlxSprite;
+public var topScreen:FlxCamera;
+public var bottomScreen:FlxCamera;
+public var mainCam:FlxCamera;
+public var topBar:PaletteSprite;
 public var clock:FlxSprite;
 public var clockHands:FlxSprite;
-public var topBar:PaletteSprite;
 public var blackLine:FlxSprite;
 public var currFav:Int = 10;
 public var nameText:PaletteText;
@@ -33,18 +36,7 @@ public var dateText:PaletteText;
 public var calendar:FlxSprite;
 public var calendarTextGroup:FlxGroup;
 public var oldDay:Int = -1;
-public var mainCam:FlxCamera;
-public var bottomScreen:FlxSprite;
-public var bottomCanvas:FlxSprite;
 public var palette:FlxSprite;
-public var fadeOut:Array<String>;
-public var fadeIn1:Array<String>;
-public var fadeIn2:Array<String>;
-public var moveIn:Array<String>;
-public var i_fadeOut:Array<String>;
-public var i_fadeIn1:Array<String>;
-public var i_fadeIn2:Array<String>;
-public var i_moveIn:Array<String>;
 public var dayIndicator:PaletteSprite;
 public var separators:FlxSprite;
 public var intro:DSVideo;
@@ -109,114 +101,129 @@ function create() {
 
     Framerate.debugMode = 0;
 
+    
+    topScreen = new FlxCamera(0, 0, 256, 192);
+    topScreen.pixelPerfectRender = true;
+    topScreen.bgColor = FlxColor.BLUE;
+    FlxG.cameras.add(topScreen, false);
+    
+    bottomScreen = new FlxCamera(0, 192, 256, 192);
+    bottomScreen.pixelPerfectRender = true;
+    bottomScreen.bgColor = FlxColor.RED;
+    FlxG.cameras.add(bottomScreen, false);
+    
     mainCam = new FlxCamera();
     mainCam.pixelPerfectRender = true;
-    mainCam.bgColor = FlxColor.WHITE;
-    FlxG.cameras.add(mainCam);
+    mainCam.bgColor = 0;
+    FlxG.cameras.add(mainCam, false);
 
     topCanvas = new FlxSprite(0, 0, Paths.image('menus/bios/topBg'));
     topCanvas.antialiasing = false;
-    topCanvas.cameras = [mainCam];
+    topCanvas.cameras = [topScreen];
     add(topCanvas);
 
-    bottomCanvas = new FlxSprite(0, 192, Paths.image('menus/bios/bottomBg'));
+    bottomCanvas = new FlxSprite(0, 0, Paths.image('menus/bios/bottomBg'));
     bottomCanvas.antialiasing = false;
-    bottomCanvas.cameras = [mainCam];
+    bottomCanvas.cameras = [bottomScreen];
     add(bottomCanvas);
 
     clock = new FlxSprite(14, 46).loadGraphic(Paths.image('menus/bios/dsclock'));
     clock.antialiasing = false;
-    clock.cameras = [mainCam];
+    clock.cameras = [topScreen];
     add(clock);
 
     clockHands = new FlxSprite(14, 46).makeGraphic(99, 99, 0x00000000, true);
     clockHands.antialiasing = false;
-    clockHands.cameras = [mainCam];
+    clockHands.cameras = [topScreen];
     add(clockHands);
 
     topBar = new PaletteSprite(0, -16);
     topBar.loadGraphic(Paths.image('menus/bios/topBar'), false, 0, 0);
     topBar.antialiasing = false;
-    topBar.cameras = [mainCam];
+    topBar.cameras = [topScreen];
     add(topBar);
 
     blackLine = new FlxSprite(0, -1).makeGraphic(256, 1, 0xFF000000);
-    blackLine.cameras = [mainCam];
+    blackLine.cameras = [topScreen];
     add(blackLine);
 
     var name = #if windows Sys.getEnv('USERNAME') #else Sys.getEnv('USER') #end; // i found out i can use compile flags in this
     nameText = new PaletteText(0, -18, 0, name, 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
     nameText.antialiasing = false;
-    nameText.cameras = [mainCam];
+    nameText.cameras = [topScreen];
     add(nameText);
 
     timeText = new PaletteText(143, -18, 32, "00:00", 16);
     timeText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     timeText.antialiasing = false;
-    timeText.cameras = [mainCam];
+    timeText.cameras = [topScreen];
     add(timeText);
 
     dateText = new PaletteText(174, -18, 32, "00/00", 16);
     dateText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     dateText.antialiasing = false;
-    dateText.cameras = [mainCam];
+    dateText.cameras = [topScreen];
     add(dateText);
 
     separators = new FlxSprite(143, -16).loadGraphic(Paths.image('menus/bios/separators'));
     separators.antialiasing = false;
-    separators.cameras = [mainCam];
+    separators.cameras = [topScreen];
     add(separators);
 
     calendar = new FlxSprite(126, 31).loadGraphic(Paths.image('menus/bios/calendar'));
     calendar.antialiasing = false;
-    calendar.cameras = [mainCam];
+    calendar.cameras = [topScreen];
     add(calendar);
 
     dayIndicator = new PaletteSprite(0, 0);
     dayIndicator.loadGraphic(Paths.image('menus/bios/dayIndicator'));
     dayIndicator.antialiasing = false;
-    dayIndicator.cameras = [mainCam];
+    dayIndicator.cameras = [topScreen];
     add(dayIndicator);
 
     calendarTextGroup = new FlxTypedGroup();
     setUpDays(calendarTextGroup, 127, 32);
-    calendarTextGroup.cameras = [mainCam];
+    calendarTextGroup.cameras = [topScreen];
     add(calendarTextGroup);
 
-    gamePak = new FlxSprite(33, 313).loadGraphic(Paths.image('menus/bios/gamePak'));
+    gamePak = new FlxSprite(33, 121).loadGraphic(Paths.image('menus/bios/gamePak'));
     gamePak.antialiasing = false;
-    gamePak.cameras = [mainCam];
+    gamePak.cameras = [bottomScreen];
     add(gamePak);
 
-    game = new Button(33, 217, Paths.image('menus/bios/game'), Paths.image('menus/bios/gamePressed'), Paths.image('menus/bios/gameAway'), false, false);
+    game = new Button(33, 25, Paths.image('menus/bios/game'), Paths.image('menus/bios/gamePressed'), Paths.image('menus/bios/gameAway'));
     game.antialiasing = false;
-    game.cameras = [mainCam];
     game.onClick = function(b:Button) {
-        FlxG.switchState(new ModState('YSMenuState'));
+        skipTransIn = skipTransOut = true;
+        var curGroup = activeGroup.cursorGroup;
+        FlxTween.tween(game, {y: -game.height}, 0.2, {onComplete: function(_) {
+                for (obj in [game, pictochat, exit, gamePak, brightness, settings, alarm, curGroup.topleft, curGroup.topright, curGroup.bottomright, curGroup.bottomleft])
+                    FlxTween.tween(obj, {alpha: 0}, 0.2);
+
+                new FlxTimer().start(0.2, (_)->{
+                    mainCam.fade(FlxColor.WHITE, 0.5, false, ()->{
+                            new FlxTimer().start(0.2, (_)->{ switchTo(new ModState('YSMenuState')); });
+                    });
+                });
+        }});
     }
 
-    pictochat = new Button(33, 265, Paths.image('menus/bios/pictochat'), Paths.image('menus/bios/pictochatPressed'), Paths.image('menus/bios/pictochatAway'), false, false);
+    pictochat = new Button(33, 73, Paths.image('menus/bios/pictochat'), Paths.image('menus/bios/pictochatPressed'), Paths.image('menus/bios/pictochatAway'));
     pictochat.antialiasing = false;
-    pictochat.cameras = [mainCam];
     pictochat.onClick = function(b:Button) {
         trace("button pressed: pictochat");
     }
 
-    exit = new Button(129, 265, Paths.image('menus/bios/exitBios'), Paths.image('menus/bios/exitBiosPressed'), Paths.image('menus/bios/exitBiosAway'), false, false);
+    exit = new Button(129, 73, Paths.image('menus/bios/exitBios'), Paths.image('menus/bios/exitBiosPressed'), Paths.image('menus/bios/exitBiosAway'), Paths.sound('bios/select'));
     exit.antialiasing = false;
-    exit.cameras = [mainCam];
     exit.onClick = function(b:Button) {
         activeGroup.movable = false;
-        game.pressable = false;
-        pictochat.pressable = false;
-        exit.pressable = false;
-        brightness.pressable = false;
-        settings.pressable = false;
-        alarm.pressable = false;
+        for (button in [game, pictochat, exit, brightness, settings, alarm]) button.pressable = false;
         FlxTween.tween(message, {y: message.y - 192 + 63}, 0.2);
         FlxTween.tween(shutdown, {y: shutdown.y - 192 + 63}, 0.2);
         new FlxTimer().start(2, (_)->{
+
             mainCam.fade(FlxColor.BLACK, 0.5, false, ()->{
                 FlxG.scaleMode.width = null;
                 FlxG.scaleMode.height = null;
@@ -224,14 +231,13 @@ function create() {
                 FlxG.stage.window.height = prevWindowProps.height;
                 FlxG.stage.window.x = prevWindowProps.x;
                 FlxG.stage.window.y = prevWindowProps.y;
-                FlxG.switchState(new MainMenuState());
+                switchTo(new MainMenuState());
             });
         });
     }
 
-    brightness = new Button(10, 367, Paths.image('menus/bios/brightness'), null, null, true, false);
+    brightness = new Button(10, 175, Paths.image('menus/bios/brightness'), null, null, Paths.sound('bios/brightness'), true, false);
     brightness.antialiasing = false;
-    brightness.cameras = [mainCam];
     brightness.cursorOffsets = [-7, -6, 9, -6, 9, 5, -7, 5];
     brightness.extraData = 0; //use as index
     brightness.onClick = function(b:Button) {
@@ -239,17 +245,15 @@ function create() {
         overlay.alpha = values[b.extraData = FlxMath.wrap(b.extraData + 1, 0, 3)];
     }
 
-    settings = new Button(117, 362, Paths.image('menus/bios/settings'), Paths.image('menus/bios/settingsPressed'), Paths.image('menus/bios/settingsAway'), false, false);
+    settings = new Button(117, 170, Paths.image('menus/bios/settings'), Paths.image('menus/bios/settingsPressed'), Paths.image('menus/bios/settingsAway'));
     settings.antialiasing = false;
-    settings.cameras = [mainCam];
     settings.cursorOffsets = [-2, -1, 3, -1, 3, 0, -2, 0];
     settings.onClick = function(b:Button) {
         trace("button pressed: settings");
     }
 
-    alarm = new Button(235, 367, Paths.image('menus/bios/alarm'), null, null, true, false);
+    alarm = new Button(235, 175, Paths.image('menus/bios/alarm'), null, null, '', true, false);
     alarm.antialiasing = false;
-    alarm.cameras = [mainCam];
     alarm.cursorOffsets = [-7, -6, 9, -6, 9, 5, -7, 5];
     alarm.onClick = function(b:Button) {
         trace("button pressed: alarm");
@@ -258,11 +262,11 @@ function create() {
     var cursor = new PaletteSprite(0, 0);
     cursor.loadGraphic(Paths.image('menus/bios/dsCursor'));
     cursor.antialiasing = false;
-    cursor.cameras = [mainCam];
 
     mainMenuGroup = new ButtonGroup(0, {x: 0, y: 0}, cursor, "FF8100FFFFFF0FF900F09601FFFFFF18F702FF6F0321AF046FFF05FF7F0339BF047FFF05",
         [game, pictochat, exit, brightness, settings, alarm], {x: 3, y: 4});
     mainMenuGroup.movable = false;
+    mainMenuGroup.cameras = [bottomScreen];
     add(mainMenuGroup);
 
     activeGroup = mainMenuGroup;
@@ -275,17 +279,17 @@ function create() {
 
     activeGroup.cursorGroup.topleft.setPalette(palette, currFav); // the rest of the group is just copies of the top left
 
-    message = new FlxSprite(25, 384).loadGraphic(Paths.image("menus/bios/dsmessage"));
+    message = new FlxSprite(25, 192).loadGraphic(Paths.image("menus/bios/dsmessage"));
     message.antialiasing = false;
-    message.cameras = [mainCam];
+    message.cameras = [bottomScreen];
     add(message);
 
     shutdown = new FlxText(0, 0, 0, "The system will now shut down.");
     shutdown.setFormat(Paths.font("BIOSNormal.ttf"), 16);
     shutdown.antialiasing = false;
     shutdown.x = (message.width - shutdown.width) / 2 + 25;
-    shutdown.y = (message.height - shutdown.height) / 2 + 384;
-    shutdown.cameras = [mainCam];
+    shutdown.y = (message.height - shutdown.height) / 2 + 192;
+    shutdown.cameras = [bottomScreen];
     add(shutdown);
 
     overlay = new FlxSprite(0, 0).makeGraphic(256, 384, 0xFF000000);
@@ -311,6 +315,7 @@ function create() {
     add(touch);
 
     add(intro = new FlxVideoSprite());
+    intro.cameras = [mainCam];
     intro.bitmap.onEndReached.add(function() {
         intro.destroy();
         finishedVideo = true;
@@ -341,6 +346,9 @@ function create() {
 function fadeInAndOut(text:FlxText) {
     FlxTween.tween(text, {alpha: 1}, 0.5).then(FlxTween.tween(text, {alpha: 0}, 0.5));
 }
+
+var curSec;
+var prevSec;
 
 function update(dt) {
     FlxG.stage.quality = 2; //StageQuality.LOW
@@ -442,6 +450,12 @@ function update(dt) {
 
             oldDay = day;
 
+            curSec = secs;
+            if (curSec != prevSec)
+                FlxG.sound.play(Paths.sound('bios/clock_tick'));
+            prevSec = secs;
+
+
             var ms = Sys.time() % 1;
             var delim = " ";
             if (ms <= 0.5) {
@@ -477,6 +491,7 @@ function update(dt) {
 
 function destroy() {
     FlxG.sound.soundTrayEnabled = true; //lol
+    Main.forceGPUOnlyBitmapsOff = false;
 }
 
 function cleanLine(startX, startY, endX, endY, color, image) {
