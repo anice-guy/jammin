@@ -126,10 +126,10 @@ function update(elapsed:Float) {
 
 		// hi i give up for now
 		//if (FlxG.keys.justPressed.T)
-			//switchTo(new ModState('OPW'));
+			//FlxG.switchState(new ModState('OPW'));
 		
 		if (FlxG.keys.justPressed.N)
-			switchTo(new ModState('DSBiosState'));
+			FlxG.switchState(new ModState('DSBiosState'));
 
 		var allowMouse:Bool = true;
 		var selectedItem:FunkinSprite;
@@ -196,7 +196,7 @@ function update(elapsed:Float) {
 			selectItem();
 
 		if (controls.BACK)
-			switchTo(new TitleState());
+			FlxG.switchState(new TitleState());
 
 		if (controls.SWITCHMOD) {
 			openSubState(new ModSwitchMenu());
@@ -242,10 +242,10 @@ function selectItem() {
 	FlxFlicker.flicker(item, 1, Options.flashingMenu ? 0.06 : 0.15, false, false, function(flick:FlxFlicker) {
 		FlxG.mouse.visible = false;
 		switch (option) {
-			case 'story mode': switchTo(new StoryMenuState());
-			case 'freeplay': switchTo(new FreeplayState());
-			case 'credits': switchTo(new CreditsMain());
-			case 'options': switchTo(new OptionsMenu());
+			case 'story mode': FlxG.switchState(new StoryMenuState());
+			case 'freeplay': FlxG.switchState(new FreeplayState());
+			case 'credits': FlxG.switchState(new CreditsMain());
+			case 'options': FlxG.switchState(new OptionsMenu());
 		}
 	});
 }

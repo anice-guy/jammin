@@ -195,7 +195,7 @@ function create() {
     game = new Button(33, 25, Paths.image('menus/bios/game'), Paths.image('menus/bios/gamePressed'), Paths.image('menus/bios/gameAway'));
     game.antialiasing = false;
     game.onClick = function(b:Button) {
-        skipTransIn = skipTransOut = true;
+        skipTransIn = true; //this doesnt work lmao
         var curGroup = activeGroup.cursorGroup;
         FlxTween.tween(game, {y: -game.height}, 0.2, {onComplete: function(_) {
                 for (obj in [game, pictochat, exit, gamePak, brightness, settings, alarm, curGroup.topleft, curGroup.topright, curGroup.bottomright, curGroup.bottomleft])
@@ -203,7 +203,7 @@ function create() {
 
                 new FlxTimer().start(0.2, (_)->{
                     mainCam.fade(FlxColor.WHITE, 0.5, false, ()->{
-                            new FlxTimer().start(0.2, (_)->{ switchTo(new ModState('YSMenuState')); });
+                            new FlxTimer().start(0.2, (_)->{ FlxG.switchState(new ModState('YSMenuState')); });
                     });
                 });
         }});
@@ -231,7 +231,7 @@ function create() {
                 FlxG.stage.window.height = prevWindowProps.height;
                 FlxG.stage.window.x = prevWindowProps.x;
                 FlxG.stage.window.y = prevWindowProps.y;
-                switchTo(new MainMenuState());
+                FlxG.switchState(new MainMenuState());
             });
         });
     }
