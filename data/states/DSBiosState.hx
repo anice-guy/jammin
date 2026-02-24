@@ -104,12 +104,12 @@ function create() {
     
     topScreen = new FlxCamera(0, 0, 256, 192);
     topScreen.pixelPerfectRender = true;
-    topScreen.bgColor = FlxColor.BLUE;
+    topScreen.bgColor = FlxColor.WHITE;
     FlxG.cameras.add(topScreen, false);
     
     bottomScreen = new FlxCamera(0, 192, 256, 192);
     bottomScreen.pixelPerfectRender = true;
-    bottomScreen.bgColor = FlxColor.RED;
+    bottomScreen.bgColor = FlxColor.WHITE;
     FlxG.cameras.add(bottomScreen, false);
     
     mainCam = new FlxCamera();
