@@ -24,6 +24,8 @@ var rightColumn = { curSel: 0, entries: [{ name: 'options', pos: { x: 980, y: 40
 var curColumn = centerColumn;
 var curColumnName:String = 'center';
 var camFollow:FlxObject;
+var camZoom:Float = 1;
+var camOffsetMult:Float = 1;
 
 function create() {
 	DiscordUtil.call("onMenuLoaded", ["Main Menu"]);
@@ -133,10 +135,10 @@ function update(elapsed:Float) {
 		FlxG.sound.music.volume += 0.5 * elapsed;
 
 	camFollow.screenCenter();
-    camFollow.y += FlxG.mouse.screenY * 0.05;
-    camFollow.x += FlxG.mouse.screenX * 0.05;
+    camFollow.y += FlxG.mouse.screenY * 0.05 * camOffsetMult;
+    camFollow.x += FlxG.mouse.screenX * 0.05 * camOffsetMult;
 
-	FlxG.camera.zoom = lerp(FlxG.camera.zoom, 1, 0.05);
+	FlxG.camera.zoom = lerp(FlxG.camera.zoom, camZoom, 0.05);
 
 	if (!selectedSomethin) {
 		if (FlxG.keys.justPressed./*SIX */SEVEN) { // eehhehehehehhehuueheuh
@@ -238,8 +240,11 @@ function selectItem() {
 
 	selectedSomethin = true;
 	CoolUtil.playMenuSFX(1); // accept sfx
+	//camZoom = 1.1;
+	//camOffsetMult = 2; // tried to make it look cool but its ass lmao
+	FlxG.camera.zoom += 0.02;
 
-	FlxFlicker.flicker(item, 1, Options.flashingMenu ? 0.06 : 0.15, false, false, function(flick:FlxFlicker) {
+	new FlxTimer().start(1, (_)->{
 		switch (option) {
 			case 'story mode': FlxG.switchState(new StoryMenuState());
 			case 'freeplay': FlxG.switchState(new FreeplayState());
