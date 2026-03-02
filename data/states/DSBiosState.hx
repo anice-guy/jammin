@@ -361,10 +361,10 @@ function update(dt) {
                     FlxTween.tween(touch, {alpha: 1}, 0.5).then(FlxTween.tween(touch, {alpha: 0}, 0.5));
                 }, 0);
             }
-            if ((FlxG.mouse.justPressed && touchTimer != null) || doItYourself) {
+            if ((touchTimer != null) || doItYourself) {
                 var position = FlxG.mouse.getPositionInCameraView(mainCam);
                 lazyAss.cancel();
-                if (position.y >= 192 && position.y <= 383 && position.x >= 0 && position.x <= 255) {
+                if ((FlxG.mouse.justPressed && (position.y >= 192 && position.y <= 383 && position.x >= 0 && position.x <= 255)) || controls.ACCEPT) {
                     dsState = DSState.BIOS;
                     for(obj in [introStatic, touch]) {
                         FlxTween.cancelTweensOf(obj);
