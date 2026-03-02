@@ -1,5 +1,4 @@
-// modified copy of https://github.com/CodenameCrew/CodenameEngine/blob/main/source/funkin/menus/MainMenuState.hx
-// mouse controls taken and modified from https://github.com/ShadowMario/FNF-PsychEngine/blob/main/source/states/MainMenuState.hx
+// mouse code kinda taken from https://github.com/ShadowMario/FNF-PsychEngine/blob/main/source/states/MainMenuState.hx
 
 import funkin.backend.utils.DiscordUtil;
 import funkin.backend.system.Controls.Control;
@@ -13,16 +12,17 @@ import funkin.backend.assets.ModsFolder;
 import sys.FileSystem;
 import haxe.io.Path;
 
-var curColumn:String = 'center';
-var curSelected:Int = 0;
+var allSprGrp:FlxTypedGroup<FunkinSprite>;
+var leftSprGrp:FlxTypedGroup<FunkinSprite>;
+var centerSprGrp:FlxTypedGroup<FunkinSprite>;
+var rightSprGrp:FlxTypedGroup<FunkinSprite>;
 
-var menuSprites:FlxTypedGroup<FunkinSprite>;
-var menuOptions:Array<String> = ['story mode', 'freeplay', 'credits'];
-var leftOption:String = 'awards';
-var rightOption:String = 'options';
-var leftItem:FunkinSprite;
-var rightItem:FunkinSprite;
+var leftColumn = { curSel: 0, entries: [{ name: 'awards', pos: { x: 0, y: 400 } }, { name: 'ds menu', pos: { x: 50, y: 310 } }]};
+var centerColumn = { curSel: 0, entries: [{ name: 'story mode', pos: { x: 0, y: 20 } }, { name: 'freeplay', pos: { x: 0, y: 240 } }, { name: 'credits', pos: { x: 0, y: 460 } }] };
+var rightColumn = { curSel: 0, entries: [{ name: 'options', pos: { x: 980, y: 400 } }] };
 
+var curColumn = centerColumn;
+var curColumnName:String = 'center';
 var camFollow:FlxObject;
 
 function create() {
@@ -61,39 +61,60 @@ function create() {
 	artImage.y = ((bg.y + 405) / 2) - (artImage.height / 2);
 	insert(members.indexOf(bg), artImage);
 	
-	menuSprites = new FlxTypedGroup();
-	add(menuSprites);
+	leftSprGrp = new FlxTypedGroup();
+	add(leftSprGrp);
 
-	for (i=>option in menuOptions) {
-		var menuItem = new FunkinSprite(0, (bg.y + 20) + (i * 220), Paths.image('menus/mainmenu/' + option));
-		//vendie fucked up :v
-		if (option == 'story mode') {
-			menuItem.addAnim('idle', option + " basic", 24, false, true, [13,12,11,10,9,8,7,6,5,4,3,2,1]);
-			menuItem.addAnim('selected', option + " white", 24, false, true, [14,13,12,11,10,9,8,7,6,5,4,3,2,1]); 
-		} else {
-			menuItem.addAnim('idle', option + " basic", 24, true);
-			menuItem.addAnim('selected', option + " white", 24, true);
-		}
-		menuItem.playAnim('idle');
-		menuItem.screenCenter(FlxAxes.X);
-		menuItem.x += FlxG.width * 0.025;
-		menuSprites.add(menuItem);
-		menuItem.antialiasing = true;
+	centerSprGrp = new FlxTypedGroup();
+	add(centerSprGrp);
+
+	rightSprGrp = new FlxTypedGroup();
+	add(rightSprGrp);
+
+	allSprGrp = new FlxTypedGroup();
+
+	for (i => option in leftColumn.entries) {
+		var item = new FunkinSprite(option.pos.x, option.pos.y, Paths.image('menus/mainmenu/' + option.name));
+		item.addAnim('idle', option.name + " basic", 24, true);
+		item.addAnim('selected', option.name + " white", 24, true);
+		item.playAnim('idle');
+		leftSprGrp.add(item);
+		allSprGrp.add(item);
+		item.antialiasing = true;
+		item.extra.set('columnName', 'left'); // SCREAM IF YOU LOVE FUNKINSPRITE
+		item.extra.set('idInColumn', i);
 	}
 
-	leftItem = new FunkinSprite(-10, 400, Paths.image('menus/mainmenu/' + leftOption));
-	leftItem.addAnim('idle', leftOption + " basic", 24, true);
-	leftItem.addAnim('selected', leftOption + " white", 24, true);
-	leftItem.playAnim('selected');
-	menuSprites.add(leftItem);
-	leftItem.antialiasing = true;
+	for (i=>option in centerColumn.entries) {
+		var item = new FunkinSprite(0, option.pos.y, Paths.image('menus/mainmenu/' + option.name));
+		//vendie fucked up :v
+		if (option == 'story mode') {
+			item.addAnim('idle', option.name + " basic", 24, false, true, [13,12,11,10,9,8,7,6,5,4,3,2,1]);
+			item.addAnim('selected', option.name + " white", 24, false, true, [14,13,12,11,10,9,8,7,6,5,4,3,2,1]); 
+		} else {
+			item.addAnim('idle', option.name + " basic", 24, true);
+			item.addAnim('selected', option.name + " white", 24, true);
+		}
+		item.playAnim('idle');
+		item.screenCenter(FlxAxes.X);
+		item.x += FlxG.width * 0.025;
+		centerSprGrp.add(item);
+		allSprGrp.add(item);
+		item.antialiasing = true;
+		item.extra.set('columnName', 'center');
+		item.extra.set('idInColumn', i);
+	}
 
-	rightItem = new FunkinSprite(980, 400, Paths.image('menus/mainmenu/' + rightOption));
-	rightItem.addAnim('idle', rightOption + " basic", 24, true);
-	rightItem.addAnim('selected', rightOption + " white", 24, true);
-	rightItem.playAnim('selected');
-	menuSprites.add(rightItem);
-	rightItem.antialiasing = true;
+	for (i => option in rightColumn.entries) {
+		var item = new FunkinSprite(option.pos.x, option.pos.y, Paths.image('menus/mainmenu/' + option.name));
+		item.addAnim('idle', option.name + " basic", 24, true);
+		item.addAnim('selected', option.name + " white", 24, true);
+		item.playAnim('idle');
+		rightSprGrp.add(item);
+		allSprGrp.add(item);
+		item.antialiasing = true;
+		item.extra.set('columnName', 'right');
+		item.extra.set('idInColumn', i);
+	}
 
 	FlxG.camera.follow(camFollow, null, 0.06);
 	FlxG.mouse.visible = true;
@@ -118,7 +139,7 @@ function update(elapsed:Float) {
 	FlxG.camera.zoom = lerp(FlxG.camera.zoom, 1, 0.05);
 
 	if (!selectedSomethin) {
-		if (FlxG.keys.justPressed.SEVEN) {
+		if (FlxG.keys.justPressed./*SIX */SEVEN) { // eehhehehehehhehuueheuh
 			persistentUpdate = false;
 			persistentDraw = true;
 			openSubState(new EditorPicker());
@@ -127,70 +148,56 @@ function update(elapsed:Float) {
 		// hi i give up for now
 		//if (FlxG.keys.justPressed.T)
 			//FlxG.switchState(new ModState('OPW'));
-		
-		if (FlxG.keys.justPressed.N)
-			FlxG.switchState(new ModState('DSBiosState'));
 
 		var allowMouse:Bool = true;
 		var selectedItem:FunkinSprite;
 		if (allowMouse && (FlxG.mouse.justMoved || FlxG.mouse.justPressed)) {
 			allowMouse = false;
-			switch(curColumn) {
-				case 'center':
-					selectedItem = menuSprites.members[curSelected];
-				case 'left':
-					selectedItem = leftItem;
-				case 'right':
-					selectedItem = rightItem;
+			selectedItem = switch(curColumnName) {
+				case 'center': centerSprGrp.members[curColumn.curSel];
+				case 'left': leftSprGrp.members[curColumn.curSel];
+				case 'right': rightSprGrp.members[curColumn.curSel];
 			}
 
-			if(leftItem != null && FlxG.mouse.overlaps(leftItem)) {
-				allowMouse = true;
-				if(selectedItem != leftItem) changeItem(0, true, 'left');
-			} else if(rightItem != null && FlxG.mouse.overlaps(rightItem)) {
-				allowMouse = true;
-				if(selectedItem != rightItem) changeItem(0, true, 'right');
-			} else {
-				var dist:Float = -1;
-				var distItem:Int = -1;
-				for (i in 0...menuOptions.length) {
-					var memb:FunkinSprite = menuSprites.members[i];
-					if(FlxG.mouse.overlaps(memb)) {
-						var distance:Float = Math.sqrt(Math.pow(memb.getGraphicMidpoint().x - FlxG.mouse.screenX, 2) + Math.pow(memb.getGraphicMidpoint().y - FlxG.mouse.screenY, 2));
-						if (dist < 0 || distance < dist) {
-							dist = distance;
-							distItem = i;
-							allowMouse = true;
-						}
+			
+			var dist:Float = -1;
+			var distItem:Int = -1;
+			var idColumn:Int = -1;
+			for (i=>memb in allSprGrp.members) {
+				if(FlxG.mouse.overlaps(memb)) {
+					var distance:Float = Math.sqrt(Math.pow(memb.getGraphicMidpoint().x - FlxG.mouse.screenX, 2) + Math.pow(memb.getGraphicMidpoint().y - FlxG.mouse.screenY, 2));
+					if (dist < 0 || distance < dist) {
+						dist = distance;
+						distItem = i;
+						idColumn = memb.extra.get('idInColumn');
+						allowMouse = true;
 					}
 				}
-
-				if (distItem != -1 && selectedItem != menuSprites.members[distItem]) {
-					curSelected = distItem;
-					changeItem();
-				}
 			}
+
+			var hoveringItem = allSprGrp.members[distItem];
+			if (distItem != -1 && selectedItem != hoveringItem)
+				changeItem(hoveringItem.extra.get('idInColumn'), true, hoveringItem.extra.get('columnName'), true);
 		}
-		switch(curColumn) {
+		switch(curColumnName) {
 			case 'center':
-				if(controls.LEFT_P && leftOption != null)
+				if(controls.LEFT_P)
 					changeItem(0, true, 'left');
-				else if(controls.RIGHT_P && rightOption != null)
+				else if(controls.RIGHT_P)
 					changeItem(0, true, 'right');
 
 			case 'left':
 				if(controls.RIGHT_P)
-					changeItem();
+					changeItem(0, true, 'center');
 
 			case 'right':
 				if(controls.LEFT_P)
-					changeItem();
+					changeItem(0, true, 'center');
 
 		}
 
 		if (controls.UP_P || controls.DOWN_P)
-			if (curColumn == 'center')
-				changeItem(controls.UP_P ? -1 : 1);
+			changeItem(controls.UP_P ? -1 : 1);
 
 		if (controls.ACCEPT || (FlxG.mouse.justPressed && allowMouse))
 			selectItem();
@@ -210,24 +217,17 @@ function measureHit(measure:Int)
 	FlxG.camera.zoom += 0.01;
 
 function beatHit(curBeat:Int)
-	menuSprites.members[0].playAnim(storyModeBop ? 'selected' : 'idle', true);
+	centerSprGrp.members[0].playAnim(storyModeBop ? 'selected' : 'idle', true);
 
 function selectItem() {
 	var item:FunkinSprite;
 	var option:String;
 
-	switch(curColumn) {
-		case 'center':
-			option = menuOptions[curSelected];
-			item = menuSprites.members[curSelected];
-
-		case 'left':
-			option = leftOption;
-			item = leftItem;
-
-		case 'right':
-			option = rightOption;
-			item = rightItem;
+	option = curColumn.entries[curColumn.curSel].name;
+	item = switch(curColumnName) {
+		case 'center': centerSprGrp.members[curColumn.curSel];
+		case 'left': leftSprGrp.members[curColumn.curSel];
+		case 'right': rightSprGrp.members[curColumn.curSel];
 	}
 
 	if (option == 'awards') {
@@ -240,46 +240,56 @@ function selectItem() {
 	CoolUtil.playMenuSFX(1); // accept sfx
 
 	FlxFlicker.flicker(item, 1, Options.flashingMenu ? 0.06 : 0.15, false, false, function(flick:FlxFlicker) {
-		FlxG.mouse.visible = false;
 		switch (option) {
 			case 'story mode': FlxG.switchState(new StoryMenuState());
 			case 'freeplay': FlxG.switchState(new FreeplayState());
 			case 'credits': FlxG.switchState(new CreditsMain());
 			case 'options': FlxG.switchState(new OptionsMenu());
+			case 'ds menu': FlxG.switchState(new ModState('DSBiosState'));
 		}
 	});
 }
 
 var storyModeBop:Bool;
-function changeItem(change:Int = 0, playSound:Bool = true, setColumn:String = 'center') {
+function changeItem(?change:Int = 0, ?playSound:Bool = true, ?columnName:String, ?setId:Bool) {
 	// fuck you hscript
 	change ??= 0;
 	playSound ??= true;
-	setColumn ??= 'center';
+	setId ??= false;
+
+	if (columnName != null)
+		curColumnName = columnName;
 	
-	curColumn = setColumn;
-	curSelected = FlxMath.wrap(curSelected + change, 0, menuOptions.length-1);
+	curColumn = switch(curColumnName) {
+		case 'left': leftColumn;
+		case 'center': centerColumn;
+		case 'right': rightColumn;
+	};
+	
+	//for mouse controls
+	if (setId)
+		curColumn.curSel = change;
+	else
+		curColumn.curSel = FlxMath.wrap(curColumn.curSel + change, 0, curColumn.entries.length-1);
 
 	if (playSound)
 		CoolUtil.playMenuSFX(0, 0.7); // scroll sfx
 
-	menuSprites.forEach(function(spr:FunkinSprite) {
-		spr.playAnim('idle', false, null, false, menuSprites.members['story mode'] == spr ? 7 : 0);
+	allSprGrp.forEach(function(spr:FunkinSprite) {
+		spr.playAnim('idle');
 
 		spr.updateHitbox();
 	});
 
 	var selectedItem:FunkinSprite;
-	switch(curColumn) {
-		case 'center':
-			selectedItem = menuSprites.members[curSelected];
-		case 'left':
-			selectedItem = leftItem;
-		case 'right':
-			selectedItem = rightItem;
+	selectedItem = switch(curColumnName) {
+		case 'center': centerSprGrp.members[curColumn.curSel];
+		case 'left': leftSprGrp.members[curColumn.curSel];
+		case 'right': rightSprGrp.members[curColumn.curSel];
 	}
-	storyModeBop = curColumn == 'left' || 'right' ? false : (menuOptions[curSelected] == 'story mode' ? true : false);
 
-	selectedItem.playAnim('selected', false, null, false, menuOptions[curSelected] == 'story mode' ? 7 : 0);
+	storyModeBop = curColumnName == 'left' || 'right' ? false : (curColumn.entries[curColumn.curSel]?.name == 'story mode' ? true : false);
+
+	selectedItem.playAnim('selected', false, null, false, curColumn.entries[curColumn.curSel]?.name == 'story mode' ? 7 : 0);
 	selectedItem.updateHitbox();
 }
