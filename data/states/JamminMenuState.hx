@@ -89,7 +89,7 @@ function create() {
 	for (i=>option in centerColumn.entries) {
 		var item = new FunkinSprite(0, option.pos.y, Paths.image('menus/mainmenu/' + option.name));
 		//vendie fucked up :v
-		if (option == 'story mode') {
+		if (option.name == 'story mode') {
 			item.addAnim('idle', option.name + " basic", 24, false, true, [13,12,11,10,9,8,7,6,5,4,3,2,1]);
 			item.addAnim('selected', option.name + " white", 24, false, true, [14,13,12,11,10,9,8,7,6,5,4,3,2,1]); 
 		} else {
