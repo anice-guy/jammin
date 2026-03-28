@@ -1,0 +1,18 @@
+{
+	"color": "#9271FD",
+	"customValues": {},
+	"instSuffix": "-erect",
+	"opponentModeAllowed": false,
+	"difficulties": [
+		"erect",
+		"nightmare"
+	],
+	"icon": "face",
+	"coopAllowed": false,
+	"stepsPerBeat": 4,
+	"displayName": "DadBattle Erect",
+	"beatsPerMeasure": 4,
+	"needsVoices": false,
+	"bpm": 190,
+	"vocalsSuffix": "-erect"
+}
