@@ -1,12 +1,12 @@
 <!DOCTYPE codename-engine-character>
-<character sprite="jammi opt" x="-600" y="-350" scale="0.9" flipX="true" camy="-50" icon="jammi" color="#A6A8B2" gameOverChar="jammi-dead" holdTime="6.1">
+<character x="-550" y="-210" sprite="jammi opt" scale="1.2" flipX="true" camy="-50" icon="jammi" color="#A6A8B2" gameOverChar="jammi-dead" holdTime="6.1">
 	<anim name="idle" anim="jammi opt idle"/>
-	<anim name="singRIGHT" anim="jammi opt left" x="-61" y="25" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singUP" anim="jammi opt up" x="-41" y="13" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singLEFT" anim="jammi opt right" x="75" y="-6" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singDOWN" anim="jammi opt down" x="9" y="-34" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singLEFT-alt" anim="jammi opt altright" x="136" y="54" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singUP-alt" anim="jammi opt altup" x="17" y="-7" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singRIGHT-alt" anim="jammi opt altleft" x="287" y="349" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singDOWN-alt" anim="jammi opt altdown" x="196" y="82" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT" anim="jammi opt left" x="-68" y="2" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singUP" anim="jammi opt up" x="-52" y="-7" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singLEFT" anim="jammi opt right" x="50" y="27" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singDOWN" anim="jammi opt down" x="20" y="-24" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singLEFT-alt" anim="jammi opt altr" x="69" y="12" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singUP-alt" anim="jammi opt altu" x="7" y="134" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT-alt" anim="jammi opt altl" x="219" y="262" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singDOWN-alt" anim="jammi opt altd" x="149" y="47" indices="4,2..0,0,0,0,0,0,0,7..9"/>
 </character>

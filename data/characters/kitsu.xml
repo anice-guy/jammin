@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="kitsu">
+	<anim name="idle" anim="kitsu boop"/>
+	<anim name="singDOWN" anim="kitsu boop"/>
+	<anim name="singRIGHT" anim="kitsu boop"/>
+	<anim name="singLEFT" anim="kitsu boop"/>
+	<anim name="singUP" anim="kitsu boop"/>
+	<anim name="kitsu boop" anim="kitsu boop"/>
+</character>

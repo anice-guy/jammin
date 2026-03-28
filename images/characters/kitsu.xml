@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="kitsu.png">
+<SubTexture name="kitsu boop0000" x="704" y="0" width="701" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0001" x="0" y="576" width="711" height="575" frameX="-193" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0002" x="1405" y="0" width="713" height="575" frameX="-193" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0003" x="0" y="0" width="704" height="576" frameX="-201" frameY="-301" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0004" x="1405" y="575" width="703" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0005" x="0" y="1151" width="702" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0006" x="702" y="1151" width="701" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0007" x="702" y="1151" width="701" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0008" x="702" y="1151" width="701" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+<SubTexture name="kitsu boop0009" x="1403" y="1151" width="701" height="575" frameX="-201" frameY="-302" frameWidth="1137" frameHeight="1024" />
+</TextureAtlas>

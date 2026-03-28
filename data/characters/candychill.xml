@@ -1,6 +1,6 @@
 <!DOCTYPE codename-engine-character>
-<character x="680" y="50" sprite="candychill" camx="-400" camy="-600" icon="candy" gameOverChar="jammi-dead" holdTime="6.1">
-	<anim name="danceLeft" anim="candychill left" x="280" y="530" fps="24" loop="false"/>
-	<anim name="yippie" anim="candychill yippie" x="323" y="619" fps="18" loop="false"/>
-	<anim name="danceRight" anim="candychill right" x="322" y="540" fps="24" loop="false"/>
+<character x="880" y="280" scale="1.23" camx="-640" camy="-650" icon="candy" gameOverChar="jammi-dead" holdTime="6.1">
+	<anim name="danceLeft" anim="candychill left" x="279.19" y="530"/>
+	<anim name="yippie" anim="candychill yippie" x="313" y="600" fps="18"/>
+	<anim name="danceRight" anim="candychill right" x="313" y="538"/>
 </character>
