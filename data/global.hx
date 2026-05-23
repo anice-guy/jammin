@@ -57,6 +57,7 @@ function new():Void {
     devText.autoSize = 1; // TextFieldAutoSize.LEFT;
     devText.background = true;
     devText.backgroundColor = 0x000000;
+    devText.selectable = false;
     devText.alpha = 0.5;
     updateText();
 
