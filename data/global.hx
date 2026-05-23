@@ -67,7 +67,7 @@ function new():Void {
 var timer:Float = 0.0;
 function update(elapsed:Float):Void {
     timer += elapsed;
-    if (timer >= 3) {
+    if (timer >= 1) {
         timer = 0;
         updateText();
     }
