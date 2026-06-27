@@ -32,6 +32,8 @@ public var clockHands:FlxSprite;
 public var blackLine:FlxSprite;
 public var battery:FlxSprite;
 public var lastBatteryCheck:Float = 0;
+public var cartMode:FlxSprite;
+public var gbaIndicator:FlxSprite;
 public var currFav:Int = 10;
 public var nameText:PaletteText;
 public var timeText:PaletteText;
@@ -149,25 +151,35 @@ function create() {
     blackLine.cameras = [topScreen];
     add(blackLine);
 
-    battery = new FlxSprite(242, -13).loadGraphic(Paths.image('menus/bios/battery'));
+    gbaIndicator = new FlxSprite(210, -14).loadGraphic(Paths.image('menus/bios/gbaIndicator'));
+    gbaIndicator.antialiasing = false;
+    gbaIndicator.cameras = [topScreen];
+    add(gbaIndicator);
+
+    cartMode = new FlxSprite(226, -14).loadGraphic(Paths.image('menus/bios/cartMode'));
+    cartMode.antialiasing = false;
+    cartMode.cameras = [topScreen];
+    add(cartMode);
+
+    battery = new FlxSprite(242, -12).loadGraphic(Paths.image('menus/bios/battery'));
     battery.antialiasing = false;
     battery.cameras = [topScreen];
     add(battery);
 
     var name = #if windows Sys.getEnv('USERNAME') #else Sys.getEnv('USER') #end; // i found out i can use compile flags in this
-    nameText = new PaletteText(0, -18, 0, name, 16);
+    nameText = new PaletteText(0, -17, 0, name, 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
     nameText.antialiasing = false;
     nameText.cameras = [topScreen];
     add(nameText);
 
-    timeText = new PaletteText(143, -18, 32, "00:00", 16);
+    timeText = new PaletteText(143, -17, 32, "00:00", 16);
     timeText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     timeText.antialiasing = false;
     timeText.cameras = [topScreen];
     add(timeText);
 
-    dateText = new PaletteText(176, -18, 32, "00/00", 16);
+    dateText = new PaletteText(176, -17, 32, "00/00", 16);
     dateText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     dateText.antialiasing = false;
     dateText.cameras = [topScreen];
@@ -405,7 +417,7 @@ function update(dt) {
                             FlxTween.tween(obj, {alpha: 1}, 0.25);
                         }
                         
-                        for (obj in [topBar, nameText, timeText, dateText, separators, blackLine, battery])
+                        for (obj in [topBar, nameText, timeText, dateText, separators, blackLine, battery, cartMode, gbaIndicator])
                             FlxTween.tween(obj, {y: obj.y + 16}, 0.25);
                     });
 
