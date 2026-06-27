@@ -30,6 +30,8 @@ public var topBar:PaletteSprite;
 public var clock:FlxSprite;
 public var clockHands:FlxSprite;
 public var blackLine:FlxSprite;
+public var battery:FlxSprite;
+public var lastBatteryCheck:Float = 0;
 public var currFav:Int = 10;
 public var nameText:PaletteText;
 public var timeText:PaletteText;
@@ -147,6 +149,11 @@ function create() {
     blackLine.cameras = [topScreen];
     add(blackLine);
 
+    battery = new FlxSprite(242, -13).loadGraphic(Paths.image('menus/bios/battery'));
+    battery.antialiasing = false;
+    battery.cameras = [topScreen];
+    add(battery);
+
     var name = #if windows Sys.getEnv('USERNAME') #else Sys.getEnv('USER') #end; // i found out i can use compile flags in this
     nameText = new PaletteText(0, -18, 0, name, 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
@@ -160,7 +167,7 @@ function create() {
     timeText.cameras = [topScreen];
     add(timeText);
 
-    dateText = new PaletteText(174, -18, 32, "00/00", 16);
+    dateText = new PaletteText(176, -18, 32, "00/00", 16);
     dateText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     dateText.antialiasing = false;
     dateText.cameras = [topScreen];
@@ -398,7 +405,7 @@ function update(dt) {
                             FlxTween.tween(obj, {alpha: 1}, 0.25);
                         }
                         
-                        for (obj in [topBar, nameText, timeText, dateText, separators, blackLine])
+                        for (obj in [topBar, nameText, timeText, dateText, separators, blackLine, battery])
                             FlxTween.tween(obj, {y: obj.y + 16}, 0.25);
                     });
 
@@ -486,6 +493,18 @@ function update(dt) {
 
             clockHands.pixels.fillRect(new Rectangle(47, 47, 5, 5), 0xFF484848);
 
+            // check battery status every 5 seconds
+            if (FlxG.game.ticks - lastBatteryCheck > 5000)
+            {
+                lastBatteryCheck = FlxG.game.ticks;
+                var batInfo = getBattery();
+                var percent = batInfo[1];
+                battery.visible = true;
+                if (percent >= 0 && percent <= 20)
+                    battery.loadGraphic(Paths.image('menus/bios/batteryLow'), false, 0, 0);
+                else
+                    battery.loadGraphic(Paths.image('menus/bios/battery'), false, 0, 0);
+            }
     }
 }
 
@@ -555,24 +574,74 @@ function addLeading(text:FlxText, num:Int) {
 // elem 0: charging (0 if no, 1 if yes)
 // elem 1: percentage (-1 if no battery, 0-100 if battery);
 function getBattery() {
-    var charging = new sys.io.Process("wmic path Win32_Battery Get BatteryStatus", null);
     var ret = [0, -1];
-    if (charging.stderr.readAll().toString().split("\n")[0] != "")
+    #if windows
+    try
     {
-        return ret;
+        /*
+            quite awesome right?
+            https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-battery
+        */
+        var charging = new sys.io.Process("wmic path Win32_Battery Get BatteryStatus", null);
+        if (charging.stderr.readAll().toString().split("\n")[0] != "")
+            return ret;
+        var val:Int = Std.parseInt(charging.stdout.readAll().toString().split("\n")[1]);
+        if (val == 1 || (val >= 3 && val <= 5) || val == 10)
+            ret[0] = 0;
+        else
+            ret[0] = 1;
+        var batteryPct = Std.parseInt(new sys.io.Process("WMIC PATH Win32_Battery Get EstimatedChargeRemaining", null).stdout.readAll().toString().split("\n")[1]);
+        ret[1] = batteryPct;
     }
-    var val:Int = Std.parseInt(charging.stdout.readAll().toString().split("\n")[1]);
-    if (val == 1 || (val >= 3 && val <= 5) || val == 10)
+    catch (e:Dynamic) {}
+    #elseif linux
+    try
     {
-        ret[0] = 0;
+        /*
+            i love research
+            https://unix.stackexchange.com/questions/726822/understanding-power-supply-files
+            https://kernel.googlesource.com/pub/scm/linux/kernel/git/rzhang/linux/+/bb48a59135926ece9b1361e8b96b33fc658830bc/Documentation/ABI/testing/sysfs-class-power
+            https://www.kernel.org/doc/html/v6.11/power/power_supply_class.html
+        */
+        var sysFs = sys.FileSystem.readDirectory("/sys/class/power_supply/");
+        for (entry in sysFs)
+        {
+            if (entry.startsWith("BAT"))
+            {
+                if (sys.FileSystem.exists("/sys/class/power_supply/" + entry + "/capacity"))
+                    ret[1] = Std.parseInt(sys.io.File.getContent("/sys/class/power_supply/" + entry + "/capacity"));
+                if (sys.FileSystem.exists("/sys/class/power_supply/" + entry + "/status"))
+                {
+                    var status = sys.io.File.getContent("/sys/class/power_supply/" + entry + "/status").trim();
+                    ret[0] = (status == "Charging" || status == "Full") ? 1 : 0;
+                }
+                break;
+            }
+        }
     }
-    else
+    catch (e:Dynamic) {}
+    #elseif mac
+    try
     {
-        ret[0] = 1;
+        /*
+            thank you fih :pray:
+            https://ss64.com/mac/pmset.html
+            https://www.unix.com/man_page/osx/1/pmset/
+        */
+        var pmset = new sys.io.Process("pmset", ["-g", "batt"]);
+        var output = pmset.stdout.readAll().toString();
+        var percentMatch = ~/[0-9]+%/;
+        if (percentMatch.match(output))
+        {
+            var matched = percentMatch.matched(0);
+            ret[1] = Std.parseInt(matched.substr(0, matched.length - 1));
+        }
+        if (output.indexOf("AC Power") != -1 || output.indexOf("charging") != -1)
+            ret[0] = 1;
+        pmset.close();
     }
-    var battery = Std.parseInt(new sys.io.Process("WMIC PATH Win32_Battery Get EstimatedChargeRemaining",
-        null).stdout.readAll().toString().split("\n")[1]);
-    ret[1] = battery;
+    catch (e:Dynamic) {}
+    #end
     return ret;
 }
 
