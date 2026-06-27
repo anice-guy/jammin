@@ -1,3 +1,4 @@
+import openfl.display.BitmapData;
 import flixel.util.FlxDestroyUtil;
 
 class PaletteSprite extends FlxSprite {
@@ -22,12 +23,12 @@ class PaletteSprite extends FlxSprite {
 		return super.loadGraphic(graph, anim, w, h, true, key);
 	}
 
-	public function setPalette(palette:FlxSprite, index:Int) {
+	public function setPalette(palette:BitmapData, index:Int) {
 		for (x in 0...frameWidth) {
 			for (y in 0...frameHeight) {
 				pixels.setPixel32(x, y, 
 					(copy.pixels.getPixel32(x, y) >> 24 << 24) | 
-					(palette.pixels.getPixel(copy.pixels.getPixel(x, y), index))
+					(palette.getPixel(copy.pixels.getPixel(x, y), index))
 				);
 			}
 		}

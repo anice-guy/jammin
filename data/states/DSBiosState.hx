@@ -7,6 +7,7 @@ import hxvlc.flixel.FlxVideoSprite;
 import funkin.backend.system.framerate.Framerate;
 import openfl.system.Capabilities;
 import openfl.geom.Rectangle;
+import openfl.display.BitmapData;
 
 import Date;
 import DateTools;
@@ -36,7 +37,7 @@ public var dateText:PaletteText;
 public var calendar:FlxSprite;
 public var calendarTextGroup:FlxGroup;
 public var oldDay:Int = -1;
-public var palette:FlxSprite;
+public var palette:BitmapData;
 public var dayIndicator:PaletteSprite;
 public var separators:FlxSprite;
 public var intro:DSVideo;
@@ -72,8 +73,7 @@ function create() {
     dsState = DSState.Welcome;
 
     // this is the color palette so it shouldnt be added, just loaded so we can use the pixel data
-    // TODO: replace this with a BitmapData
-    palette = new FlxSprite(0, 0).loadGraphic(Paths.image('menus/bios/palette'));
+    palette = FlxG.bitmap.add(Paths.image('menus/bios/palette')).bitmap;
 
     prevWindowProps.width = FlxG.stage.window.width;
     prevWindowProps.height = FlxG.stage.window.height;
@@ -482,7 +482,7 @@ function update(dt) {
 
             clockHandFix(32, (2 * Math.PI / 60) * mins - Math.PI / 2, 0xFF787878);
             clockHandFix(24, (2 * Math.PI / 12) * hours - Math.PI / 2, 0xFF787878);
-            clockHandFix(36, (2 * Math.PI / 60) * secs - Math.PI / 2, palette.pixels.getPixel32(7, currFav));
+            clockHandFix(36, (2 * Math.PI / 60) * secs - Math.PI / 2, palette.getPixel32(7, currFav));
 
             clockHands.pixels.fillRect(new Rectangle(47, 47, 5, 5), 0xFF484848);
 
