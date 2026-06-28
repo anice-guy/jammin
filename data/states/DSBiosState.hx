@@ -76,7 +76,6 @@ function create() {
 
     dsState = DSState.Welcome;
 
-    // this is the color palette so it shouldnt be added, just loaded so we can use the pixel data
     palette = FlxG.bitmap.add(Paths.image('menus/bios/palette')).bitmap;
 
     prevWindowProps.width = FlxG.stage.window.width;
@@ -166,14 +165,16 @@ function create() {
     battery.cameras = [topScreen];
     add(battery);
 
-    var name = #if windows Sys.getEnv('USERNAME') #else Sys.getEnv('USER') #end; // i found out i can use compile flags in this
+    var name = "REDACTED";
+	if (Sys.getEnv('SPECIAL_REDACT_VAR') == null) // same here
+		name = #if windows Sys.getEnv('USERNAME') #else Sys.getEnv('USER') #end; // i found out i can use compile flags in this
     nameText = new PaletteText(0, -17, 0, name, 16);
     nameText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'left');
     nameText.antialiasing = false;
     nameText.cameras = [topScreen];
     add(nameText);
 
-    timeText = new PaletteText(143, -17, 32, "00:00", 16);
+    timeText = new PaletteText(144, -17, 32, "00:00", 16);
     timeText.setFormat(Paths.font("BIOSSmall.ttf"), 16, 0xFFFFFFFF, 'center');
     timeText.antialiasing = false;
     timeText.cameras = [topScreen];

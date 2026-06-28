@@ -36,12 +36,15 @@ function getUser():String {
 }
 
 function updateText():Void {
-    devText.text = [
-        "JOAFN development build",
-        "build: " + hostname,
-        "user: " + Host.localhost() + '/' + getUser() + ' (' + Sys.systemName() + ')',
-        Date.now().toString()
-    ].join('\n');
+	if (Sys.getEnv('SPECIAL_REDACT_VAR') == null) // i don't want to leak my real name when im recording LOL
+	{
+		devText.text = [
+			"JOAFN development build",
+			"build: " + hostname,
+			"user: " + Host.localhost() + '/' + getUser() + ' (' + Sys.systemName() + ')',
+			Date.now().toString()
+		].join('\n');
+	}
 
     devText.x = FlxG.random.int(0, FlxG.scaleMode.gameSize.x - devText.width);
     devText.y = FlxG.random.int(0, FlxG.scaleMode.gameSize.y - devText.height);
