@@ -513,10 +513,21 @@ function update(dt) {
                 var batInfo = getBattery();
                 var percent = batInfo[1];
                 battery.visible = true;
-                if (percent >= 0 && percent <= 20)
+                if (percent >= 0 && percent <= 25)
+                {
                     battery.loadGraphic(Paths.image('menus/bios/batteryLow'), false, 0, 0);
-                else
+                    battery.color = 0xFF0000; // red
+                }
+                else if (percent <= 75)
+                {
                     battery.loadGraphic(Paths.image('menus/bios/battery'), false, 0, 0);
+                    battery.color = 0xFFFF00; // yellow
+                }
+                else
+                {
+                    battery.loadGraphic(Paths.image('menus/bios/battery'), false, 0, 0);
+                    battery.color = 0x00FF00; // green
+                }
             }
     }
 }
