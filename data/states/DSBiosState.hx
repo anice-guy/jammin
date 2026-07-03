@@ -512,22 +512,12 @@ function update(dt) {
                 lastBatteryCheck = FlxG.game.ticks;
                 var batInfo = getBattery();
                 var percent = batInfo[1];
+                var charging = batInfo[0] == 1;
                 battery.visible = true;
-                if (percent >= 0 && percent <= 25)
-                {
+                if (percent == null || (percent < 0 && !charging))
+                    battery.loadGraphic(Paths.image('menus/bios/battery'), false, 0, 0);
+                else if (percent <= 25 || percent <= 75)
                     battery.loadGraphic(Paths.image('menus/bios/batteryLow'), false, 0, 0);
-                    battery.color = 0xFF0000; // red
-                }
-                else if (percent <= 75)
-                {
-                    battery.loadGraphic(Paths.image('menus/bios/battery'), false, 0, 0);
-                    battery.color = 0xFFFF00; // yellow
-                }
-                else
-                {
-                    battery.loadGraphic(Paths.image('menus/bios/battery'), false, 0, 0);
-                    battery.color = 0x00FF00; // green
-                }
             }
     }
 }
