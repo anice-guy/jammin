@@ -8,6 +8,7 @@ import funkin.backend.system.framerate.Framerate;
 import openfl.system.Capabilities;
 import openfl.geom.Rectangle;
 import openfl.display.BitmapData;
+import sys.io.Process;
 
 import Date;
 import DateTools;
@@ -511,6 +512,7 @@ function update(dt) {
             {
                 lastBatteryCheck = FlxG.game.ticks;
                 var batInfo = getBattery();
+                trace('batInfo: ' + batInfo);
                 var percent = batInfo[1];
                 var charging = batInfo[0] == 1;
                 battery.visible = true;
@@ -593,19 +595,23 @@ function getBattery() {
     try
     {
         /*
-            quite awesome right?
-            https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-battery
+        quite awesome right?
+        https://learn.microsoft.com/en-us/windows/win32/cimwin32prov/win32-battery
         */
-        var charging = new sys.io.Process("wmic path Win32_Battery Get BatteryStatus", null);
-        if (charging.stderr.readAll().toString().split("\n")[0] != "")
-            return ret;
-        var val:Int = Std.parseInt(charging.stdout.readAll().toString().split("\n")[1]);
-        if (val == 1 || (val >= 3 && val <= 5) || val == 10)
-            ret[0] = 0;
-        else
-            ret[0] = 1;
-        var batteryPct = Std.parseInt(new sys.io.Process("WMIC PATH Win32_Battery Get EstimatedChargeRemaining", null).stdout.readAll().toString().split("\n")[1]);
-        ret[1] = batteryPct;
+
+        var wmicStatus = new Process("wmic path Win32_Battery Get BatteryStatus");
+        if (wmicStatus.exitCode() == 0) {
+            var val:Int = Std.parseInt(wmicStatus.stdout.readAll().toString().split("\n")[1]);
+
+            if (val == 1 || (val >= 3 && val <= 5) || val == 10)
+                ret[0] = 0;
+            else
+                ret[0] = 1;
+        }
+
+        var wmicPct = new Process("WMIC PATH Win32_Battery Get EstimatedChargeRemaining", null);
+        if (wmicPct.exitCode() == 0)
+            ret[1] = Std.parseInt(wmicPct.stdout.readAll().toString().split("\n")[1]);
     }
     catch (e:Dynamic) {}
     #elseif linux
@@ -642,7 +648,7 @@ function getBattery() {
             https://ss64.com/mac/pmset.html
             https://www.unix.com/man_page/osx/1/pmset/
         */
-        var pmset = new sys.io.Process("pmset", ["-g", "batt"]);
+        var pmset = new Process("pmset", ["-g", "batt"]);
         var output = pmset.stdout.readAll().toString();
         var percentMatch = ~/[0-9]+%/;
         if (percentMatch.match(output))
