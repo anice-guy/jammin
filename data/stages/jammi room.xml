@@ -7,4 +7,5 @@
 	<dad x="1400" y="900"/>
 	<boyfriend x="2060" y="930"/>
 	<sprite x="607" sprite="gnags" y="1063" type="beat" name="gnags"/>
+	<sprite x="2515.33200984637" scroll="0.9" sprite="boxes" y="1543.93499308539" type="none" scale="1.5" angle="1" name="boxes"/>
 </stage>

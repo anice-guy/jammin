@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character x="430" y="-380" sprite="goob" scale="0.85" camx="-200" icon="Goob">
+	<anim name="danceRight" anim="goob right"/>
+	<anim name="danceLeft" anim="goob left" x="-2" y="39"/>
+	<anim name="woa" anim="goob woa" x="46" y="300.25"/>
+</character>

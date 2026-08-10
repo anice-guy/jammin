@@ -2,7 +2,11 @@
 	"events": [
 		{
 			"params": [
-				0
+				0,
+				true,
+				4,
+				"CLASSIC",
+				"In"
 			],
 			"time": 0,
 			"name": "Camera Movement"
@@ -17,27 +21,24 @@
 		},
 		{
 			"params": [
-				0.02,
-				"camGame"
+				2700,
+				1100,
+				false,
+				4,
+				"CLASSIC",
+				"In",
+				false
 			],
 			"time": 1800,
-			"name": "Add Camera Zoom"
+			"name": "Camera Position"
 		},
 		{
 			"params": [
-				0.02,
-				"camGame"
+				1,
+				true
 			],
-			"name": "Add Camera Zoom",
-			"time": 2100
-		},
-		{
-			"params": [
-				0.2,
-				"camGame"
-			],
-			"name": "Add Camera Zoom",
-			"time": 2400
+			"time": 1800,
+			"name": "Set Camera Zoom"
 		},
 		{
 			"params": [
@@ -49,8 +50,46 @@
 				"In",
 				false
 			],
+			"time": 2100,
+			"name": "Camera Position"
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 2100,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				1900,
+				1100,
+				false,
+				4,
+				"CLASSIC",
+				"In",
+				false
+			],
 			"time": 2400,
 			"name": "Camera Position"
+		},
+		{
+			"params": [
+				0.6,
+				true
+			],
+			"time": 2400,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.55,
+				1.8,
+				"linear"
+			],
+			"time": 2400,
+			"name": "Tween Camera Zoom"
 		},
 		{
 			"params": [
@@ -62,18 +101,22 @@
 		},
 		{
 			"params": [
+				0,
+				true,
+				3,
+				"back",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 4350
+		},
+		{
+			"params": [
 				0.02,
 				"camGame"
 			],
 			"time": 4500,
 			"name": "Add Camera Zoom"
-		},
-		{
-			"params": [
-				0
-			],
-			"name": "Camera Movement",
-			"time": 4800
 		},
 		{
 			"params": [
@@ -148,7 +191,11 @@
 		},
 		{
 			"params": [
-				0
+				0,
+				true,
+				4,
+				"smootherStep",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 14400
@@ -156,7 +203,7 @@
 		{
 			"params": [
 				0.8,
-				0.5,
+				0.7,
 				"linear"
 			],
 			"name": "Tween Camera Zoom",
@@ -262,52 +309,64 @@
 		},
 		{
 			"params": [
-				1900,
-				1200,
+				3,
 				true,
+				7,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 24000
+		},
+		{
+			"params": [
+				1.3,
+				1.5,
+				"linear"
+			],
+			"time": 24000,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				3,
+				"woa",
+				true,
+				"NONE"
+			],
+			"time": 24600,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 25800
+		},
+		{
+			"params": [
+				2300,
+				1400,
+				false,
 				4,
 				"CLASSIC",
 				"In",
 				false
 			],
-			"time": 24000,
-			"name": "Camera Position"
+			"name": "Camera Position",
+			"time": 25800
 		},
 		{
 			"params": [
-				3,
-				true,
-				4,
-				"CLASSIC",
-				"In"
-			],
-			"name": "Camera Movement",
-			"time": 24600
-		},
-		{
-			"params": [
-				1.3,
-				false
-			],
-			"name": "Set Camera Zoom",
-			"time": 24600
-		},
-		{
-			"params": [
-				3,
-				"yippie",
+				1,
+				"yay",
 				true,
 				"NONE"
 			],
-			"time": 25200,
+			"time": 25800,
 			"name": "Play Animation"
-		},
-		{
-			"params": [
-				4
-			],
-			"time": 25200,
-			"name": "Camera Movement"
 		},
 		{
 			"params": [
@@ -315,7 +374,7 @@
 				false
 			],
 			"name": "Set Camera Zoom",
-			"time": 26100
+			"time": 26250
 		},
 		{
 			"params": [
@@ -460,10 +519,14 @@
 		},
 		{
 			"params": [
-				1
+				1,
+				true,
+				2,
+				"back",
+				"In"
 			],
 			"name": "Camera Movement",
-			"time": 36000
+			"time": 35700
 		},
 		{
 			"params": [
@@ -526,7 +589,11 @@
 		},
 		{
 			"params": [
-				0
+				0,
+				true,
+				2,
+				"back",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 40800
@@ -641,11 +708,11 @@
 			"params": [
 				0,
 				true,
-				4,
-				"CLASSIC",
+				2,
+				"back",
 				"In"
 			],
-			"time": 48000,
+			"time": 47850,
 			"name": "Camera Movement"
 		},
 		{
@@ -903,10 +970,14 @@
 		},
 		{
 			"params": [
-				1
+				1,
+				true,
+				2,
+				"back",
+				"In"
 			],
 			"name": "Camera Movement",
-			"time": 69600
+			"time": 69450
 		},
 		{
 			"params": [
@@ -947,7 +1018,7 @@
 		},
 		{
 			"params": [
-				0.55,
+				0.58,
 				4.6,
 				"linear"
 			],
@@ -956,9 +1027,13 @@
 		},
 		{
 			"params": [
-				0
+				0,
+				true,
+				3,
+				"back",
+				"In"
 			],
-			"time": 76800,
+			"time": 76500,
 			"name": "Camera Movement"
 		},
 		{
@@ -1043,7 +1118,11 @@
 		},
 		{
 			"params": [
-				0
+				0,
+				true,
+				4,
+				"smootherStep",
+				"In"
 			],
 			"time": 86400,
 			"name": "Camera Movement"
@@ -4322,14 +4401,15 @@
 		},
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "girlfriend",
 			"notes": [],
-			"characters": [
-				"candychill"
-			],
-			"type": 2,
+			"position": "girlfriend",
+			"strumScale": 1,
+			"strumSpacing": 1,
 			"visible": false,
+			"type": 2,
+			"characters": [
+				"goob"
+			],
 			"strumPos": [
 				0,
 				50

@@ -1,16 +1,17 @@
 <!DOCTYPE codename-engine-character>
-<character x="-260" y="-130" flipX="true" camx="-300" camy="-30" isPlayer="true" icon="bf" color="#30B0D1" gameOverChar="bf death" holdTime="6.1">
-	<anim name="idle" anim="bfur idle"/>
-	<anim name="singLEFT" anim="bfur left" x="49" y="63" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singDOWN" anim="bfur down" x="217" y="124" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singUP" anim="bfur up" x="152" y="94" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singRIGHT" anim="bfur right" x="25" y="86" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singLEFTmiss" anim="bfur missl" x="-110" y="-120"/>
-	<anim name="singDOWNmiss" anim="bfur miss" x="-115" y="-115" loop="true" indices="0"/>
-	<anim name="singUPmiss" anim="bfur missu" x="-95" y="-110"/>
-	<anim name="singRIGHTmiss" anim="bfur missr" x="-110" y="-130"/>
-	<anim name="singLEFT-alt" anim="bfur altr" x="142" y="65" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singDOWN-alt" anim="bfur altd" x="218" y="101" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singUP-alt" anim="bfur altu" x="153" y="81" indices="4,2..0,0,0,0,0,0,0,7..9"/>
-	<anim name="singRIGHT-alt" anim="bfur altl" y="104" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+<character x="-260" y="-130" flipX="true" camx="-300" camy="-30" isPlayer="true" icon="bf" color="#30B0D1" gameOverChar="sinner death" holdTime="6.1">
+	<anim name="idle" anim="bfur idle" x="-3"/>
+	<anim name="singLEFT" anim="bfur left" x="46" y="62" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singDOWN" anim="bfur down" x="214" y="125" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singUP" anim="bfur up" x="149" y="95" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT" anim="bfur right" x="22" y="86" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singLEFTmiss" anim="bfur missl" x="-122" y="-120"/>
+	<anim name="singDOWNmiss" anim="bfur miss" x="-109" y="-114" loop="true" indices="0"/>
+	<anim name="singUPmiss" anim="bfur missu" x="-111" y="-114"/>
+	<anim name="singRIGHTmiss" anim="bfur missr" x="-112" y="-132"/>
+	<anim name="singLEFT-alt" anim="bfur altl" x="137" y="65" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singDOWN-alt" anim="bfur altd" x="214" y="101" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singUP-alt" anim="bfur altu" x="149" y="79" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="singRIGHT-alt" anim="bfur altr" x="-1" y="105" indices="4,2..0,0,0,0,0,0,0,7..9"/>
+	<anim name="yay" anim="bfur yay" x="-27" y="38" fps="36" indices="0..3,3,3,3,3,3,3,3,3,3,3,3,3,3,3"/>
 </character>
