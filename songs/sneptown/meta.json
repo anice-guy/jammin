@@ -4,9 +4,7 @@
 	"difficulties": [
 		"silly"
 	],
-	"parsedColor": -1,
 	"color": "#FFFFFF",
-	"name": "sneptown",
 	"coopAllowed": false,
 	"stepsPerBeat": 4,
 	"displayName": "sneptown",

@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="vendblox.png">
+<SubTexture name="vendblox left0000" x="0" y="600" width="356" height="326" frameX="-217" frameY="-461" frameWidth="800" frameHeight="800" />
+<SubTexture name="vendblox down0000" x="356" y="600" width="269" height="303" frameX="-285" frameY="-479" frameWidth="800" frameHeight="800" />
+<SubTexture name="vendblox up0000" x="521" y="0" width="254" height="564" frameX="-289" frameY="-225" frameWidth="800" frameHeight="800" />
+<SubTexture name="vendblox right0000" x="775" y="0" width="291" height="369" frameX="-339" frameY="-422" frameWidth="800" frameHeight="800" />
+<SubTexture name="vendblox idle0000" x="0" y="0" width="521" height="600" frameX="-97" frameY="-185" frameWidth="800" frameHeight="800" />
+</TextureAtlas>

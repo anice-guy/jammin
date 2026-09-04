@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?><TextureAtlas imagePath="jamblox.png">
+<SubTexture name="jamblox down0000" x="2285" y="1881" width="618" height="466" frameX="-51" frameY="-143" frameWidth="732" frameHeight="651"/>
+<SubTexture name="jamblox down0001" x="2903" y="1881" width="639" height="441" frameX="-38" frameY="-168" frameWidth="732" frameHeight="651"/>
+<SubTexture name="jamblox down0002" x="3542" y="1881" width="663" height="415" frameX="-23" frameY="-194" frameWidth="732" frameHeight="651"/>
+<SubTexture name="jamblox down0003" x="1666" y="1881" width="619" height="481" frameX="-41" frameY="-129" frameWidth="732" frameHeight="651"/>
+<SubTexture name="jamblox down0004" x="0" y="1881" width="575" height="568" frameX="-56" frameY="-42" frameWidth="732" frameHeight="651"/>
+<SubTexture name="jamblox idle0000" x="3442" y="657" width="565" height="611" frameX="-37" frameY="-3" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0001" x="590" y="657" width="575" height="612" frameX="-37" frameY="-2" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0002" x="3818" y="0" width="584" height="613" frameX="-39" frameY="-2" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0003" x="2030" y="0" width="593" height="614" frameX="-41" frameY="-1" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0004" x="2623" y="0" width="600" height="614" frameX="-44" frameY="-1" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0005" x="3223" y="0" width="595" height="614" frameX="-42" frameY="-1" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0006" x="0" y="657" width="590" height="613" frameX="-40" frameY="-1" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0007" x="1165" y="657" width="585" height="612" frameX="-38" frameY="-2" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0008" x="1750" y="657" width="578" height="612" frameX="-37" frameY="-2" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0009" x="2328" y="657" width="571" height="612" frameX="-37" frameY="-2" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0010" x="3442" y="657" width="565" height="611" frameX="-37" frameY="-3" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0011" x="3442" y="657" width="565" height="611" frameX="-37" frameY="-3" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox idle0012" x="3442" y="657" width="565" height="611" frameX="-37" frameY="-3" frameWidth="676" frameHeight="616"/>
+<SubTexture name="jamblox left0000" x="3870" y="1270" width="541" height="570" frameX="-69" frameY="-40" frameWidth="757" frameHeight="610"/>
+<SubTexture name="jamblox left0001" x="575" y="1881" width="543" height="563" frameX="-49" frameY="-47" frameWidth="757" frameHeight="610"/>
+<SubTexture name="jamblox left0002" x="1118" y="1881" width="548" height="555" frameX="-29" frameY="-55" frameWidth="757" frameHeight="610"/>
+<SubTexture name="jamblox left0003" x="3311" y="1270" width="559" height="575" frameX="-78" frameY="-35" frameWidth="757" frameHeight="610"/>
+<SubTexture name="jamblox left0004" x="1656" y="1270" width="569" height="593" frameX="-132" frameY="-17" frameWidth="757" frameHeight="610"/>
+<SubTexture name="jamblox right0000" x="2899" y="657" width="543" height="612" frameX="-96" frameY="-2" frameWidth="714" frameHeight="666"/>
+<SubTexture name="jamblox right0001" x="0" y="1270" width="556" height="611" frameX="-97" frameY="-3" frameWidth="714" frameHeight="666"/>
+<SubTexture name="jamblox right0002" x="556" y="1270" width="570" height="609" frameX="-97" frameY="-5" frameWidth="714" frameHeight="666"/>
+<SubTexture name="jamblox right0003" x="2225" y="1270" width="542" height="587" frameX="-95" frameY="-27" frameWidth="714" frameHeight="666"/>
+<SubTexture name="jamblox right0004" x="2767" y="1270" width="544" height="587" frameX="-59" frameY="-26" frameWidth="714" frameHeight="666"/>
+<SubTexture name="jamblox up0000" x="1013" y="0" width="499" height="651" frameX="-33" frameY="-13" frameWidth="590" frameHeight="686"/>
+<SubTexture name="jamblox up0001" x="509" y="0" width="504" height="654" frameX="-18" frameY="-9" frameWidth="590" frameHeight="686"/>
+<SubTexture name="jamblox up0002" x="0" y="0" width="509" height="657" frameX="-3" frameY="-5" frameWidth="590" frameHeight="686"/>
+<SubTexture name="jamblox up0003" x="1512" y="0" width="518" height="633" frameX="-23" frameY="-31" frameWidth="590" frameHeight="686"/>
+<SubTexture name="jamblox up0004" x="1126" y="1270" width="530" height="607" frameX="-37" frameY="-58" frameWidth="590" frameHeight="686"/>
+</TextureAtlas>

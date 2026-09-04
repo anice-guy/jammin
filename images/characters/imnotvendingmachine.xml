@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="imnotvendingmachine.png">
+<SubTexture name="imnotvendingmachine ugh0000" x="0" y="0" width="4086" height="1187" frameX="-2242" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0001" x="0" y="1187" width="3492" height="1187" frameX="-2242" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0002" x="0" y="2374" width="2898" height="1187" frameX="-2242" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0003" x="4086" y="0" width="2295" height="1187" frameX="-2251" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0004" x="4086" y="1187" width="1701" height="1187" frameX="-2251" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0005" x="4086" y="2374" width="1553" height="1187" frameX="-1805" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0006" x="0" y="3561" width="1553" height="1187" frameX="-1211" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0007" x="1553" y="3561" width="1553" height="1187" frameX="-617" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0008" x="3106" y="3561" width="1553" height="1187" frameX="-23" frameY="-294" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0009" x="2140" y="4748" width="743" height="794" frameX="-431" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0010" x="2883" y="4748" width="742" height="794" frameX="-645" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0011" x="2883" y="4748" width="742" height="794" frameX="-858" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0012" x="3625" y="4748" width="743" height="794" frameX="-1071" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0013" x="3625" y="4748" width="743" height="794" frameX="-1284" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0014" x="4368" y="4748" width="743" height="794" frameX="-1497" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0015" x="4368" y="4748" width="743" height="794" frameX="-1710" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0016" x="2140" y="4748" width="743" height="794" frameX="-1923" frameY="-509" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0017" x="708" y="4748" width="746" height="796" frameX="-1926" frameY="-530" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine ugh0018" x="4659" y="3561" width="709" height="799" frameX="-1935" frameY="-554" frameWidth="6352" frameHeight="1600" />
+<SubTexture name="imnotvendingmachine idle0000" x="0" y="4748" width="708" height="798" frameX="-47" frameY="-167" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine idle0001" x="5111" y="4748" width="711" height="793" frameX="-40" frameY="-171" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine up0000" x="5368" y="3561" width="706" height="799" frameX="-178" frameY="-135" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine up0001" x="1454" y="4748" width="686" height="796" frameX="-186" frameY="-136" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine down0000" x="1388" y="5546" width="665" height="577" frameX="-51" frameY="-388" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine down0001" x="2053" y="5546" width="664" height="574" frameX="-52" frameY="-392" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine right0000" x="715" y="5546" width="673" height="766" frameX="-218" frameY="-195" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine right0001" x="0" y="5546" width="715" height="767" frameX="-217" frameY="-195" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine left0000" x="2898" y="2374" width="686" height="817" frameX="-185" frameY="-153" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine left0001" x="5639" y="2374" width="683" height="819" frameX="-189" frameY="-150" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine alti0000" x="5787" y="1187" width="366" height="671" frameX="-363" frameY="-300" frameWidth="1000" frameHeight="1000" />
+<SubTexture name="imnotvendingmachine alti0001" x="3492" y="1187" width="385" height="669" frameX="-354" frameY="-298" frameWidth="1000" frameHeight="1000" />
+</TextureAtlas>

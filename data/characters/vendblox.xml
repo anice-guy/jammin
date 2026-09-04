@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character y="15" scale="0.8" camx="180" camy="90" icon="vendienormal" color="#0000B0">
+	<anim name="idle" anim="vendblox idle"/>
+	<anim name="singDOWN" anim="vendblox down" x="15"/>
+	<anim name="singRIGHT" anim="vendblox right" x="10"/>
+	<anim name="singLEFT" anim="vendblox left"/>
+	<anim name="singUP" anim="vendblox up"/>
+</character>

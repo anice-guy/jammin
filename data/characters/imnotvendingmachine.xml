@@ -1,0 +1,10 @@
+<!DOCTYPE codename-engine-character>
+<character x="-1230" y="-160" scale="0.55" camx="-1330" camy="-100" icon="vendienormal" color="#0000B0">
+	<anim name="idle" anim="imnotvendingmachine alti" fps="6" loop="true"/>
+	<anim name="singDOWN" anim="imnotvendingmachine down" y="-7"/>
+	<anim name="singRIGHT" anim="imnotvendingmachine right" x="20" y="-5"/>
+	<anim name="singLEFT" anim="imnotvendingmachine left" x="75" y="-5"/>
+	<anim name="singUP" anim="imnotvendingmachine up" y="-5"/>
+	<anim name="ugh" anim="imnotvendingmachine ugh" x="1887.5" y="385"/>
+	<anim name="idle-alt" anim="imnotvendingmachine idle" fps="6" loop="true"/>
+</character>

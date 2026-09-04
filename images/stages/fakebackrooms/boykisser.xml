@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="boykisser.png">
+<SubTexture name="boykisser dance0000" x="0" y="0" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0001" x="320" y="0" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0002" x="640" y="0" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0003" x="960" y="0" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0004" x="0" y="569" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0005" x="320" y="569" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0006" x="640" y="569" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0007" x="960" y="569" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0008" x="1280" y="0" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0009" x="1280" y="569" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0010" x="1600" y="0" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+<SubTexture name="boykisser dance0011" x="640" y="569" width="320" height="569" frameX="0" frameY="0" frameWidth="320" frameHeight="569" />
+</TextureAtlas>

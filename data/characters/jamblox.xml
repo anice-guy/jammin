@@ -1,0 +1,8 @@
+<!DOCTYPE codename-engine-character>
+<character x="180" y="200" scale="0.8" flipX="true" camx="-100" isPlayer="true" icon="jammi" color="#A6A8B2">
+	<anim name="idle" anim="jamblox idle"/>
+	<anim name="singDOWN" anim="jamblox down" x="-2.25" y="-3.25"/>
+	<anim name="singRIGHT" anim="jamblox right" x="-34.75"/>
+	<anim name="singLEFT" anim="jamblox left" x="152.25" y="-2.75"/>
+	<anim name="singUP" anim="jamblox up" x="-11" y="73"/>
+</character>
