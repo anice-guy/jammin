@@ -1,0 +1,19 @@
+<!DOCTYPE codename-engine-stage>
+<stage folder="stages/backrooms/" name="backrooms" zoom="0.7">
+	<sprite x="-1200" sprite="floor" type="none" name="floor" scaley="0.99"/>
+	<sprite x="-1200" sprite="ceiling" y="-587" type="none" name="ceiling"/>
+	<sprite x="-116" sprite="wall1" y="-173" type="none" scrollx="1.05" name="wall1"/>
+	<sprite x="-75.2802505084285" sprite="light1" y="-178.590381525307" type="none" name="light1"/>
+	<sprite x="10" sprite="wall2" y="-179" type="none" scrollx="1.03" name="wall2"/>
+	<sprite x="-501" sprite="wall3" y="-272" type="none" scrollx="1.02" name="wall3"/>
+	<girlfriend x="-314.36152610125" y="-135.883437965936"/>
+	<sprite x="-960" sprite="light2" y="-586" type="none" name="light2"/>
+	<sprite x="-1200" sprite="wall4" y="-545" type="none" name="wall4"/>
+	<dad x="-850" y="-310"/>
+	<boyfriend x="-50" y="-340"/>
+	<sprite x="-950" sprite="light3" y="-614" type="none" skewx="-2.41" scrollx="0.9" scaley="0.95" name="light3"/>
+	<sprite x="-1200" sprite="shadows" y="-589" type="none" name="shadows"/>
+	<sprite x="-260" scroll="0" sprite="blox" y="-140" type="none" scale="1.2" name="blox"/>
+	<sprite x="-190" scroll="0" sprite="chat" y="-140" type="none" scale="1.2" name="chat"/>
+	<sprite x="1490" scroll="0" sprite="idontrememberwhatisthis" y="-140" type="none" scale="1.2" name="idontremeberwhatisthis"/>
+</stage>
