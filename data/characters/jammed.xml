@@ -1,0 +1,9 @@
+<!DOCTYPE codename-engine-character>
+<character x="200" y="360" scale="0.8" flipX="true" camx="50" camy="60" isPlayer="true">
+	<anim name="idle" anim="jammed jammed" loop="true" indices="6"/>
+	<anim name="singDOWN" anim="jammed down" x="-165" y="-190"/>
+	<anim name="singRIGHT" anim="jammed right" x="-200" y="-90"/>
+	<anim name="singLEFT" anim="jammed left" x="-28" y="-132"/>
+	<anim name="singUP" anim="jammed up" x="-158" y="11"/>
+	<anim name="jammed" anim="jammed jammed" indices="0..2,2,2,2,2..6"/>
+</character>

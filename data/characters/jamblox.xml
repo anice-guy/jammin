@@ -5,4 +5,11 @@
 	<anim name="singRIGHT" anim="jamblox right" x="-34.75"/>
 	<anim name="singLEFT" anim="jamblox left" x="152.25" y="-2.75"/>
 	<anim name="singUP" anim="jamblox up" x="-11" y="73"/>
+	<anim name="dance" anim="jamblox dance" x="-6" y="-19" fps="21" loop="true" indices="0..17,0..35,18..35"/>
+	<anim name="error" anim="jamblox error" x="176" y="78" fps="18" indices="0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"/>
+	<anim name="huh" anim="jamblox huh" x="18" y="-1" fps="16" indices="0..2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2..6,6,6,6,6,6,6,6,6,6,6,6,6..8"/>
+	<anim name="singLEFTmiss" anim="jamblox miss" x="-25"/>
+	<anim name="singRIGHTmiss" anim="jamblox miss" x="-25"/>
+	<anim name="singUPmiss" anim="jamblox miss" x="-25"/>
+	<anim name="singDOWNmiss" anim="jamblox miss" x="-25"/>
 </character>

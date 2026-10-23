@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="-700" y="-200">
+	<anim name="idle" anim="doot doot" x="-5" indices="0"/>
+	<anim name="doot" anim="doot doot"/>
+</character>

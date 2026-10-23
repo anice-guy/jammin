@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character x="-2800" y="-100" scale="1.7" icon="nerdin">
+	<anim name="idle" anim="nerdin whatever" x="-10" y="-2" indices="5,5,5,5,5,5,5"/>
+	<anim name="whatever" anim="nerdin whatever" x="-5.29" y="1.18" fps="18" indices="0..5"/>
+</character>

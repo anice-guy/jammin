@@ -1,0 +1,6 @@
+<!DOCTYPE codename-engine-character>
+<character y="30" scale="0.65">
+	<anim name="idle" anim="anggblox idle" loop="true"/>
+	<anim name="im there" anim="anggblox im there" x="412"/>
+	<anim name="ouuu shi" anim="anggblox ouuu shi" x="793" y="92" indices="0..2,2,2,2,2,2..5,5,5,5,5,5,5,5,5,5,5,5,5..22"/>
+</character>

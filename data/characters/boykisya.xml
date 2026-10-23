@@ -1,0 +1,5 @@
+<!DOCTYPE codename-engine-character>
+<character scale="0.65" icon="boykisya">
+	<anim name="idle" anim="boykisya idle" x="-47" y="153" loop="true"/>
+	<anim name="ohh" anim="boykisya ohh" x="1342.66" y="472.58" indices="0,0,0,0,0,0,0,0,0..9,9,9"/>
+</character>

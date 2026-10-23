@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><TextureAtlas imagePath="jammed.png">
+<SubTexture name="jammed down0000" x="1922" y="979" width="380" height="221" frameX="0" frameY="0" frameWidth="380" frameHeight="221"/>
+<SubTexture name="jammed down0001" x="2302" y="979" width="380" height="172" frameX="0" frameY="-47" frameWidth="380" frameHeight="221"/>
+<SubTexture name="jammed jammed0000" x="0" y="557" width="645" height="422" frameX="-50" frameY="-151" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed jammed0001" x="1234" y="0" width="746" height="526" frameX="0" frameY="-77" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed jammed0002" x="0" y="0" width="617" height="557" frameX="-64" frameY="0" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed jammed0003" x="617" y="0" width="617" height="557" frameX="-64" frameY="0" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed jammed0004" x="1980" y="0" width="617" height="480" frameX="-64" frameY="-77" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed jammed0005" x="1035" y="557" width="617" height="406" frameX="-64" frameY="-151" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed jammed0006" x="465" y="979" width="617" height="321" frameX="-64" frameY="-236" frameWidth="746" frameHeight="603"/>
+<SubTexture name="jammed left0000" x="1082" y="979" width="404" height="278" frameX="-32" frameY="0" frameWidth="436" frameHeight="278"/>
+<SubTexture name="jammed left0001" x="1486" y="979" width="436" height="278" frameX="0" frameY="0" frameWidth="436" frameHeight="278"/>
+<SubTexture name="jammed right0000" x="2042" y="557" width="425" height="322" frameX="0" frameY="0" frameWidth="465" frameHeight="322"/>
+<SubTexture name="jammed right0001" x="0" y="979" width="465" height="322" frameX="0" frameY="0" frameWidth="465" frameHeight="322"/>
+<SubTexture name="jammed up0000" x="1652" y="557" width="390" height="391" frameX="0" frameY="-26" frameWidth="390" frameHeight="418"/>
+<SubTexture name="jammed up0001" x="645" y="557" width="390" height="418" frameX="0" frameY="0" frameWidth="390" frameHeight="418"/>
+</TextureAtlas>

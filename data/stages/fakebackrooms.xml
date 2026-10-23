@@ -2,9 +2,9 @@
 <stage folder="stages/fakebackrooms/" name="fakebackrooms">
 	<sprite x="-750" sprite="back (idk what this thing forgor there)" y="-428" type="none" scale="0.9" name="back (idk what this thing forgor there)"/>
 	<sprite x="-157" sprite="boykisser" y="-235" scale="0.7" name="boykisser"/>
-	<girlfriend x="262.025498955629" y="-141.874008646732"/>
 	<boyfriend x="-224" y="-420"/>
 	<dad x="-800" y="-410"/>
+	<girlfriend x="262.025498955629" y="-141.874008646732"/>
 	<sprite x="30" scroll="0" sprite="blox" y="15" type="none" scale="0.8" name="blox"/>
 	<sprite x="75" scroll="0" sprite="chat" y="15" type="none" scale="0.8" name="chat"/>
 	<sprite x="1200" scroll="0" sprite="idontrememberwhatisthis" y="15" type="none" scale="0.8" name="idontrememberwhatisthis"/>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><TextureAtlas imagePath="doot.png">
+<SubTexture name="doot doot0000" x="0" y="0" width="506" height="551" frameX="-1492" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0001" x="506" y="0" width="506" height="551" frameX="-1332" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0002" x="1012" y="0" width="505" height="551" frameX="-1172" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0003" x="1517" y="0" width="505" height="551" frameX="-1012" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0004" x="2022" y="0" width="506" height="551" frameX="-851" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0005" x="0" y="551" width="506" height="551" frameX="-691" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0006" x="506" y="551" width="506" height="551" frameX="-531" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0007" x="1012" y="551" width="505" height="551" frameX="-371" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0008" x="1517" y="551" width="505" height="551" frameX="-211" frameY="-28" frameWidth="2042" frameHeight="600"/>
+<SubTexture name="doot doot0009" x="2022" y="551" width="506" height="551" frameX="-50" frameY="-28" frameWidth="2042" frameHeight="600"/>
+</TextureAtlas>

@@ -1,5 +1,5 @@
 <!DOCTYPE codename-engine-character>
-<character scale="0.5" flipX="true" camx="-220" camy="25" isPlayer="true" icon="jammi" gameOverChar="kisya" holdTime="6.1">
+<character x="300" y="250" flipX="true" camx="-220" camy="25" isPlayer="true" icon="jammi" gameOverChar="kisya" holdTime="6.1">
 	<anim name="idle" anim="ugonnagetheadshotbyher idle" x="8" y="2" fps="6" loop="true"/>
 	<anim name="singUP" anim="ugonnagetheadshotbyher up" x="99" y="-12"/>
 	<anim name="singLEFT" anim="ugonnagetheadshotbyher left" x="20" y="-23"/>
@@ -9,5 +9,5 @@
 	<anim name="singUpmiss" anim="ugonnagetheadshotbyher miss" indices="0,0,0,0,0,0,0,0,0,0,0,0"/>
 	<anim name="singDOWNmiss" anim="ugonnagetheadshotbyher miss" indices="0,0,0,0,0,0,0,0,0,0,0"/>
 	<anim name="singLEFTmiss" anim="ugonnagetheadshotbyher miss" indices="0,0,0,0,0,0,0,0,0,0,0"/>
-	<anim name="What was that" anim="ugonnagetheadshotbyher huh" x="170" y="22" fps="6" indices="0,1,1,0,1,0,1,0,1..4,3..6,5,6"/>
+	<anim name="What was that" anim="ugonnagetheadshotbyher huh" x="90" y="13" fps="6" indices="0,1,1,0,1,0,1,0,1..4,3..6,5,6"/>
 </character>

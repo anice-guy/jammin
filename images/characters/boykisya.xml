@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><TextureAtlas imagePath="boykisya.png">
+<SubTexture name="boykisya idle0000" x="435" y="1992" width="423" height="643" frameX="-56" frameY="0" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0001" x="2141" y="1992" width="438" height="638" frameX="-51" frameY="-7" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0002" x="4345" y="996" width="451" height="649" frameX="-47" frameY="-16" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0003" x="3456" y="1992" width="463" height="633" frameX="-45" frameY="-24" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0004" x="5309" y="1992" width="475" height="615" frameX="-42" frameY="-33" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0005" x="3919" y="1992" width="463" height="633" frameX="-45" frameY="-24" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0006" x="4796" y="996" width="451" height="649" frameX="-47" frameY="-16" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0007" x="2579" y="1992" width="438" height="637" frameX="-51" frameY="-8" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0008" x="858" y="1992" width="423" height="643" frameX="-56" frameY="0" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0009" x="1281" y="1992" width="430" height="640" frameX="-46" frameY="-4" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0010" x="5247" y="996" width="435" height="647" frameX="-38" frameY="-9" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0011" x="4382" y="1992" width="441" height="633" frameX="-29" frameY="-15" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0012" x="4823" y="1992" width="486" height="618" frameX="-22" frameY="-22" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0013" x="3017" y="1992" width="439" height="634" frameX="-30" frameY="-15" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0014" x="0" y="1992" width="435" height="646" frameX="-38" frameY="-10" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya idle0015" x="1711" y="1992" width="430" height="640" frameX="-46" frameY="-4" frameWidth="546" frameHeight="670"/>
+<SubTexture name="boykisya ohh0000" x="0" y="0" width="1811" height="996" frameX="-61" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0001" x="1811" y="0" width="1533" height="996" frameX="-339" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0002" x="3344" y="0" width="1254" height="996" frameX="-618" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0003" x="4598" y="0" width="976" height="996" frameX="-896" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0004" x="0" y="996" width="869" height="996" frameX="-1174" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0005" x="869" y="996" width="869" height="996" frameX="-1452" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0006" x="1738" y="996" width="869" height="996" frameX="-1730" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0007" x="2607" y="996" width="869" height="996" frameX="-2009" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+<SubTexture name="boykisya ohh0008" x="3476" y="996" width="869" height="996" frameX="-2287" frameY="-2" frameWidth="3226" frameHeight="1000"/>
+</TextureAtlas>

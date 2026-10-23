@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="noob.png">
+<SubTexture name="noob idle0000" x="0" y="0" width="184" height="336" frameX="-181" frameY="-150" frameWidth="500" frameHeight="500" />
+<SubTexture name="noob idle0001" x="368" y="0" width="193" height="335" frameX="-177" frameY="-149" frameWidth="500" frameHeight="500" />
+<SubTexture name="noob nu0000" x="184" y="0" width="184" height="336" frameX="-181" frameY="-150" frameWidth="500" frameHeight="500" />
+</TextureAtlas>

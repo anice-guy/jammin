@@ -61,16 +61,6 @@
 		{
 			"params": [
 				1,
-				"What was that",
-				true,
-				"NONE"
-			],
-			"time": 8250,
-			"name": "Play Animation"
-		},
-		{
-			"params": [
-				1,
 				true,
 				4,
 				"CLASSIC",
@@ -78,6 +68,16 @@
 			],
 			"name": "Camera Movement",
 			"time": 8400
+		},
+		{
+			"params": [
+				1,
+				"What was that",
+				true,
+				"NONE"
+			],
+			"time": 8400,
+			"name": "Play Animation"
 		},
 		{
 			"params": [
@@ -93,7 +93,7 @@
 		{
 			"params": [
 				0,
-				"ugh",
+				"nu",
 				true,
 				"NONE"
 			],
@@ -102,12 +102,31 @@
 		},
 		{
 			"params": [
-				false,
+				2,
+				"whatever",
 				true,
-				0
+				"NONE"
 			],
-			"time": 10500,
-			"name": "Alt Animation Toggle"
+			"time": 10050,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0,
+				"imnotvendingmachine"
+			],
+			"time": 10275,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				0,
+				"imflying",
+				true,
+				"NONE"
+			],
+			"time": 10281.25,
+			"name": "Play Animation"
 		},
 		{
 			"params": [
@@ -119,9 +138,22 @@
 		{
 			"params": [
 				0,
+				0,
+				true,
+				15,
+				"CLASSIC",
+				"In",
+				false
+			],
+			"time": 28800,
+			"name": "Camera Position"
+		},
+		{
+			"params": [
+				0,
 				true,
 				4,
-				"CLASSIC",
+				"cube",
 				"In"
 			],
 			"name": "Camera Movement",
@@ -145,6 +177,24 @@
 		},
 		{
 			"params": [
+				2,
+				"boykisya"
+			],
+			"time": 30000,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				false,
+				-1,
+				4,
+				"camHUD"
+			],
+			"time": 30000,
+			"name": "Camera Flash"
+		},
+		{
+			"params": [
 				true,
 				3.6,
 				0.25,
@@ -157,18 +207,272 @@
 		},
 		{
 			"params": [
-				1
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 30300
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"time": 30300,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 30900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				0,
+				"linear"
+			],
+			"time": 30900,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 31200,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 31500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"time": 31500,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 32100
+		},
+		{
+			"params": [
+				1,
+				0,
+				"linear"
+			],
+			"time": 32100,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 32700
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"time": 32700,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 33300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 33900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 33900,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 34500
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 35100
+		},
+		{
+			"params": [
+				0.9,
+				2,
+				"linear"
+			],
+			"time": 35100,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 35700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 36300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 36900
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 37500
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 37500,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 38100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.8,
+				true
+			],
+			"time": 38400,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 38700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 38850,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 39300
+		},
+		{
+			"params": [
+				1,
+				true
+			],
+			"time": 39300,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true,
+				4,
+				"back",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 39600
 		},
 		{
 			"params": [
+				0.7,
+				0.5,
+				"linear"
+			],
+			"time": 39600,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
 				1,
-				"ugonnagetheadshotbyher"
+				"jammed"
 			],
 			"name": "Change Character",
 			"time": 39900
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 39900,
+			"name": "Set Camera Zoom"
 		},
 		{
 			"params": [
@@ -180,15 +484,238 @@
 		},
 		{
 			"params": [
+				0.7,
+				false
+			],
+			"time": 40800,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 41100
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 41700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				0,
+				"linear"
+			],
+			"time": 41700,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 42300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"time": 42300,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 42900
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 43500
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 43500,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 44100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
 				1,
-				"ugonnagetheadshotbyher"
+				0,
+				"linear"
+			],
+			"time": 44400,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 44700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 45300
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 45300,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"time": 45750,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 45900
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 46500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 46800,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 47100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 47700
+		},
+		{
+			"params": [
+				0.75,
+				0,
+				"linear"
+			],
+			"time": 48000,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 48300
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"time": 48450,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				"jammed"
 			],
 			"time": 48900,
 			"name": "Change Character"
 		},
 		{
 			"params": [
-				0
+				0.07,
+				"camHUD"
+			],
+			"time": 48900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true
+			],
+			"time": 48900,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				"huh",
+				true,
+				"NONE"
+			],
+			"time": 49125,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0,
+				true,
+				8,
+				"CLASSIC",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 49200
@@ -196,10 +723,21 @@
 		{
 			"params": [
 				1,
-				"jamblox"
+				"jammed",
+				true,
+				"NONE"
 			],
-			"name": "Change Character",
-			"time": 49350
+			"time": 49200,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.7,
+				0.5,
+				"linear"
+			],
+			"time": 49350,
+			"name": "Tween Camera Zoom"
 		},
 		{
 			"params": [
@@ -215,14 +753,364 @@
 		},
 		{
 			"params": [
-				1
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 49500
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 50100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 50700
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 51300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 51900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 52500
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 53100
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 53700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 54000,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 54300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 54900
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 55500
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 56100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"time": 56400,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 56700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 56850
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 57300
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 57900
+		},
+		{
+			"params": [
+				0.9,
+				0.8,
+				"linear"
+			],
+			"time": 58200,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 58500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true,
+				8,
+				"CLASSIC",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 58800
 		},
 		{
 			"params": [
-				0
+				1,
+				"jamblox"
+			],
+			"time": 59025,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 59100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				true
+			],
+			"time": 59100,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 59700
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 60300
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 60900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 61500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 62100
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 62700
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 63300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 63600
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 63900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 64500
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 65100
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 65700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 66000
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 66300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 66450,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 66900
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 67500
+		},
+		{
+			"params": [
+				0.9,
+				0.9,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 67800
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 68100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				true,
+				4,
+				"cube",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 68400
@@ -241,31 +1129,296 @@
 		},
 		{
 			"params": [
-				1
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 68700,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.75,
+				true
+			],
+			"time": 69300,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.8,
+				true
+			],
+			"time": 69450,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 69750,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.75,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 71550
+		},
+		{
+			"params": [
+				0.8,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 71850
+		},
+		{
+			"params": [
+				0,
+				0,
+				true,
+				8,
+				"linear",
+				"In",
+				false
+			],
+			"time": 72000,
+			"name": "Camera Position"
+		},
+		{
+			"params": [
+				2,
+				"ohh",
+				true,
+				"NONE"
+			],
+			"time": 72150,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0,
+				"whatwasthat",
+				true,
+				"NONE"
+			],
+			"time": 72225,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 72300
+		},
+		{
+			"params": [
+				0.01,
+				"camGame"
+			],
+			"name": "Add Camera Zoom",
+			"time": 72300
+		},
+		{
+			"params": [
+				1,
+				"huh",
+				true,
+				"NONE"
+			],
+			"time": 72375,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				2,
+				"nerdin"
+			],
+			"time": 72750,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 72900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.01,
+				"camGame"
+			],
+			"time": 72900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"time": 73200,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.7,
+				true
+			],
+			"time": 73200,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.75,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 74100
+		},
+		{
+			"params": [
+				0.8,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 74250
+		},
+		{
+			"params": [
+				1,
+				0,
+				"linear"
+			],
+			"time": 77400,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true,
+				4,
+				"cube",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 78000
 		},
 		{
 			"params": [
-				0
+				0.7,
+				0,
+				"linear"
 			],
-			"name": "Camera Movement",
-			"time": 81600
+			"time": 78000,
+			"name": "Tween Camera Zoom"
 		},
 		{
 			"params": [
-				1
+				0.75,
+				true
 			],
-			"name": "Camera Movement",
-			"time": 82800
+			"time": 78900,
+			"name": "Set Camera Zoom"
 		},
 		{
 			"params": [
-				0
+				0.8,
+				true
+			],
+			"time": 79050,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.75,
+				0,
+				"linear"
+			],
+			"time": 81150,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 81450,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
 			],
 			"name": "Camera Movement",
-			"time": 86400
+			"time": 81900
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 81900,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 83100
+		},
+		{
+			"params": [
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In"
+			],
+			"name": "Camera Movement",
+			"time": 86700
+		},
+		{
+			"params": [
+				0,
+				0,
+				false,
+				0.25,
+				"CLASSIC",
+				"In",
+				false
+			],
+			"time": 87000,
+			"name": "Camera Position"
+		},
+		{
+			"params": [
+				0.7,
+				true
+			],
+			"time": 87000,
+			"name": "Set Camera Zoom"
 		},
 		{
 			"params": [
@@ -276,14 +1429,168 @@
 		},
 		{
 			"params": [
-				1
+				true,
+				3.2,
+				4,
+				"linear",
+				"In",
+				false
+			],
+			"time": 87900,
+			"name": "Scroll Speed Change"
+		},
+		{
+			"params": [
+				2,
+				"anggblox"
+			],
+			"time": 88050,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				2,
+				"im there",
+				true,
+				"NONE"
+			],
+			"time": 88062.5,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"time": 92400,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				0,
+				"linear"
+			],
+			"time": 93000,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 94800,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				1.4,
+				"linear"
+			],
+			"time": 95700,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true,
+				4,
+				"cube",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 97200
 		},
 		{
 			"params": [
-				0
+				0.7,
+				true
+			],
+			"time": 97200,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 102000
+		},
+		{
+			"params": [
+				0.9,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 102600
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 104400
+		},
+		{
+			"params": [
+				2,
+				"ouuu shi",
+				true,
+				"LOCK"
+			],
+			"time": 105000,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				1,
+				1.4,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 105300
+		},
+		{
+			"params": [
+				2,
+				"doot"
+			],
+			"time": 106425,
+			"name": "Change Character"
+		},
+		{
+			"params": [
+				2,
+				"doot",
+				true,
+				"NONE"
+			],
+			"time": 106500,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.7,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 106800
+		},
+		{
+			"params": [
+				0,
+				true,
+				3,
+				"cube",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 106800
@@ -300,81 +1607,1168 @@
 		},
 		{
 			"params": [
-				1
+				true,
+				3.6,
+				0.25,
+				"linear",
+				"In",
+				false
 			],
-			"name": "Camera Movement",
-			"time": 116400
+			"name": "Scroll Speed Change",
+			"time": 107100
 		},
 		{
 			"params": [
-				0
+				0.07,
+				"camHUD"
 			],
-			"name": "Camera Movement",
-			"time": 126000
+			"time": 107100,
+			"name": "Add Camera Zoom"
 		},
 		{
 			"params": [
-				1
+				0.8,
+				0,
+				"linear"
 			],
-			"name": "Camera Movement",
-			"time": 135600
+			"name": "Tween Camera Zoom",
+			"time": 107100
 		},
 		{
 			"params": [
-				0
+				0.07,
+				"camHUD"
 			],
-			"name": "Camera Movement",
-			"time": 145200
+			"name": "Add Camera Zoom",
+			"time": 107700
 		},
 		{
 			"params": [
-				1
+				1,
+				0,
+				"linear"
 			],
-			"time": 154800,
+			"name": "Tween Camera Zoom",
+			"time": 107700
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 108000
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 108300
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 108300
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 108900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 108900
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 109500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 109500
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 110100
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 110700
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 110700
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 111300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 111900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				2,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 111900
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 112500
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 113100
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 113700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 114300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 114300
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 114900
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 115200
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 115500
+		},
+		{
+			"params": [
+				1,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 115650
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 116100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				1.1,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 116100
+		},
+		{
+			"params": [
+				-400,
+				100,
+				false,
+				4,
+				"CLASSIC",
+				"In",
+				false
+			],
+			"time": 116100,
+			"name": "Camera Position"
+		},
+		{
+			"params": [
+				1,
+				"dance",
+				true,
+				"LOCK"
+			],
+			"time": 116325,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				1,
+				true,
+				4,
+				"back",
+				"In"
+			],
+			"time": 116400,
 			"name": "Camera Movement"
 		},
 		{
 			"params": [
-				1
+				0.9,
+				false
+			],
+			"time": 116400,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				false
+			],
+			"name": "Set Camera Zoom",
+			"time": 117600
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 117900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 118500
+		},
+		{
+			"params": [
+				0.9,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 118500
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 119100
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 119100
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 119700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 120300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 120300
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 120900
+		},
+		{
+			"params": [
+				1,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 121200
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 121500
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 122100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 122100
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 122550
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 122700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 123300
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 123600
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 123900
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 124500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				"whatareyoudoing",
+				false,
+				"NONE"
+			],
+			"time": 124725,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0,
+				true,
+				20,
+				"linear",
+				"In"
+			],
+			"time": 124725,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.75,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 124800
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"time": 125100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.85,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 125250
+		},
+		{
+			"params": [
+				0.07,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 125700
+		},
+		{
+			"params": [
+				0,
+				true,
+				8,
+				"CLASSIC",
+				"In"
+			],
+			"time": 126000,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 126300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				"idle-alt",
+				true,
+				"LOCK"
+			],
+			"time": 126300,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 126900
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 127500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 128100
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 128700
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 129300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 129900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 130500
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 130800
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 131100
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 131700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 132300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 132900
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 133200
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 133500
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"time": 133650,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 134100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 134700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				0.8,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 135000
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 135300
+		},
+		{
+			"params": [
+				1,
+				true,
+				8,
+				"CLASSIC",
+				"In"
+			],
+			"time": 135600,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 135900
+		},
+		{
+			"params": [
+				0.7,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 135900
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 136500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 137100,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 137700
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 138300
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 138900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 139500,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 140100
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 140400,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 140700
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 141300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 141900,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 142500
+		},
+		{
+			"params": [
+				0.8,
+				0,
+				"linear"
+			],
+			"time": 142800,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 143100
+		},
+		{
+			"params": [
+				0.7,
+				0,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 143250
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 143700,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"time": 144300,
+			"name": "Add Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				1,
+				"linear"
+			],
+			"time": 144600,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.04,
+				"camHUD"
+			],
+			"name": "Add Camera Zoom",
+			"time": 144900
+		},
+		{
+			"params": [
+				0,
+				true,
+				4,
+				"cube",
+				"In"
+			],
+			"time": 145200,
+			"name": "Camera Movement"
+		},
+		{
+			"params": [
+				true,
+				3.8,
+				4,
+				"linear",
+				"In",
+				false
+			],
+			"time": 145200,
+			"name": "Scroll Speed Change"
+		},
+		{
+			"params": [
+				1,
+				"idle",
+				true,
+				"NONE"
+			],
+			"time": 145500,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				0.7,
+				0.1,
+				"linear"
+			],
+			"time": 146550,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				0.1,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 147750
+		},
+		{
+			"params": [
+				0.7,
+				0.1,
+				"linear"
+			],
+			"time": 150000,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				0.1,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 151050
+		},
+		{
+			"params": [
+				0.7,
+				0.1,
+				"linear"
+			],
+			"time": 152400,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.8,
+				true
+			],
+			"time": 153600,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"name": "Set Camera Zoom",
+			"time": 154050
+		},
+		{
+			"params": [
+				1,
+				true
+			],
+			"time": 154500,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				true,
+				4,
+				"cube",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 154800
 		},
 		{
 			"params": [
-				0
+				0.9,
+				false
+			],
+			"time": 154800,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0.1,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 156150
+		},
+		{
+			"params": [
+				0.9,
+				0.1,
+				"linear"
+			],
+			"time": 157350,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0.1,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 159600
+		},
+		{
+			"params": [
+				0.9,
+				0.1,
+				"linear"
+			],
+			"time": 160650,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				0.1,
+				"linear"
+			],
+			"name": "Tween Camera Zoom",
+			"time": 162000
+		},
+		{
+			"params": [
+				0.8,
+				false
+			],
+			"name": "Set Camera Zoom",
+			"time": 163200
+		},
+		{
+			"params": [
+				0.9,
+				false
+			],
+			"time": 163650,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				1,
+				false
+			],
+			"name": "Set Camera Zoom",
+			"time": 164100
+		},
+		{
+			"params": [
+				0,
+				false,
+				4,
+				"CLASSIC",
+				"In"
 			],
 			"name": "Camera Movement",
 			"time": 164400
 		},
 		{
 			"params": [
-				1
+				-40,
+				0,
+				false,
+				8,
+				"linear",
+				"In",
+				false
 			],
-			"name": "Camera Movement",
-			"time": 164400
-		},
-		{
-			"params": [
-				1
-			],
-			"time": 164400,
-			"name": "Camera Movement"
-		},
-		{
-			"params": [
-				2
-			],
-			"name": "Camera Movement",
+			"name": "Camera Position",
 			"time": 165000
+		},
+		{
+			"params": [
+				0.9,
+				true
+			],
+			"time": 165000,
+			"name": "Set Camera Zoom"
+		},
+		{
+			"params": [
+				true,
+				3,
+				28,
+				"linear",
+				"In",
+				false
+			],
+			"time": 165000,
+			"name": "Scroll Speed Change"
+		},
+		{
+			"params": [
+				0.8,
+				2.3,
+				"linear"
+			],
+			"time": 166800,
+			"name": "Tween Camera Zoom"
+		},
+		{
+			"params": [
+				0,
+				"error",
+				true,
+				"NONE"
+			],
+			"time": 169200,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				1,
+				"error",
+				true,
+				"NONE"
+			],
+			"time": 169200,
+			"name": "Play Animation"
+		},
+		{
+			"params": [
+				false,
+				10,
+				"camHUD",
+				4,
+				"linear",
+				"In",
+				"direct",
+				true
+			],
+			"time": 169200,
+			"name": "Camera Zoom"
+		},
+		{
+			"params": [
+				0.7,
+				true
+			],
+			"time": 169200,
+			"name": "Set Camera Zoom"
 		}
 	],
-	"codenameChart": true,
 	"strumLines": [
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "dad",
 			"notes": [
 				{
 					"id": 0,
@@ -2103,26 +4497,1214 @@
 					"sLen": 0,
 					"time": 97200,
 					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 107100,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 107250,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 107400,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 107700,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 107700,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 107850,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 107850,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 108300,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 108450,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 108600,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 108900,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 108900,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 109050,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 109050,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 109500,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 109500,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 109650,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 109800,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 109950,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 110100,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 110250,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 110250,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 110700,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 110700,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 110850,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 111000,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 111150,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 111300,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 111450,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 111450,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 111900,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 111900,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 112050,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 112200,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 112350,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 112500,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 112650,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 112800,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 112950,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 113100,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 113250,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 113400,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 113550,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 113700,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 113850,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 113850,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 114300,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 114450,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 114600,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 114600,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 114900,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 115200,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 115350,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 115350,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 115650,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 115800,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 115800,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 116100,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 116250,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 116400,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 225,
+					"time": 116400,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 126300,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 126450,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 126600,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 126750,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 126900,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 127050,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 127500,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 127650,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 127800,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 127950,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 128100,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 128250,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 128400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 128700,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 150,
+					"time": 128700,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 225,
+					"time": 129000,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 129300,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 129600,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 150,
+					"time": 129600,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 129825,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 129900,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 129900,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 130200,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 130350,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 130500,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 131100,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 131250,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 131400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 131550,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 131700,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 131850,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 132000,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 132150,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 132300,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 132450,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 132600,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 132900,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 133200,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 133350,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 133350,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 133650,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 133800,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 133800,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 134100,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 134250,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 134400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 134550,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 134700,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 134925,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 135000,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 135000,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 135300,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 135600,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 135600,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 145500,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 145500,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 145650,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 145800,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 145950,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 146100,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 146250,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 146550,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 146550,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 146700,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 146850,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 147000,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 147075,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 147150,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 147225,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 147300,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 147300,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 147450,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 147450,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 147750,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 147825,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 147900,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 148050,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 148125,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 148200,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 148350,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 148500,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 150,
+					"time": 148650,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 148800,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 148800,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 148950,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 149100,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 149250,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 149400,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 149550,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 149700,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 149850,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 149850,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 150000,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 150300,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 150450,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 150600,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 150750,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 151050,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 151050,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 151350,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 151500,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 151650,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 151800,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 151950,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 152100,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 152100,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 152400,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 152550,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 152700,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 152850,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 153000,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 153150,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 153300,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 153450,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 153600,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 153600,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 154050,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 154050,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 375,
+					"time": 154500,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 154500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 225,
+					"time": 154800,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 164400,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 164550,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 164700,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 164850,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 165000,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 165000,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 165150,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 165300,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 165450,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 165600,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 165600,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 166050,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 166050,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 375,
+					"time": 166500,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 166500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 225,
+					"time": 166800,
+					"type": 0
 				}
 			],
-			"characters": [
-				"imnotvendingmachine"
-			],
-			"type": 0,
-			"strumSpacing": 1,
-			"scrollSpeed": 6,
+			"position": "dad",
+			"strumScale": 1,
 			"visible": true,
+			"scrollSpeed": 6,
+			"strumSpacing": 1,
+			"type": 0,
+			"characters": [
+				"noob"
+			],
 			"strumPos": [
 				0,
 				50
 			],
-			"strumLinePos": 0.25,
-			"vocalsSuffix": ""
+			"vocalsSuffix": "",
+			"strumLinePos": 0.25
 		},
 		{
 			"keyCount": 4,
-			"strumScale": 1,
-			"position": "boyfriend",
 			"notes": [
 				{
 					"id": 0,
@@ -2878,7 +6460,7 @@
 					"id": 3,
 					"sLen": 0,
 					"time": 49200,
-					"type": 0
+					"type": 1
 				},
 				{
 					"id": 0,
@@ -3785,21 +7367,1242 @@
 					"sLen": 0,
 					"time": 106800,
 					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 116700,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 116700,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 116850,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 117000,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 117000,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 117300,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 117300,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 117450,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 117450,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 375,
+					"time": 117600,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 118050,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 118200,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 118350,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 118500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 118650,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 118800,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 119100,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 119100,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 119250,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 119400,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 119550,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 119700,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 119850,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 119850,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 120000,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 120300,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 120300,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 120450,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 120600,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 120750,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 120900,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 121050,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 121200,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 121200,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 150,
+					"time": 121350,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 121500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 121650,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 121800,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 121950,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 122100,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 122250,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 122400,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 122550,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 122700,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 122850,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 123000,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 123150,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 123300,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 123450,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 123600,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 150,
+					"time": 123600,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 75,
+					"time": 123750,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 123900,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 124050,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 124200,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 124200,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 124500,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 124800,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 124950,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 124950,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 125250,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 125400,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 125400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 125700,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 125850,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 126000,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 225,
+					"time": 126000,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 135900,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 136050,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 136200,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 136350,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 136500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 136650,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 137100,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 137250,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 137400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 137550,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 137700,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 137850,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 138000,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 138300,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 150,
+					"time": 138300,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 150,
+					"time": 138600,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 150,
+					"time": 138900,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 139200,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 139200,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 139425,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 139500,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 139500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 139800,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 139950,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 150,
+					"time": 140100,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 140400,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 140400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 140700,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 140850,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 141000,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 141150,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 141300,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 141450,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 141600,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 141750,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 141900,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 142050,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 142200,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 142500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 142800,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 142950,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 142950,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 143250,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 143400,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 143400,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 143700,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 143850,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 144000,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 144150,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 144300,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 144525,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 144600,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 144600,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 144900,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 145200,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 145200,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 155100,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 155100,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 155250,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 155400,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 155550,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 155700,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 155850,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 156150,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 156150,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 156300,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 156450,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 156600,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 156675,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 156750,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 156825,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 156900,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 157050,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 157050,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 157350,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 157425,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 157500,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 157650,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 157725,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 157800,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 157950,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 158100,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 150,
+					"time": 158250,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 158400,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 158400,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 158550,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 158700,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 158850,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 159000,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 159150,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 159300,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 159450,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 159450,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 159600,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 159900,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 160050,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 160200,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 160350,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 160650,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 160650,
+					"type": 1
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 160950,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 161100,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 161250,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 161400,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 161550,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 161700,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 161700,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 162000,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 162150,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 162300,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 162450,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 162600,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 162750,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 162900,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 163050,
+					"type": 0
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 163200,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 163200,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 225,
+					"time": 163650,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 163650,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 375,
+					"time": 164100,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 164100,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 165000,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 165000,
+					"type": 1
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 165150,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 0,
+					"time": 165300,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 165450,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 0,
+					"time": 165600,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 225,
+					"time": 165600,
+					"type": 0
+				},
+				{
+					"id": 2,
+					"sLen": 225,
+					"time": 166050,
+					"type": 0
+				},
+				{
+					"id": 3,
+					"sLen": 0,
+					"time": 166050,
+					"type": 1
+				},
+				{
+					"id": 1,
+					"sLen": 0,
+					"time": 166500,
+					"type": 1
+				},
+				{
+					"id": 3,
+					"sLen": 375,
+					"time": 166500,
+					"type": 0
+				},
+				{
+					"id": 0,
+					"sLen": 975,
+					"time": 166800,
+					"type": 0
 				}
 			],
+			"position": "boyfriend",
+			"strumScale": 1,
+			"visible": true,
+			"type": 1,
 			"characters": [
 				"ugonnagetheadshotbyher"
 			],
-			"type": 1,
-			"visible": true,
+			"strumPos": [
+				0,
+				50
+			],
+			"strumLinePos": 0.75,
+			"vocalsSuffix": ""
+		},
+		{
+			"keyCount": 4,
+			"notes": [],
+			"position": "girlfriend",
+			"strumScale": 1,
+			"strumSpacing": 1,
+			"visible": false,
+			"type": 2,
+			"characters": [
+				"nerdin"
+			],
 			"strumPos": [
 				0,
 				50
 			],
 			"vocalsSuffix": "",
-			"strumLinePos": 0.75
+			"strumLinePos": 0.25
 		}
 	],
+	"codenameChart": true,
 	"scrollSpeed": 3,
 	"chartVersion": "1.6.0",
 	"stage": "fakebackrooms",

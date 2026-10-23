@@ -1,8 +1,14 @@
 <!DOCTYPE codename-engine-character>
-<character y="15" scale="0.8" camx="180" camy="90" icon="vendienormal" color="#0000B0">
-	<anim name="idle" anim="vendblox idle"/>
-	<anim name="singDOWN" anim="vendblox down" x="15"/>
-	<anim name="singRIGHT" anim="vendblox right" x="10"/>
-	<anim name="singLEFT" anim="vendblox left"/>
-	<anim name="singUP" anim="vendblox up"/>
+<character x="100" y="190" scale="0.8" camx="180" camy="-15" icon="vendienormal" color="#0000B0">
+	<anim name="danceLeft" anim="vendblox dancel"/>
+	<anim name="danceRight" anim="vendblox dancer" x="-20" y="-1"/>
+	<anim name="singDOWN" anim="vendblox down" x="12" y="-1"/>
+	<anim name="singLEFT" anim="vendblox left" x="-21" y="-1"/>
+	<anim name="singRIGHT" anim="vendblox right" x="-22" y="-1"/>
+	<anim name="singUP" anim="vendblox up" x="5" y="43"/>
+	<anim name="whatwasthat" anim="vendblox whatwasthat" x="-25" y="-1" fps="12" indices="0..2,2,2,2,2,2,2..0"/>
+	<anim name="whatareyoudoing" anim="vendblox whatareyoudoing" x="-24" y="-2" fps="18" indices="0..5,5,5,5,5,5,5,5,5,5..8,8,8,8,8,8,8,8,8,8..12"/>
+	<anim name="idle-alt" anim="vendblox dancing" x="-21" y="9" fps="21" loop="true"/>
+	<anim name="error" anim="vendblox error" x="143" y="108" indices="0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1"/>
+	<anim name="huh" anim="vendblox huh" x="-25" y="-2" indices="0,1,1,1,1"/>
 </character>

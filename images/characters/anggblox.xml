@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?><TextureAtlas imagePath="anggblox.png">
+<SubTexture name="anggblox idle0000" x="561" y="842" width="212" height="385" frameX="0" frameY="0" frameWidth="212" frameHeight="385"/>
+<SubTexture name="anggblox im there0000" x="477" y="1228" width="153" height="383" frameX="-30" frameY="-5" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0001" x="627" y="1612" width="153" height="375" frameX="-55" frameY="-7" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0002" x="780" y="1612" width="153" height="375" frameX="-80" frameY="-8" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0003" x="0" y="1612" width="165" height="376" frameX="-93" frameY="-10" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0004" x="1266" y="842" width="185" height="384" frameX="-101" frameY="-12" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0005" x="0" y="1228" width="153" height="384" frameX="-148" frameY="-11" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0006" x="773" y="842" width="153" height="385" frameX="-167" frameY="-9" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0007" x="1319" y="0" width="153" height="386" frameX="-186" frameY="-8" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0008" x="0" y="456" width="157" height="386" frameX="-201" frameY="-7" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0009" x="833" y="0" width="174" height="387" frameX="-203" frameY="-6" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0010" x="935" y="1228" width="164" height="379" frameX="-233" frameY="-7" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0011" x="165" y="1612" width="154" height="376" frameX="-264" frameY="-7" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0012" x="933" y="1612" width="153" height="373" frameX="-285" frameY="-8" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0013" x="1239" y="1612" width="153" height="371" frameX="-305" frameY="-9" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0014" x="1086" y="1612" width="153" height="372" frameX="-325" frameY="-10" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0015" x="1099" y="1228" width="155" height="378" frameX="-344" frameY="-9" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0016" x="153" y="1228" width="170" height="384" frameX="-350" frameY="-8" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0017" x="783" y="1228" width="152" height="381" frameX="-389" frameY="-7" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0018" x="630" y="1228" width="153" height="383" frameX="-410" frameY="-5" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox im there0019" x="157" y="456" width="197" height="386" frameX="-414" frameY="0" frameWidth="628" frameHeight="403"/>
+<SubTexture name="anggblox ouuu shi0000" x="354" y="456" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0001" x="567" y="456" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0002" x="780" y="456" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0003" x="993" y="456" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0004" x="436" y="0" width="222" height="441" frameX="-793" frameY="-37" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0005" x="214" y="0" width="222" height="454" frameX="-793" frameY="-24" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0006" x="436" y="0" width="222" height="441" frameX="-793" frameY="-37" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0007" x="1206" y="456" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0008" x="1206" y="456" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0009" x="107" y="0" width="107" height="455" frameX="-846" frameY="-57" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0010" x="0" y="0" width="107" height="456" frameX="-846" frameY="-56" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0011" x="0" y="842" width="213" height="386" frameX="-793" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0012" x="213" y="842" width="194" height="386" frameX="-790" frameY="-92" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0013" x="323" y="1228" width="154" height="384" frameX="-779" frameY="-91" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0014" x="319" y="1612" width="154" height="376" frameX="-731" frameY="-93" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0015" x="473" y="1612" width="154" height="376" frameX="-691" frameY="-94" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0016" x="1254" y="1228" width="166" height="377" frameX="-620" frameY="-96" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0017" x="926" y="842" width="186" height="385" frameX="-583" frameY="-98" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0018" x="1112" y="842" width="154" height="385" frameX="-526" frameY="-97" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0019" x="407" y="842" width="154" height="386" frameX="-482" frameY="-95" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0020" x="1007" y="0" width="154" height="387" frameX="-420" frameY="-94" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0021" x="1161" y="0" width="158" height="387" frameX="-329" frameY="-93" frameWidth="1015" frameHeight="569"/>
+<SubTexture name="anggblox ouuu shi0022" x="658" y="0" width="175" height="388" frameX="-250" frameY="-92" frameWidth="1015" frameHeight="569"/>
+</TextureAtlas>
