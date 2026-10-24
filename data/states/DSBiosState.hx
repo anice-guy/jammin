@@ -512,7 +512,6 @@ function update(dt) {
             {
                 lastBatteryCheck = FlxG.game.ticks;
                 var batInfo = getBattery();
-                trace('batInfo: ' + batInfo);
                 var percent = batInfo[1];
                 var charging = batInfo[0] == 1;
                 battery.visible = true;
