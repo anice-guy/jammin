@@ -64,7 +64,7 @@ function new():Void {
     devText.alpha = 0.5;
     updateText();
 
-    FlxG.game.addChild(devText);
+    //FlxG.game.addChild(devText);
 }
 
 var timer:Float = 0.0;
@@ -78,5 +78,5 @@ function update(elapsed:Float):Void {
 
 function destroy():Void {
     trace('MOD IS GONE, UNDOING FUNNY,,,,,,');
-    FlxG.game.removeChild(devText);
+    //FlxG.game.removeChild(devText);
 }

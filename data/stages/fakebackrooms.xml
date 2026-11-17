@@ -5,7 +5,4 @@
 	<boyfriend x="-224" y="-420"/>
 	<dad x="-800" y="-410"/>
 	<girlfriend x="262.025498955629" y="-141.874008646732"/>
-	<sprite x="30" scroll="0" sprite="blox" y="15" type="none" scale="0.8" name="blox"/>
-	<sprite x="75" scroll="0" sprite="chat" y="15" type="none" scale="0.8" name="chat"/>
-	<sprite x="1200" scroll="0" sprite="idontrememberwhatisthis" y="15" type="none" scale="0.8" name="idontrememberwhatisthis"/>
 </stage>

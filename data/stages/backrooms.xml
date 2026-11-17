@@ -13,7 +13,4 @@
 	<boyfriend x="-50" y="-340"/>
 	<sprite x="-950" sprite="light3" y="-614" type="none" skewx="-2.41" scrollx="0.9" scaley="0.95" name="light3"/>
 	<sprite x="-1200" sprite="shadows" y="-589" type="none" name="shadows"/>
-	<sprite x="-260" scroll="0" sprite="blox" y="-140" type="none" scale="1.2" name="blox"/>
-	<sprite x="-190" scroll="0" sprite="chat" y="-140" type="none" scale="1.2" name="chat"/>
-	<sprite x="1490" scroll="0" sprite="idontrememberwhatisthis" y="-140" type="none" scale="1.2" name="idontremeberwhatisthis"/>
 </stage>
